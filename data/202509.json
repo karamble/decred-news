@@ -514,6 +514,58 @@
   "commits": [],
   "releases": [],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "fljmzPRL8DM",
+      "title": "Decred — Privacy Made Easy #decred #privacymatters",
+      "date": "2025-09-01",
+      "seconds": 55,
+      "kind": "short",
+      "description": "Decred's privacy features are easy - mix and anonymize your entire stack with the click of a button. \n\nPost-quantum cryptography ensures even supercomputers can't undo these mixes.\n\nThe coin supply still remains completely transparent to ensure no hidden inflation.\n\nGet Decred today.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=fljmzPRL8DM"
+    },
+    {
+      "channel": "Decred",
+      "id": "jau5i-bn1EI",
+      "title": "Blake-256 Transaction Hashing Process",
+      "date": "2025-09-16",
+      "seconds": 293,
+      "kind": "video",
+      "description": "Decred employs Blake-256r14, a cryptographic hash function that transforms transaction data into secure, fixed-length identifiers. Blake-256 provides robust protection against preimage, collision, and length extension attacks whilst providing exceptional efficiency.\n\nThink of transaction hashing as converting a recipe into a unique fingerprint. No matter how long or complex your transaction data, Blake-256 produces a consistent 256-bit hash that serves as the transaction ID.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=jau5i-bn1EI"
+    },
+    {
+      "channel": "Decred",
+      "id": "maMbLkyIr9k",
+      "title": "Decred Dev Update - Nonkyc Listing, Unstoppable Wallet Proposal, 17M DCR Milestone & More!",
+      "date": "2025-09-16",
+      "seconds": 534,
+      "kind": "video",
+      "description": "0:00 - Start\n0:15 - Creative Refresh underway with Cypherpunk/Solarpunk Theme\n0:36 - 17M coins in Circulation\n0:46 - Bison Wallet Updates\n3:01 - Decred Africa\n3:56 - Nonkyc Listing\n4:16 - DCR Wallet Updates\n5:00 - DCRD Updates\n6:07 - SegWit Video\n7:27 - Unstoppable Wallet Proposal\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=maMbLkyIr9k"
+    },
+    {
+      "channel": "Decred",
+      "id": "WI9T_BTm21g",
+      "title": "Blake-256 Hashing Algorithm - Transaction hashing",
+      "date": "2025-09-25",
+      "seconds": 306,
+      "kind": "video",
+      "description": "In this video, we dive into the BLAKE-256 algorithm and how it powers our transaction hashing process.\n\nWe’ll break down:\nThe initial hashing values (h0–h7) and constants (C0–Cf)\nHow transaction blocks (m0–m15) are processed sequentially\nThe 14 rounds of processing with 8 mixing functions per round\nThe role of the G function, the core quarter-round operation that ensures security through mixing state variables, message words, and constants\n\nWhether you’re exploring blockchain mechanics or want to understand how cryptographic hashing works under the hood, this walkthrough will give you a solid foundation in BLAKE-256.\n\n👉 Don’t forget to like, comment, and subscribe for more deep dives into cryptography and blockchain technology!\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=WI9T_BTm21g"
+    },
+    {
+      "channel": "Decred",
+      "id": "9BVGi-CJex0",
+      "title": "Decred Refresh Update - State of the market",
+      "date": "2025-09-28",
+      "seconds": 3903,
+      "kind": "live",
+      "description": "Welcome to \"Decred and the State of the Market,\" brought to you by Exitus and PhoenixGreen. In this episode, we're joined by Aron Beierschmitt (@abearschmitt) to discuss the progress being made with the Decred Solarpunk refresh.\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5375581599039488",
+      "url": "https://www.youtube.com/watch?v=9BVGi-CJex0"
+    }
+  ],
   "contributors": [
     {
       "login": "jholdstock",
