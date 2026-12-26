@@ -800,6 +800,28 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "DglC6Z7bjoc",
+      "title": "Bison Relay AIBot - Bison Bot Tool Kit",
+      "date": "2025-04-21",
+      "seconds": 175,
+      "kind": "video",
+      "description": "Recently, Victor (aka VCTT), released the “Bison Bot Tool Kit”. This makes it easier for developers and users to create new interactions and use cases for automated micropayments.\n\nhttps://victorduarte.site/blog/bisonbotkit/\n\nOne of the first developments to come from the Bison Bot tool kit was “AI Bot”, which allows users to interact with advanced AI models, privately and permissionlessly. Without the need to sign up to services with their personal and bank details, and without the need to run expensive hardware.\n\nThe Bison Relay service provider for “AI Bot” lets users build a multitude of AI experiments for simple text chat to video. A lot of which aren't available in consumer grade AI products. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=DglC6Z7bjoc"
+    },
+    {
+      "channel": "Decred",
+      "id": "Wvdx-c0KBdE",
+      "title": "Bison Relay: Microservices and AI Agents - State of the market",
+      "date": "2025-04-27",
+      "seconds": 4364,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen.\n\nThe next big leap for Bison Relay is changing the way we use and engage with microservices. The new Bot Tool Kit for developing AI agents makes it smarter, faster, and more powerful decentralized technology.",
+      "url": "https://www.youtube.com/watch?v=Wvdx-c0KBdE"
+    }
+  ],
   "contributors": [
     {
       "login": "karamble",
