@@ -940,6 +940,38 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "VRZiwPDWb3c",
+      "title": "Decred Dev Update - Sidechains, Mesh Network, New Proposals & More!",
+      "date": "2025-02-15",
+      "seconds": 600,
+      "kind": "video",
+      "description": "0:00 - Start\n0:34 - Sidechains on Decred w/ Matheus\n2:51 - Development Updates\n5:18 - Bison Relay Stores, Reward System\n7:43 - New Politeia Proposals\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=VRZiwPDWb3c"
+    },
+    {
+      "channel": "Decred",
+      "id": "WXEky1sdbRY",
+      "title": "Does crypto need regulation - state of the market",
+      "date": "2025-02-23",
+      "seconds": 3366,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen.\n\nIn this discussion, we’ll look at the state of the crypto market and why the trajectory we’re currently on doesn’t fulfil the original cypherpunk expectations.",
+      "url": "https://www.youtube.com/watch?v=WXEky1sdbRY"
+    },
+    {
+      "channel": "Decred",
+      "id": "3vNTFFxcWfY",
+      "title": "The Predatory Environment of Token Launches",
+      "date": "2025-02-26",
+      "seconds": 259,
+      "kind": "video",
+      "description": "Influential crypto entities are calling for government regulations to put an end to the predatory behaviour of fraudulent token launches. As you can imagine, this doesn’t sit well with those of us that don’t gamble at the token launch casino. Regulations, by design, affect the entire space, not just these bad actors, and in most cases hinder the progressive nature of permissionless technology. \n\nBut where has this come from? Where did it start and why are these token launches not beneficial for the crypto space?\n \nVideo quotes used in this video::\n\n* Murad - https://www.youtube.com/watch?v=6nqzwdGxTGc\n* Chopping block - https://www.youtube.com/watch?v=Q3UYTPg5udc\n* Coffeezilla - https://www.youtube.com/watch?v=Ud6GuH7gSDw\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=3vNTFFxcWfY"
+    }
+  ],
   "contributors": [
     {
       "login": "jrick",
