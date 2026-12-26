@@ -903,6 +903,48 @@
   ],
   "releases": [],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "2lW6V1ibqq8",
+      "title": "Decred's 10th Birthday feat. Jake Yocom-Piatt and Dave Collins",
+      "date": "2026-02-08",
+      "seconds": 7273,
+      "kind": "live",
+      "description": "Made with Restream Studio. Livestream on 30+ platforms at once via https://restream.io\n\nWelcome to Decred’s 10 Birthday livestream. Today we’ll be joined by Jake Yocom-Piatt and Dave Collins to talk about the projects achievements in the first 10 years and the hopes for the future.",
+      "url": "https://www.youtube.com/watch?v=2lW6V1ibqq8"
+    },
+    {
+      "channel": "Decred",
+      "id": "1DmrohP15D0",
+      "title": "Decred: Built for cypherpunks",
+      "date": "2026-02-17",
+      "seconds": 117,
+      "kind": "video",
+      "description": "Decred is built for those who don’t wait to be invited, approved, or validated. It empowers individuals to propose, fund, govern, and build—without asking anyone’s permission. Power is distributed, rules are transparent, and progress is driven by participation. This isn’t a movement led by figureheads or corporations. It’s a living system owned by its users. And it will grow, evolve, and endure—at the hands of it’s users.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=1DmrohP15D0"
+    },
+    {
+      "channel": "Decred",
+      "id": "lMuMvKBFyjQ",
+      "title": "Decred Dev Update - 10 Years of Decred & Treasury Spending Consensus Change",
+      "date": "2026-02-20",
+      "seconds": 663,
+      "kind": "video",
+      "description": "0:00 - Start\n0:49 - Bison Wallet Updates\n1:44 - DCP 13 Activated\n2:30 - Dcrd & dcrwallet updates\n2:59 - New Listings\n3:50 - Politeia Proposals\n7:26 - Buck Interview\n9:17 - Treasury Spending Overview\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=lMuMvKBFyjQ"
+    },
+    {
+      "channel": "Decred",
+      "id": "QhtSqY_2iUA",
+      "title": "A Decade of Decred: The World’s Most Complete Blockchain",
+      "date": "2026-02-27",
+      "seconds": 160,
+      "kind": "video",
+      "description": "After 10 years of relentless development, Decred’s protocol layer is feature complete. That means a full suite of tools — empowering anyone to run, validate, mine, stake, vote, and participate in the network with full sovereignty.\n\nNo gatekeepers.\nNo excess requirements.\nJust practical, permissionless blockchain infrastructure.\n\nWhile others were posturing… Decred was building. Optimising. Refining. Strengthening.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=QhtSqY_2iUA"
+    }
+  ],
   "contributors": [
     {
       "login": "JoeGruffins",
