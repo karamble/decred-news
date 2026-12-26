@@ -1116,6 +1116,48 @@
       "url": "https://github.com/karamble/dcrpulse"
     }
   ],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "s-VeUX2vlks",
+      "title": "Decred — Hybrid PoS & PoW. Perfect security since 2016 #decred #bitcoin #crypto",
+      "date": "2025-10-08",
+      "seconds": 64,
+      "kind": "short",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=s-VeUX2vlks"
+    },
+    {
+      "channel": "Decred",
+      "id": "5vEyWtYXqPk",
+      "title": "Endianness in Decred Transaction Hashing",
+      "date": "2025-10-20",
+      "seconds": 144,
+      "kind": "video",
+      "description": "Endianness plays a subtle yet critical role in how transaction data is serialized and hashed. It determines how numeric values are represented at the byte level, sometimes reversing their order and causing values to look unfamiliar in hexadecimal form. Meanwhile, raw byte streams, such as hashes or signatures, remain untouched. Recognizing this difference helps you accurately interpret transaction structures and avoid confusion when comparing serialized data to its original form.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=5vEyWtYXqPk"
+    },
+    {
+      "channel": "Decred",
+      "id": "2co76rgZX-c",
+      "title": "Decentralised Theatre - State of the market",
+      "date": "2025-10-26",
+      "seconds": 3726,
+      "kind": "live",
+      "description": "Welcome to “Decred and the State of the Market,” hosted by Exitus and PhoenixGreen. In this session, we’re dissecting the implications of the recent AWS infrastructure outage — an event that highlighted the ongoing tension between decentralisation and convenience in the crypto industry. \n\nWe’ll look at which services were affected, what it tells us about the current state of Web3 infrastructure, and how Decred’s model provides a path toward greater autonomy and reliability.\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5375581599039488",
+      "url": "https://www.youtube.com/watch?v=2co76rgZX-c"
+    },
+    {
+      "channel": "Decred",
+      "id": "F_NKX8moR4c",
+      "title": "Decred’s Dual Transaction Structure: Redefining Blockchain Governance",
+      "date": "2025-10-29",
+      "seconds": 297,
+      "kind": "video",
+      "description": "Decred’s dual transaction tree design separates governance and consensus functionality from regular network activity, enhancing transparency, accountability, and decentralisation. Decred’s governance-first protocol represents a new model for sustainable blockchain evolution—where stakeholders, not miners or developers, guide the project’s future through on-chain consensus and transparent funding.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=F_NKX8moR4c"
+    }
+  ],
   "contributors": [
     {
       "login": "karamble",
