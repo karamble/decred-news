@@ -2141,6 +2141,48 @@
       "url": "https://github.com/karamble/dcrgaming-42win"
     }
   ],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "kz-cpjnZIAE",
+      "title": "Decred Dev Update - v2.1.6 Critical Upgrade, New Apps, New Proposals!",
+      "date": "2026-09-02",
+      "seconds": 705,
+      "kind": "video",
+      "description": "0:00 - Start, v2.1.6\n0:38 - 21M Cap\n1:10 - Dcrd Updates\n2:24 - Decred coming to Passport Prime\n3:20 - CEX's Dropping\n4:50 - Decred Upgrade Process and Block Reduction\n6:20 - Decred Inheritance App\n7:29 - Proposals\n10:20 - Bison Relay Theming \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=kz-cpjnZIAE"
+    },
+    {
+      "channel": "Decred",
+      "id": "w7yd0Pfctpo",
+      "title": "Who Pays for Crypto to Survive? 5 Funding Models Explained",
+      "date": "2026-09-21",
+      "seconds": 227,
+      "kind": "video",
+      "description": "How do crypto projects actually fund themselves for the long term?\n\nThere are several very different answers to the question of who should control the money that keeps a decentralised network alive.\n\nIn this video, I explore five different funding models — and the bigger question behind them:\n\nIf crypto is supposed to create autonomous organisations, how should those organisations decide what gets funded?\n\nBecause ultimately, the way a project funds itself may tell us just as much about its values as the technology it builds.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=w7yd0Pfctpo"
+    },
+    {
+      "channel": "Decred",
+      "id": "1pwEOTO_UO4",
+      "title": "Exploits and Inflation bugs",
+      "date": "2026-09-27",
+      "seconds": 3385,
+      "kind": "live",
+      "description": "Welcome everyone, and thanks for joining us.\n\nIn this show we’ll be digging into the latest round of crypto exploits and inflation bugs and looking what’s been happening in Decred this month and the potential of UpTober.",
+      "url": "https://www.youtube.com/watch?v=1pwEOTO_UO4"
+    },
+    {
+      "channel": "Decred",
+      "id": "NvTxtvc5ucs",
+      "title": "Decred’s Merchant Future Is Taking Shape | Bison Relay Stores",
+      "date": "2026-09-29",
+      "seconds": 288,
+      "kind": "video",
+      "description": "What if building a website and accepting Decred payments could all happen in one place?\n\nIn this video, I showcase the latest experimental work bringing Bison Relay’s powerful pages and store functionality into its graphical interface — including custom websites, product catalogues, shopping carts and seamless Decred payments over Lightning or on-chain.\n\nThis is still early, but the potential is exciting: a lightweight, decentralised platform where Decred users can build their own websites, run their own stores and sell directly for Decred. No rent seekers, No Data harvesting, and Fully permissionless. Your store, Your way!\n\nThe foundations are already there. Now we get to see just how far they can go.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=NvTxtvc5ucs"
+    }
+  ],
   "contributors": [
     {
       "login": "karamble",
