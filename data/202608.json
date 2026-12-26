@@ -1828,6 +1828,38 @@
       "url": "https://github.com/karamble/dcrgaming-sdk"
     }
   ],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "ytd6xN0VH_8",
+      "title": "Bison Relay UI design for tablet and mobile screens",
+      "date": "2026-08-14",
+      "seconds": 188,
+      "kind": "video",
+      "description": "A design experiment that changes Bison Relay’s navigation system with a multi-click option that reduces sidebar clutter on tablet and mobile. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=ytd6xN0VH_8"
+    },
+    {
+      "channel": "Decred",
+      "id": "U4TYETcqZDM",
+      "title": "What If Writing Software Got Out of the Way? — Bison Relay Writing Tools",
+      "date": "2026-08-24",
+      "seconds": 407,
+      "kind": "video",
+      "description": "What happens when a publishing platform stops trying to be complicated?\nThe new Bison Relay Writing Tools plugin is built around a simple idea: powerful writing tools don’t need to be heavy, distracting, or buried beneath layers of complexity.\n\nIn this demonstration, I explore how Bison Relay combines Markdown, writing assistance, document organisation, theming, style guides, notes, and flexible page layouts into a lightweight publishing environment.\n\nFrom a Ulysses-inspired writing experience and LanguageTool-powered editing, to magazine-style layouts and virtually weightless Markdown design systems, the goal is simple: give writers more control without getting in their way.\n\nCould a simpler approach to web publishing actually produce better results?\nThis is a look at what that might feel like.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=U4TYETcqZDM"
+    },
+    {
+      "channel": "Decred",
+      "id": "VvRTM7UXRAw",
+      "title": "Decred v2.1.6- Faster, Stronger & More Efficient — with Jake Yocom-Piatt",
+      "date": "2026-08-25",
+      "seconds": 5531,
+      "kind": "live",
+      "description": "Made with Restream Studio. Livestream on 30+ platforms at once via https://restream.io\n\nWelcome everyone, and thanks for joining us.\n\nWhat’s new in Decred v2.1.6? Join Decred project lead Jake Yocom-Piatt for a behind-the-scenes look at the latest release, including major efficiency optimisations, important security fixes, and what these changes mean for the future of the Decred network. We’ll explore how the team identifies and resolves vulnerabilities, where Decred can become even more efficient, and what’s next for the project.",
+      "url": "https://www.youtube.com/watch?v=VvRTM7UXRAw"
+    }
+  ],
   "contributors": [
     {
       "login": "jzbz",
