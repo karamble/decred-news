@@ -1,0 +1,976 @@
+{
+  "month": "2026-05",
+  "from": "2026-05-01",
+  "to": "2026-05-31",
+  "harvestedAt": "2026-12-26T03:14:04Z",
+  "chain": {
+    "heightStart": 1075909,
+    "heightEnd": 1084831,
+    "blocks": 8923,
+    "transactions": 156112,
+    "ticketsBought": 46856,
+    "votes": 44561,
+    "revocations": 413,
+    "issuedDcr": 48553.52,
+    "supplyEndDcr": 17509795.32948218,
+    "feesDcr": 77.54,
+    "ticketPriceStartDcr": 198.54506341,
+    "ticketPriceEndDcr": 287.33440385,
+    "ticketPriceMinDcr": 183.8981782,
+    "ticketPriceMaxDcr": 448.43993613,
+    "ticketPoolStart": 39516,
+    "ticketPoolEnd": 42186,
+    "difficultyChangePct": -5.7
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 1080576,
+      "date": "2026-05-17",
+      "amountDcr": 6063.09,
+      "txid": "9f65d78531acd1603fb82b985409bc63977bce03106564c0361d25f76d7da864",
+      "url": "https://data.dcr.pw/tx/9f65d78531acd1603fb82b985409bc63977bce03106564c0361d25f76d7da864"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "5c0990c16ec8c430",
+      "name": "Decred Gaming (dcrg): Distribution and Game Enhancements",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 36000,
+      "event": "vote started",
+      "date": "2026-05-03",
+      "url": "https://proposals.decred.org/record/5c0990c16ec8c430",
+      "summary": "## Previous Work and Context\n\nDecred Gaming is now live with its first available games, Pong and Poker, using Schnorr adaptor signatures for self-custodial betting. The website is https://decredgaming.com/.\n\ndcrg already has a proof-of-concept launcher with install, run, and update flows, plus metadata verification. My blog post about it is https://victorduarte.site/blog/decred-gaming/.\n\nPoker v0.0.2 is released, with a new UI and new features. Livestreamed on: https://www.youtube.com/watch?v=b68Hnr3r5X8\n\n## Introduction\n\nDecred Gaming is an area with a big scope and a lot of potential for Decred. This proposal aims to continue development of Decred Gaming so we can build better infrastructure and bring more people into the ecosystem.\n\n## Project Objectives\n\n1. Build **dcrg** — a centralized place where Decred games can be managed, downloaded, updated, and uninstalled, while users keep full control over their data.\n2. Build both a Flutter-based desktop GUI and a CLI for simple game install, update, and launch flows on Windows, macOS, and Linux.\n3. Add Poker features: chat and audio chat over the Bison Relay network, spectator mode, mobile builds (Android/iOS), expanded table outcom..."
+    },
+    {
+      "token": "5c0990c16ec8c430",
+      "name": "Decred Gaming (dcrg): Distribution and Game Enhancements",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 36000,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 3360,
+      "no": 5440,
+      "approvalPct": 38.2,
+      "turnoutPct": 21.4,
+      "quorumMet": true,
+      "date": "2026-05-11",
+      "url": "https://proposals.decred.org/record/5c0990c16ec8c430",
+      "summary": "## Previous Work and Context\n\nDecred Gaming is now live with its first available games, Pong and Poker, using Schnorr adaptor signatures for self-custodial betting. The website is https://decredgaming.com/.\n\ndcrg already has a proof-of-concept launcher with install, run, and update flows, plus metadata verification. My blog post about it is https://victorduarte.site/blog/decred-gaming/.\n\nPoker v0.0.2 is released, with a new UI and new features. Livestreamed on: https://www.youtube.com/watch?v=b68Hnr3r5X8\n\n## Introduction\n\nDecred Gaming is an area with a big scope and a lot of potential for Decred. This proposal aims to continue development of Decred Gaming so we can build better infrastructure and bring more people into the ecosystem.\n\n## Project Objectives\n\n1. Build **dcrg** — a centralized place where Decred games can be managed, downloaded, updated, and uninstalled, while users keep full control over their data.\n2. Build both a Flutter-based desktop GUI and a CLI for simple game install, update, and launch flows on Windows, macOS, and Linux.\n3. Add Poker features: chat and audio chat over the Bison Relay network, spectator mode, mobile builds (Android/iOS), expanded table outcom..."
+    },
+    {
+      "token": "d55146d675506773",
+      "name": "Cryptopower Wallet: Maintenance",
+      "author": "dreacot",
+      "domain": "development",
+      "amountUsd": 14400,
+      "event": "vote started",
+      "date": "2026-05-03",
+      "url": "https://proposals.decred.org/record/d55146d675506773",
+      "summary": "## Summary\n\nThis proposal covers a **maintenance-only phase** focused strictly on bug fixing and stability improvements for the Cryptopower Wallet.\n\nThe proposal will run for **8 months**, from **May 1st to December 31st**, with a FTE developer contributing on an as-needed basis, capped at a maximum allocation over the duration.\n\nThis results in a total estimated cost of:\n\n- **Total Duration**: 8 months \n- **Total Budget**: **up to $14,400**\n\nAll allocated funds will be used exclusively for identifying, prioritising, and fixing bugs to ensure platform stability and reliability. No new features or major enhancements are included in this scope.\n\n## Background\n\nCryptopower is a multi-coin wallet for DCR, BTC and LTC designed for both desktop and mobile platforms. With the entire app written in a single programming language (Go - the primary language used in Decred).\n\n- Website: https://cryptopower.dev  \n- Mobile: Available on the [Google Play Store](https://play.google.com/store/apps/details?id=com.dreacotdigital.cryptopower.mainnet) and [Apple App Store](https://apps.apple.com/ca/app/cryptopower-wallet/id6472668308)  \n- Desktop: Available on Windows, Linux, macOS, FreeBSD, and OpenBS..."
+    },
+    {
+      "token": "d55146d675506773",
+      "name": "Cryptopower Wallet: Maintenance",
+      "author": "dreacot",
+      "domain": "development",
+      "amountUsd": 14400,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 762,
+      "no": 10030,
+      "approvalPct": 7.1,
+      "turnoutPct": 26.3,
+      "quorumMet": true,
+      "date": "2026-05-11",
+      "url": "https://proposals.decred.org/record/d55146d675506773",
+      "summary": "## Summary\n\nThis proposal covers a **maintenance-only phase** focused strictly on bug fixing and stability improvements for the Cryptopower Wallet.\n\nThe proposal will run for **8 months**, from **May 1st to December 31st**, with a FTE developer contributing on an as-needed basis, capped at a maximum allocation over the duration.\n\nThis results in a total estimated cost of:\n\n- **Total Duration**: 8 months \n- **Total Budget**: **up to $14,400**\n\nAll allocated funds will be used exclusively for identifying, prioritising, and fixing bugs to ensure platform stability and reliability. No new features or major enhancements are included in this scope.\n\n## Background\n\nCryptopower is a multi-coin wallet for DCR, BTC and LTC designed for both desktop and mobile platforms. With the entire app written in a single programming language (Go - the primary language used in Decred).\n\n- Website: https://cryptopower.dev  \n- Mobile: Available on the [Google Play Store](https://play.google.com/store/apps/details?id=com.dreacotdigital.cryptopower.mainnet) and [Apple App Store](https://apps.apple.com/ca/app/cryptopower-wallet/id6472668308)  \n- Desktop: Available on Windows, Linux, macOS, FreeBSD, and OpenBS..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "decred/dcrbounty",
+      "number": 117,
+      "title": "HoF: Updates for April 2026",
+      "author": "jholdstock",
+      "mergedAt": "2026-05-18T12:16:48Z",
+      "url": "https://github.com/decred/dcrbounty/pull/117"
+    },
+    {
+      "repo": "decred/dcrbounty",
+      "number": 118,
+      "title": "Program hiatus notice",
+      "author": "jholdstock",
+      "mergedAt": "2026-05-18T12:17:20Z",
+      "body": "<img width=\"735\" height=\"957\" alt=\"Screenshot From 2026-05-17 10-06-12\" src=\"https://github.com/user-attachments/assets/8ce3dc8b-9526-49cc-8522-e6281ae81957\" />",
+      "url": "https://github.com/decred/dcrbounty/pull/118"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3677,
+      "title": "standalone: Reject bad input values in tx sanity.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T13:21:23Z",
+      "body": "Transactions with input values that are negative or greater than the max supply ultimately will always eventually end up invalid by checks performed much later in the validation process.  Moreover, the aforementioned conditions are entirely context free.\n\nGiven that, it is much more efficient and robust to simply reject any transactions that violate them as early as possible in the validation process.\n\nThe context-free transaction sanity checks are the ideal location since they are among the earliest validation checks that are performed.\n\nHowever, unconfirmed transactions are allowed to leave ...",
+      "url": "https://github.com/decred/dcrd/pull/3677"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3679,
+      "title": "blockchain/stake: Local consts for req script vers.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T13:27:12Z",
+      "body": "The current code uses a single global constant for the consensus script version.  This does not cause any issue at the moment since everything requires version 0 and version 0 is the only supported script version anyway.\n\nHowever, it is highly misleading and quite brittle.  It implies that the constant could be bumped to a new version, but that is not the case at all.  For example, if the value were to change to, say, version 1, it would break consensus because it would make all historical stake transactions invalid.\n\nIn practice, supporting a new script version means each individual supported...",
+      "url": "https://github.com/decred/dcrd/pull/3679"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3640,
+      "title": " server: Cleanup external address discovery.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T21:09:01Z",
+      "body": "~~**This requires #3638**~~.\n\nThis current code that handles the external server address discovery is rather difficult to follow because it is poorly named and interspersed with other code that is not related.\n\nThis refactors the code to make it better separated and easier to follow.  It also switches the main data structure that limits the number of addresses to use an LRU instead.\n\nWhile refactoring this, I noticed there is room for improvement in terms of the logic as well.  However, in order to keep the changes easier to review for correctness, this does not contain any notable overall log...",
+      "url": "https://github.com/decred/dcrd/pull/3640"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3646,
+      "title": "connmgr: Convert to synchronous model.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T21:18:01Z",
+      "body": "This converts all of the code related to connection manager handling events to make use of separate mutexes and atomics to protect concurrent access.\n\nThe motivation for the change in architecture follows.\n\nCurrently, nearly all operations performed by the connection manager are implemented via a single event handler goroutine and a single message channel to protect concurrent access.\n\nGenerally speaking, mutexes and atomics are best suited to caches and state tracking, while channels are better suited to distributing units of work and communicating async results.\n\nWhile the existing implement...",
+      "url": "https://github.com/decred/dcrd/pull/3646"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3648,
+      "title": "connmgr: Rename timeout config param.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T21:41:53Z",
+      "body": "**This requires #3646**.\n\nThis renames the `Timeout` configuration param to the more explicit `DialTimeout` to better reflect what the timeout actually applies to.",
+      "url": "https://github.com/decred/dcrd/pull/3648"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3649,
+      "title": "connmgr: Remove unused DialAddr.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T21:54:52Z",
+      "body": "**This requires #3646**.\n\nThis removes all code related to `DialAddr` from the connection manager.\n\nNow the the connection manager is internal and the main code does not make use of `DialAddr`, there is no reason to keep a bunch of unused and unneeded code around.",
+      "url": "https://github.com/decred/dcrd/pull/3649"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3684,
+      "title": "blockchain:  Early null revocation input check.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T22:00:03Z",
+      "body": "The early null output check for the ticket input of revocations was inadvertently removed when the automatic revocations agenda was introduced.  This restores that check.\n\nNot doing the early check doesn't cause any real issue because later checks will fail on attempting to lookup a null output anyway, but it is always ideal to fail as early as possible to avoid additional unnecessary work.",
+      "url": "https://github.com/decred/dcrd/pull/3684"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3685,
+      "title": "blockchain: Correct expected pre SVH upper bound.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T22:04:34Z",
+      "body": "This removes an incorrect else branch that sets the upper bound for the stake tree prior to stake validation height to the total fees.  It looks like the branch was incorrectly copied from the original code it was extending at the time.\n\nNote that despite being incorrect, the existing code has no adverse effects in practice because votes are not permitted prior to stake validation height which means the sum of stakebases (aka the subsidy votes generate) will necessarily always be 0.",
+      "url": "https://github.com/decred/dcrd/pull/3685"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3686,
+      "title": "server: Initial state protocol banning.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T22:08:37Z",
+      "body": "The required method for requesting and sending the initial state was changed to `getinitstate` and `initstate` in protocol version 8.  However, that wasn't strictly enforced at the time to ensure any straggling implementations had a chance to catch up.\n\nNow that there have been multiple protocol versions since that time and new consensus changes that would fork any old nodes from the network anyway, this adds hard enforcement of that rule.\n\nFurther, the expected protocol for the initial state messages in general is that only a single request and response will be sent per connection.  All hones...",
+      "url": "https://github.com/decred/dcrd/pull/3686"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3687,
+      "title": "netsync: Limit manual request maps.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-06T22:40:21Z",
+      "body": "This applies the same request limits to manual requests as are applied to all of the netsync internal automatic request logic.\n\nThe limiting mechanism this adds for manually requested transactions is intentionally slightly different than what is applied to the automatic request logic.  In particular, the new additional manual request limiting only requests up to the max possible and ignores the rest.\n\nThis distinction is made because the automatic code is more geared towards recency and has a variety of other logic that ultimately places stricter controls on the requests.  On the other hand, m...",
+      "url": "https://github.com/decred/dcrd/pull/3687"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3691,
+      "title": "multi: Remove unused ADXR logging subsystem.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-16T06:41:55Z",
+      "body": "This removes the unused address index logging subsystem and updates all related documentation accordingly",
+      "url": "https://github.com/decred/dcrd/pull/3691"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3680,
+      "title": "blockchain/stake: Cleanup various parts of the treasury code.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-17T05:03:38Z",
+      "body": "~~**This is rebased on #3677 and #3679**.~~\n\n---\n\nThis reworks a significant portion of the treasury code and related tests in `blockchain/stake` to make it more consistent with the quality of the other consensus code throughout the code base.\n\nIt is part of a larger overall effort to bring the treasury code up to the standards used throughout the rest of the blockchain consensus code.\n\nIt consists of a series of commits to help ease the review process. Each commit is intended to be a self-contained and logically easy to follow change such that the code continues to compile and works properly ...",
+      "url": "https://github.com/decred/dcrd/pull/3680"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3688,
+      "title": "blockchain: Cleanup proof of stake checks.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-20T07:42:58Z",
+      "body": "~~**This is rebased on #3680**.~~\n\nThis performs some light cleanup of the `checkProofOfStake` function to make it more consistent with the rest of the code make the error messages more accurate and useful.",
+      "url": "https://github.com/decred/dcrd/pull/3688"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3694,
+      "title": "stake: Minor improvements in IsTreasuryX tests.",
+      "author": "jholdstock",
+      "mergedAt": "2026-05-20T07:45:35Z",
+      "body": "I was late to the party reviewing [these recent changes](https://github.com/decred/dcrd/pull/3680) but I've taken a look anyway and here are a few minor things I noticed could be improved.\n\nUsing t.Run takes advantage of go tooling to prefix test error messages with the test name, rather than having to manually constructing the strings.",
+      "url": "https://github.com/decred/dcrd/pull/3694"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3689,
+      "title": "blockchain: Consistent overflow prevention.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-22T03:02:34Z",
+      "body": "~~**This requires ~~#3677~~ and is rebased on #3679, #3680, and #3688**.~~\n\nCurrently, all overflow detection is done inline in multiple places throughout the `blockchain` code.  It is more ergonomic, consistent, and less error prone to instead use well-tested funcs dedicated to that purpose instead.\n\nFurther, consensus code should ideally always use types of a specific size so there is no possibility of divergent behavior when compiled on different architectures due to differing upper bounds.  In general, unsigned types for values that can never be negative should always be preferred.\n\nSome o...",
+      "url": "https://github.com/decred/dcrd/pull/3689"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3693,
+      "title": "blockchain/standalone: Prepare v2.3.0",
+      "author": "davecgh",
+      "mergedAt": "2026-05-22T03:07:31Z",
+      "body": "This updates the `blockchain/standalone` module dependencies, the copyright year in the files modifies since the previous release, and serves as a base for `blockchain/standalone/v2.3.0`.\n\nThe updated direct dependencies in this commit are as follows:\n\n- github.com/decred/dcrd/wire@v1.7.5\n\nThe full list of updated direct and indirect dependencies since the previous `blockchain/standalone/v2.2.2` release are the same as above.\n\nFinally, all modules in the repository are tidied to ensure they are updated to use the latest versions hoisted forward as a result.",
+      "url": "https://github.com/decred/dcrd/pull/3693"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3690,
+      "title": "server: Perform addr related tasks after handshake.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-22T04:38:38Z",
+      "body": "This moves the logic related to requesting and advertising addresses to after the handshake completes as opposed to doing it during the handshake in the version message handler.\n\nIn practice, the overall effect is the same, but moving it to happen after the handshake has at least the following benefits:\n\n- It helps ensure no other messages are queued up or sent between the version and verack messages\n- It keeps the version handler focused on its primary purpose of negotiation and rejection of peers deemed to be unsuitable\n- It is easier to reason about the sequence of events",
+      "url": "https://github.com/decred/dcrd/pull/3690"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3692,
+      "title": "addrmgr: Implement stdlib net.Addr.",
+      "author": "davecgh",
+      "mergedAt": "2026-05-22T04:46:47Z",
+      "body": "**This is rebased on #3690**.\n\nThis adds the Network method to the `addrmgr.NetAddress` type so that it can be used as a stdlib `net.Addr`.",
+      "url": "https://github.com/decred/dcrd/pull/3692"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 236,
+      "title": "chainview: Add missing mutex unlock.",
+      "author": "jholdstock",
+      "mergedAt": "2026-05-04T18:00:59Z",
+      "url": "https://github.com/decred/dcrlnd/pull/236"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2635,
+      "title": "Ensure VSP fee payment errors are logged.",
+      "author": "jholdstock",
+      "mergedAt": "2026-05-26T15:10:27Z",
+      "body": "Prior to this change the error would be returned to the caller and never logged.",
+      "url": "https://github.com/decred/dcrwallet/pull/2635"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2636,
+      "title": "jsonrpc: Avoid nil pointer dereference.",
+      "author": "jholdstock",
+      "mergedAt": "2026-05-27T01:51:38Z",
+      "body": "This avoids a number of nil pointer dereferences by adding !nil checks before dereferencing. These checks are required for fields that are tagged with \"jsonrpcdefault\" because those fields will only have their default value if they have been omitted from the json string, not if they are explicitly set to \"null\".",
+      "url": "https://github.com/decred/dcrwallet/pull/2636"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 515,
+      "title": "Don't log nil error.",
+      "author": "jholdstock",
+      "mergedAt": "2026-05-28T02:22:23Z",
+      "url": "https://github.com/decred/vspd/pull/515"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 514,
+      "title": "webapi: Give server time to shutdown.",
+      "author": "jholdstock",
+      "mergedAt": "2026-05-30T05:14:07Z",
+      "body": "Passing an already canceled context into server.Shutdown means it has no time to shutdown.",
+      "url": "https://github.com/decred/vspd/pull/514"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 504,
+      "title": "More strict version checks",
+      "author": "jholdstock",
+      "mergedAt": "2026-05-30T05:16:56Z",
+      "body": "Checks were already in place for RPC version, but this was not sufficient to ensure that the binaries have actually been updated. New checks will now enforce the binary and RPC versions of the directly connected dcrd and dcrwallet, and also the dcrd which is backing the connected dcrwallets.",
+      "url": "https://github.com/decred/vspd/pull/504"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 22,
+      "title": "Drive wallet sync state from RpcSync gRPC notifications",
+      "author": "karamble",
+      "mergedAt": "2026-05-20T19:46:18Z",
+      "body": "## Summary\n- Replaces log-file polling + `blocksBehind` heuristics in `FetchWalletStatus` with an in-memory `SyncSnapshot` updated by typed dispatch on `RpcSyncResponse.NotificationType`.\n- Adds a supervisor goroutine in `main.go` that reopens the RpcSync stream on dashboard startup whenever the wallet is loaded, and reconnects with exponential backoff on failure.\n- Drops `ParseWalletLogsForRescan`, `CheckRescanProgress`, and the pending-rescan state. Frontend WebSocket is sole driver of `showSyncProgress`; polling becomes balance-only.\n- Adds `DaemonConnected` to `WalletStatus` and a disconne...",
+      "url": "https://github.com/karamble/dcrpulse/pull/22"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 24,
+      "title": "Fix header-fetch progress bar after RpcSync migration",
+      "author": "karamble",
+      "mergedAt": "2026-05-22T09:19:14Z",
+      "body": "## Summary\n\n- Header-fetch phase: accumulate `HeadersCount` instead of overwriting it; reset on `FETCHED_HEADERS_STARTED`.\n- `snapshotPayload` derives progress from a time ratio (`lastHeaderTime - firstHeaderTime`) / (`now - firstHeaderTime`), matching Decrediton's `AnimatedLinearProgressFull`.\n- `phaseProgress` returns `(0, 0)` for the headers phase; `SyncProgressBar.tsx` hides the \"Block X of Y\" sub-line when both heights are zero.\n- Rescan-phase behaviour is untouched.\n\nCloses #23.\n\n## Test plan\n\n- [x] Wipe wallet, create a fresh one via the wizard; observe the counter incrementing in 2000-...",
+      "url": "https://github.com/karamble/dcrpulse/pull/24"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 25,
+      "title": "Generate canonical 33-word Decred seed in the setup wizard",
+      "author": "karamble",
+      "mergedAt": "2026-05-22T09:31:10Z",
+      "body": "## Summary\n\n- Backport the 33-word seed default from `walletFunctionality` to master.\n- `seedLength` is in BYTES; the frontend was passing `33` (33 bytes -> 34 words). Pass `0` instead and let dcrwallet's `RecommendedSeedLen` (32 bytes -> 33 words) handle the zero case.\n- Drop the local default substitution in `GenerateSeedHandler` and the service.\n- Remove the wizard's invented \"birthday word\" copy / info box, and update labels to read \"33-word recovery phrase\" / \"all 33 words\".\n\nOut of scope (stays on `walletFunctionality`): restore-from-seed, sidebar gating, passphrase confirmation.\n\n## Tes...",
+      "url": "https://github.com/karamble/dcrpulse/pull/25"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "karamble/dcrpulse",
+      "count": 152,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "a6c16e9679cb",
+          "message": "Add a Process Unmanaged Tickets action to the staking view",
+          "author": "karamble",
+          "date": "2026-05-31T01:26:02Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/a6c16e9679cb9d192f38c3dc88ed511dbbc03f6f"
+        },
+        {
+          "sha": "cdabf29e7e7c",
+          "message": "Detect an existing DEX registration on seed restore",
+          "author": "karamble",
+          "date": "2026-05-30T22:16:26Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/cdabf29e7e7c7e8d976e8f5cde49e10c9084cbbc"
+        },
+        {
+          "sha": "c366724012c6",
+          "message": "Show a clear node-syncing message on the wallet page during dcrd IBD",
+          "author": "karamble",
+          "date": "2026-05-30T17:49:17Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/c366724012c62e319137b5c56ad1cb07b06bd34d"
+        },
+        {
+          "sha": "de24c81bd41d",
+          "message": "Push dcrd sync progress from block notifications",
+          "author": "karamble",
+          "date": "2026-05-30T15:19:52Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/de24c81bd41df46bec0e46251e8e028133e1358f"
+        },
+        {
+          "sha": "e9dbd6238115",
+          "message": "Verify the DCRDEX seed backup with random words",
+          "author": "karamble",
+          "date": "2026-05-30T14:09:36Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/e9dbd62381150988900650887c0e7d70db2fa1cc"
+        },
+        {
+          "sha": "efad5e2464cc",
+          "message": "Improve the DCRDEX wallet, deposits and seed backup",
+          "author": "karamble",
+          "date": "2026-05-30T14:02:15Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/efad5e2464cc89cb66cc639410d4a5e72d8be93b"
+        },
+        {
+          "sha": "f426dd23de72",
+          "message": "Clear stale DEX wallet-connection warnings on reconnect",
+          "author": "karamble",
+          "date": "2026-05-30T14:02:09Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/f426dd23de721562022f63507a6261b463349bbc"
+        },
+        {
+          "sha": "0b72f10befd1",
+          "message": "Explain the DEX app seed on the backup settings card",
+          "author": "karamble",
+          "date": "2026-05-30T12:13:11Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/0b72f10befd13e7cbea5e407f501d50b8eb071b7"
+        },
+        {
+          "sha": "e6e96aac8f15",
+          "message": "Explain the fidelity bond on the DEX registration screen",
+          "author": "karamble",
+          "date": "2026-05-30T11:48:49Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/e6e96aac8f15f023d0105dabd6c5ee8c51becdf3"
+        },
+        {
+          "sha": "a4eb832f8d9d",
+          "message": "Avoid repeated DEX server config requests",
+          "author": "karamble",
+          "date": "2026-05-30T11:48:45Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/a4eb832f8d9de818443066498fdc4ab080bca283"
+        },
+        {
+          "sha": "a8ffda6d02a7",
+          "message": "Make https links in Bison Relay chat clickable",
+          "author": "karamble",
+          "date": "2026-05-30T11:15:04Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/a8ffda6d02a7c2e31ceff9c73d31503e58eb6fc8"
+        },
+        {
+          "sha": "6b367be441ab",
+          "message": "Guide users to fund the DEX account before posting a bond",
+          "author": "karamble",
+          "date": "2026-05-30T11:14:32Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/6b367be441ab8281df36ae8fa40a2d2a1faf69af"
+        },
+        {
+          "sha": "37d4798b2e67",
+          "message": "Report VSP ticket sync results and confirm paid fees",
+          "author": "karamble",
+          "date": "2026-05-30T10:17:10Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/37d4798b2e67b174153dd253242502a1e3bd44aa"
+        },
+        {
+          "sha": "749d445ce49c",
+          "message": "Show the ticket purchase price in the My Tickets details",
+          "author": "karamble",
+          "date": "2026-05-29T21:28:49Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/749d445ce49c4a9f70093a15b4e281e72163cf42"
+        },
+        {
+          "sha": "4ae27bdadf89",
+          "message": "Use the Bison Relay and Bison Wallet brand marks in the main nav",
+          "author": "karamble",
+          "date": "2026-05-29T21:14:58Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/4ae27bdadf89855bdc268231b8b31c9f0f0624ee"
+        },
+        {
+          "sha": "c5d9d9205c01",
+          "message": "Show the spendable balance on the Privacy mixed card",
+          "author": "karamble",
+          "date": "2026-05-29T20:15:58Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/c5d9d9205c019b29fc10d279272bf1202a2200a8"
+        },
+        {
+          "sha": "4b1b47d027a0",
+          "message": "Mix the unmixed account while the ticket autobuyer runs",
+          "author": "karamble",
+          "date": "2026-05-29T20:11:00Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/4b1b47d027a0a46fefcb3f9b6a7918faff4d3ea1"
+        },
+        {
+          "sha": "5372682f8c19",
+          "message": "Show the real ticket price in the staking ticket list",
+          "author": "karamble",
+          "date": "2026-05-29T19:48:10Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/5372682f8c19a0b675e69916a43654373a46b5cd"
+        },
+        {
+          "sha": "9ce48c33fe35",
+          "message": "Fix autobuyer start failing with \"invalid passphrase\"",
+          "author": "karamble",
+          "date": "2026-05-29T19:16:36Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/9ce48c33fe356b6312c3cb46c94767ca013de173"
+        },
+        {
+          "sha": "b230b3b3d2e0",
+          "message": "Show sync and spending-lock as separate wallet-status indicators",
+          "author": "karamble",
+          "date": "2026-05-29T17:37:56Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/b230b3b3d2e0e54d0e8ddb889e266ea226e60715"
+        },
+        {
+          "sha": "0c1b1474cc4b",
+          "message": "Fix account unlock handling so mixing and the autobuyer coexist",
+          "author": "karamble",
+          "date": "2026-05-29T17:15:17Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/0c1b1474cc4bea12fa95ce9c7321f65d6f7c792b"
+        },
+        {
+          "sha": "e3dfd9e6be44",
+          "message": "Stop bundling the CoinShuffle++ solver; mix via network peers",
+          "author": "karamble",
+          "date": "2026-05-29T16:48:51Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/e3dfd9e6be44cae25364605967d4aea111aae977"
+        },
+        {
+          "sha": "296de75d2950",
+          "message": "Refresh account balances after sending a transaction",
+          "author": "karamble",
+          "date": "2026-05-29T14:24:52Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/296de75d295073770f20f78d2401658648372a4d"
+        },
+        {
+          "sha": "6d427efc8a26",
+          "message": "Send change to the unmixed account when spending mixed coins",
+          "author": "karamble",
+          "date": "2026-05-29T14:24:47Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/6d427efc8a26a68bca4d4947778dc30cc302ea6e"
+        },
+        {
+          "sha": "e9fe704226b3",
+          "message": "Resolve VSP pubkey by polling the VSP directly and persist its details",
+          "author": "karamble",
+          "date": "2026-05-29T13:19:03Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/e9fe704226b3a9bbe81e750f8034832a7b37a6c8"
+        },
+        {
+          "sha": "515d88265255",
+          "message": "Buy mixed tickets when privacy is enabled and keep spends out of the mixer's way",
+          "author": "karamble",
+          "date": "2026-05-29T12:59:12Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/515d882652558d189a34bd1417752f83b506aca7"
+        },
+        {
+          "sha": "9e48aff70483",
+          "message": "Run Politeia vote prep on demand behind a Vote modal",
+          "author": "karamble",
+          "date": "2026-05-29T11:12:49Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/9e48aff704839821ab139530fd3c9f31cf6d1012"
+        },
+        {
+          "sha": "06066a160cff",
+          "message": "Show community comments on proposal detail pages",
+          "author": "karamble",
+          "date": "2026-05-29T10:34:07Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/06066a160cff041aea640986669c0e2f15b26b23"
+        },
+        {
+          "sha": "78daa86116bc",
+          "message": "Retry the DEX login once after a bisonw write-timeout",
+          "author": "karamble",
+          "date": "2026-05-28T20:47:58Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/78daa86116bc757853142bf17a81591d74a76eac"
+        },
+        {
+          "sha": "74fa1e3577f9",
+          "message": "Show the bisonw version in the About panel",
+          "author": "karamble",
+          "date": "2026-05-28T07:29:57Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/74fa1e3577f92eecb20a54d903746101ee37aa6b"
+        },
+        {
+          "sha": "958848546160",
+          "message": "Add DCRDEX market-maker bots with a guided setup wizard",
+          "author": "karamble",
+          "date": "2026-05-27T20:01:34Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/95884854616090432f36a690c79dea2c28559a27"
+        },
+        {
+          "sha": "18614bb048ac",
+          "message": "Track DEX connection state from the live notification feed",
+          "author": "karamble",
+          "date": "2026-05-27T20:00:37Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/18614bb048acd01f03da396b55a4bcd68f29fc7f"
+        },
+        {
+          "sha": "3fcf84b6d67e",
+          "message": "Stream live spot prices into the DEX markets list",
+          "author": "karamble",
+          "date": "2026-05-27T17:01:25Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/3fcf84b6d67e8337ecafb54b8bd0a75f3eeef5d6"
+        },
+        {
+          "sha": "4461e78737e0",
+          "message": "Default the trade view to the DCR/BTC market",
+          "author": "karamble",
+          "date": "2026-05-27T14:25:50Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/4461e78737e04f74ecaef4827ea67aeb718937d1"
+        },
+        {
+          "sha": "bf782b9a998d",
+          "message": "Add a year selector to the treasury inflow/outflow chart",
+          "author": "karamble",
+          "date": "2026-05-27T13:45:42Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/bf782b9a998d6161d2d680b1e1d1c62acd50d349"
+        },
+        {
+          "sha": "16b0b1b6dc25",
+          "message": "Add a charting toolbar to the trade view",
+          "author": "karamble",
+          "date": "2026-05-27T13:15:14Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/16b0b1b6dc25b677313be719830f0432be1d2430"
+        },
+        {
+          "sha": "dacbf02edef1",
+          "message": "Add an interactive candlestick chart to the trade view",
+          "author": "karamble",
+          "date": "2026-05-27T13:05:22Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/dacbf02edef1792af7b61a7fa2ed1bef1876f33d"
+        },
+        {
+          "sha": "b29cb9524a58",
+          "message": "Keep the trading connection indicator correct across market switches",
+          "author": "karamble",
+          "date": "2026-05-27T11:39:15Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/b29cb9524a58afdcfc62acebc46697c5f0600152"
+        },
+        {
+          "sha": "edb0b4e552a4",
+          "message": "Move the DEX lock control into the sub-nav and drop the page header",
+          "author": "karamble",
+          "date": "2026-05-27T11:39:15Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/edb0b4e552a40f442a211466e8779b1b9bfcba80"
+        },
+        {
+          "sha": "5ef2d1df6706",
+          "message": "Explain trading-tier limits on the account page",
+          "author": "karamble",
+          "date": "2026-05-27T11:39:15Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/5ef2d1df6706b9299ff4be74cf0fe9026b2de25e"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/brclientd",
+      "count": 40,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "b42e5f168385",
+          "message": "Add /history/pm/clear to delete a DM's local history",
+          "author": "karamble",
+          "date": "2026-05-25T18:15:02Z",
+          "url": "https://github.com/karamble/brclientd/commit/b42e5f16838590e0c631362dc2078bec25abaf18"
+        },
+        {
+          "sha": "da15ad47a356",
+          "message": "Emit pm notifications from an in-process OnPMNtfn handler",
+          "author": "karamble",
+          "date": "2026-05-25T16:13:03Z",
+          "url": "https://github.com/karamble/brclientd/commit/da15ad47a356082cd9979305fe52a25b5fa7e6c8"
+        },
+        {
+          "sha": "f8080057f92e",
+          "message": "Add an off mode that deactivates resource hosting",
+          "author": "karamble",
+          "date": "2026-05-25T12:31:15Z",
+          "url": "https://github.com/karamble/brclientd/commit/f8080057f92ed116259c33fd1abfe00f6c6dd63a"
+        },
+        {
+          "sha": "a0758bd3f3a3",
+          "message": "Add status endpoints for clientrpc parity, moderation, avatar, templates",
+          "author": "karamble",
+          "date": "2026-05-24T21:37:01Z",
+          "url": "https://github.com/karamble/brclientd/commit/a0758bd3f3a3993b04a2be4673caf9d1a0c94d97"
+        },
+        {
+          "sha": "91f127c2bbc5",
+          "message": "Notify buyers and add order comments in the store",
+          "author": "karamble",
+          "date": "2026-05-24T18:56:39Z",
+          "url": "https://github.com/karamble/brclientd/commit/91f127c2bbc53c97890e8d879f974e3f92b4f962"
+        },
+        {
+          "sha": "5f3314712340",
+          "message": "Add store product/order management and digital downloads",
+          "author": "karamble",
+          "date": "2026-05-24T18:42:15Z",
+          "url": "https://github.com/karamble/brclientd/commit/5f3314712340cb08a3387e7b3348df49cc49e5fc"
+        },
+        {
+          "sha": "e44be8ce099d",
+          "message": "Add runtime-switchable simplestore hosting",
+          "author": "karamble",
+          "date": "2026-05-24T18:00:40Z",
+          "url": "https://github.com/karamble/brclientd/commit/e44be8ce099d21b033dcca8c156fbd4a129c1a86"
+        },
+        {
+          "sha": "63facb149e33",
+          "message": "Support subdirectory pages; clearer fetch-timeout message",
+          "author": "karamble",
+          "date": "2026-05-24T17:19:04Z",
+          "url": "https://github.com/karamble/brclientd/commit/63facb149e331ba89f50cf45a0ddddebc20650d3"
+        },
+        {
+          "sha": "d99a25e89082",
+          "message": "Add content-download and exchange-rate endpoints for paid embeds",
+          "author": "karamble",
+          "date": "2026-05-24T16:49:08Z",
+          "url": "https://github.com/karamble/brclientd/commit/d99a25e89082e20028856f42c45cbc0d37fa2eb1"
+        },
+        {
+          "sha": "a8147ea8bd77",
+          "message": "Add Bison Relay pages: host, fetch, and local CRUD",
+          "author": "karamble",
+          "date": "2026-05-24T10:48:34Z",
+          "url": "https://github.com/karamble/brclientd/commit/a8147ea8bd771be902efc432274f516019c06053"
+        },
+        {
+          "sha": "709ecb8b2221",
+          "message": "Rename /stats JSON keys from *_atoms to *_matoms",
+          "author": "karamble",
+          "date": "2026-05-24T09:57:39Z",
+          "url": "https://github.com/karamble/brclientd/commit/709ecb8b222115d2f332555608c095f481e3831c"
+        },
+        {
+          "sha": "8e19d8818546",
+          "message": "Surface post hearts via /posts/hearts + /posts/heart and post-heart-received event",
+          "author": "karamble",
+          "date": "2026-05-24T01:17:09Z",
+          "url": "https://github.com/karamble/brclientd/commit/8e19d8818546039fe75d33e8f77e6d30bc8b890b"
+        },
+        {
+          "sha": "1ed194d0cdd9",
+          "message": "Include comments when re-fetching a subscribed user's post",
+          "author": "karamble",
+          "date": "2026-05-24T00:39:58Z",
+          "url": "https://github.com/karamble/brclientd/commit/1ed194d0cdd910a5a3af57e4a705a45bb06533a6"
+        },
+        {
+          "sha": "0c96cc78130a",
+          "message": "Auto-subscribe to posts on fresh KX",
+          "author": "karamble",
+          "date": "2026-05-23T22:52:53Z",
+          "url": "https://github.com/karamble/brclientd/commit/0c96cc78130a60d94b617e4b7327c9921965842c"
+        },
+        {
+          "sha": "79fbe501def6",
+          "message": "Add Bison Relay group-chat (GC) surface",
+          "author": "karamble",
+          "date": "2026-05-23T22:48:16Z",
+          "url": "https://github.com/karamble/brclientd/commit/79fbe501def61060ea737562721ab8984c99adb9"
+        },
+        {
+          "sha": "f166855f4245",
+          "message": "Add RTDT realtime-voice surface (control + audio routing + WS)",
+          "author": "karamble",
+          "date": "2026-05-23T21:30:20Z",
+          "url": "https://github.com/karamble/brclientd/commit/f166855f4245da1e32bd1ec9aa2bc73e8d3cd4e9"
+        },
+        {
+          "sha": "cfca79d5cb37",
+          "message": "Add /stats/* endpoints and Tracker uptime tracking",
+          "author": "karamble",
+          "date": "2026-05-23T18:28:03Z",
+          "url": "https://github.com/karamble/brclientd/commit/cfca79d5cb37c1817652cbbf64f660a933284113"
+        },
+        {
+          "sha": "7947a6ea7157",
+          "message": "Add Files-tab backend: share-add/remove + downloads list/cancel + ntfns",
+          "author": "karamble",
+          "date": "2026-05-23T17:58:05Z",
+          "url": "https://github.com/karamble/brclientd/commit/7947a6ea7157bb74aab0cd4a6f9b416bfc643084"
+        },
+        {
+          "sha": "7974e4289e56",
+          "message": "Add post composer, comments, and shared-files endpoints",
+          "author": "karamble",
+          "date": "2026-05-23T17:34:20Z",
+          "url": "https://github.com/karamble/brclientd/commit/7974e4289e566950a1d49de63be898203e0f0b8e"
+        },
+        {
+          "sha": "62c5e92aeb29",
+          "message": "Add posts feed + body endpoints with embed-aware delivery",
+          "author": "karamble",
+          "date": "2026-05-23T15:40:38Z",
+          "url": "https://github.com/karamble/brclientd/commit/62c5e92aeb296ba2563c13ffe33472e435a5db99"
+        },
+        {
+          "sha": "ce3c8b9b06c2",
+          "message": "Add list-posts endpoint + posts-list-received event",
+          "author": "karamble",
+          "date": "2026-05-23T14:47:09Z",
+          "url": "https://github.com/karamble/brclientd/commit/ce3c8b9b06c24ff67d7eb5c7a5866dfa0a6a3fb4"
+        },
+        {
+          "sha": "3635e5ce1887",
+          "message": "Add posts subscribe/unsubscribe with bidirectional events",
+          "author": "karamble",
+          "date": "2026-05-23T14:36:25Z",
+          "url": "https://github.com/karamble/brclientd/commit/3635e5ce1887454a0b784105b4d52bec0e497148"
+        },
+        {
+          "sha": "3d2730c0ea32",
+          "message": "Notify on tip sent/received/failed with bruig wording",
+          "author": "karamble",
+          "date": "2026-05-23T13:39:50Z",
+          "url": "https://github.com/karamble/brclientd/commit/3d2730c0ea32cadbaccab620a4af569843d16760"
+        },
+        {
+          "sha": "7cce2f9a93b9",
+          "message": "Add 3-way KX endpoints and live notifications stream",
+          "author": "karamble",
+          "date": "2026-05-23T13:08:15Z",
+          "url": "https://github.com/karamble/brclientd/commit/7cce2f9a93b9c0fb67e5f19a2fe53bd176cb638b"
+        },
+        {
+          "sha": "969e5b9cccf2",
+          "message": "Add /contacts/kx-reset + /contacts/handshake endpoints",
+          "author": "karamble",
+          "date": "2026-05-23T12:37:17Z",
+          "url": "https://github.com/karamble/brclientd/commit/969e5b9cccf20be8872024cc81c87213c0565190"
+        },
+        {
+          "sha": "388add8f2450",
+          "message": "Add /contacts/rename endpoint for local nick aliases",
+          "author": "karamble",
+          "date": "2026-05-23T11:49:01Z",
+          "url": "https://github.com/karamble/brclientd/commit/388add8f2450b97fa198a8ed996458fb94c06c06"
+        },
+        {
+          "sha": "07d9f0d80407",
+          "message": "Cache seeder result across BR reconnect attempts",
+          "author": "karamble",
+          "date": "2026-05-23T11:13:31Z",
+          "url": "https://github.com/karamble/brclientd/commit/07d9f0d804074f6761fc686e1113e57ee79dd720"
+        },
+        {
+          "sha": "4a7234e1c6e6",
+          "message": "Defer dcrlnd connect to runtime; status server up first",
+          "author": "karamble",
+          "date": "2026-05-23T01:40:51Z",
+          "url": "https://github.com/karamble/brclientd/commit/4a7234e1c6e6c51ece5b0c060584690ce7f9716d"
+        },
+        {
+          "sha": "ddabfd7a4b97",
+          "message": "Add /files/send endpoint to dispatch attachments through SendFile",
+          "author": "karamble",
+          "date": "2026-05-23T00:44:52Z",
+          "url": "https://github.com/karamble/brclientd/commit/ddabfd7a4b97cfff15119fffdc7e3f99514224a3"
+        },
+        {
+          "sha": "b67cb66316fe",
+          "message": "Redeem brpik1 invite keys via /invites/redeem-key",
+          "author": "karamble",
+          "date": "2026-05-22T22:21:15Z",
+          "url": "https://github.com/karamble/brclientd/commit/b67cb66316feb3652991ed7a4e259865fc281ffd"
+        },
+        {
+          "sha": "a11ea71c2fb3",
+          "message": "Expose address book at /contacts",
+          "author": "karamble",
+          "date": "2026-05-22T21:42:23Z",
+          "url": "https://github.com/karamble/brclientd/commit/a11ea71c2fb3e3eb9ecec534b80110937a4c2740"
+        },
+        {
+          "sha": "9df445be20b8",
+          "message": "Expose paginated PM history at /history/pm",
+          "author": "karamble",
+          "date": "2026-05-22T21:27:17Z",
+          "url": "https://github.com/karamble/brclientd/commit/9df445be20b8dbec017115a7d0ddb8eb69f9e447"
+        },
+        {
+          "sha": "c3336393e5df",
+          "message": "Enable full clientrpc service surface",
+          "author": "karamble",
+          "date": "2026-05-22T21:07:45Z",
+          "url": "https://github.com/karamble/brclientd/commit/c3336393e5df0debb5e6283b244c555b01322f7f"
+        },
+        {
+          "sha": "90b2ae1ffcdd",
+          "message": "Add needs-identity stage for pre-setup",
+          "author": "karamble",
+          "date": "2026-05-22T20:21:12Z",
+          "url": "https://github.com/karamble/brclientd/commit/90b2ae1ffcdd5075d14b636e5f72bcc75323134c"
+        },
+        {
+          "sha": "b2fab38dda60",
+          "message": "Gate BR client startup on dcrlnd + LN channel readiness",
+          "author": "karamble",
+          "date": "2026-05-22T20:13:56Z",
+          "url": "https://github.com/karamble/brclientd/commit/b2fab38dda6051ed540227ea3df629ffe38711e3"
+        },
+        {
+          "sha": "c9cebb12379d",
+          "message": "Start BR client core and surface state via /status",
+          "author": "karamble",
+          "date": "2026-05-22T19:44:54Z",
+          "url": "https://github.com/karamble/brclientd/commit/c9cebb12379d8c6ba88c80343970f6401d160b0a"
+        },
+        {
+          "sha": "ba8c992a46a8",
+          "message": "Pre-create /app-data/brclientd in the runtime image",
+          "author": "karamble",
+          "date": "2026-05-22T19:14:09Z",
+          "url": "https://github.com/karamble/brclientd/commit/ba8c992a46a8af8ac00328abe56a3f2a89760eb8"
+        },
+        {
+          "sha": "568a23813545",
+          "message": "Bring up clientrpc with VersionService on the configured port",
+          "author": "karamble",
+          "date": "2026-05-22T18:39:24Z",
+          "url": "https://github.com/karamble/brclientd/commit/568a23813545bb265e13761eea08d7f047ff9e00"
+        },
+        {
+          "sha": "2e11c5acf04f",
+          "message": "Add identity setup endpoint with mTLS",
+          "author": "karamble",
+          "date": "2026-05-22T18:30:28Z",
+          "url": "https://github.com/karamble/brclientd/commit/2e11c5acf04f2dc63a289c46ae0e2fc571f21a1d"
+        },
+        {
+          "sha": "7e1a2726b0f9",
+          "message": "Initial commit",
+          "author": "karamble",
+          "date": "2026-05-22T18:12:06Z",
+          "url": "https://github.com/karamble/brclientd/commit/7e1a2726b0f9ef1dafc7ffd154444b4c3b3cc31a"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/braibot",
+      "count": 1,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "7ebb905b51da",
+          "message": "adjust model prices",
+          "author": "karamble",
+          "date": "2026-05-09T19:16:18Z",
+          "url": "https://github.com/karamble/braibot/commit/7ebb905b51daf6c17d88f9c8ef39d333f7c25892"
+        }
+      ]
+    }
+  ],
+  "releases": [],
+  "newRepos": [
+    {
+      "name": "karamble/brclientd",
+      "description": "Headless Bison Relay daemon powering the dcrpulse BR integration",
+      "createdAt": "2026-05-24T22:35:20Z",
+      "url": "https://github.com/karamble/brclientd"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "karamble",
+      "pullRequests": 3,
+      "commits": 81
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 17,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 9,
+      "commits": 0
+    }
+  ]
+}

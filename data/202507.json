@@ -1,0 +1,523 @@
+{
+  "month": "2025-07",
+  "from": "2025-07-01",
+  "to": "2025-07-31",
+  "harvestedAt": "2026-12-26T03:13:22Z",
+  "chain": {
+    "heightStart": 988202,
+    "heightEnd": 997166,
+    "blocks": 8965,
+    "transactions": 167003,
+    "ticketsBought": 44995,
+    "votes": 44730,
+    "revocations": 407,
+    "issuedDcr": 56192.76,
+    "supplyEndDcr": 17001274.26878023,
+    "feesDcr": 71.71,
+    "ticketPriceStartDcr": 247.18105216,
+    "ticketPriceEndDcr": 253.0245429,
+    "ticketPriceMinDcr": 244.11171211,
+    "ticketPriceMaxDcr": 257.20297543,
+    "ticketPoolStart": 41086,
+    "ticketPoolEnd": 41002,
+    "difficultyChangePct": 18.2
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 991872,
+      "date": "2025-07-13",
+      "amountDcr": 5815.78,
+      "txid": "7b8fdf9489f352dceda5706c3a6145eed11a9fed1923113960c651d8dac004bf",
+      "url": "https://data.dcr.pw/tx/7b8fdf9489f352dceda5706c3a6145eed11a9fed1923113960c651d8dac004bf"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "c3ec28a7e9379918",
+      "name": "Creative Direction A - Cypherpunk x Solarpunk",
+      "author": "darthschmitty",
+      "domain": "marketing",
+      "amountUsd": 1000,
+      "event": "published",
+      "date": "2025-07-24",
+      "url": "https://proposals.decred.org/record/c3ec28a7e9379918",
+      "summary": "## Creative Direction A: **Cypherpunk × Solarpunk**\n\n> **NOTE**  \n> This is **one** of three sibling signal proposals in Phase 2 of the Creative Refresh plan.  \n> *Phase 1 “Creative Refresh – Signal Vote”* can be reviewed here:  \n> <https://proposals.decred.org/record/c0eb75c>  \n> Stakeholders may vote **Yes** on any number of Creative Direction proposals.  \n> If more than one clears quorum (20 %) **and** approval (≥ 60 %), the direction with the **highest approval percentage** will be adopted for Phase 3 implementation.\n\n---\n\n## 1 · Summary (What)\n\nAdopt **“Cypherpunk × Solarpunk”** as Decred’s next visual & narrative system.\n\n* **Visual DNA** – A clean, future-forward aesthetic grounded in simplicity and optimism. Harmonize and complement the core palette of *Decred Blue* (trust) and *Governance Green* (renewal) with warm sunlight hues as contrast and balance.    \n* **Narrative Core** – the cypherpunk dream of self-sovereign finance meets a solarpunk vision of an abundant, tech-empowered society. It shows what the world could look like once trustless, stakeholder-driven infrastructure like Decred underpins our financial and legal systems.  \n* **Signature Motifs** – circuit-like v..."
+    },
+    {
+      "token": "c3ec28a7e9379918",
+      "name": "Creative Direction A - Cypherpunk x Solarpunk",
+      "author": "darthschmitty",
+      "domain": "marketing",
+      "amountUsd": 1000,
+      "event": "vote started",
+      "date": "2025-07-30",
+      "url": "https://proposals.decred.org/record/c3ec28a7e9379918",
+      "summary": "## Creative Direction A: **Cypherpunk × Solarpunk**\n\n> **NOTE**  \n> This is **one** of three sibling signal proposals in Phase 2 of the Creative Refresh plan.  \n> *Phase 1 “Creative Refresh – Signal Vote”* can be reviewed here:  \n> <https://proposals.decred.org/record/c0eb75c>  \n> Stakeholders may vote **Yes** on any number of Creative Direction proposals.  \n> If more than one clears quorum (20 %) **and** approval (≥ 60 %), the direction with the **highest approval percentage** will be adopted for Phase 3 implementation.\n\n---\n\n## 1 · Summary (What)\n\nAdopt **“Cypherpunk × Solarpunk”** as Decred’s next visual & narrative system.\n\n* **Visual DNA** – A clean, future-forward aesthetic grounded in simplicity and optimism. Harmonize and complement the core palette of *Decred Blue* (trust) and *Governance Green* (renewal) with warm sunlight hues as contrast and balance.    \n* **Narrative Core** – the cypherpunk dream of self-sovereign finance meets a solarpunk vision of an abundant, tech-empowered society. It shows what the world could look like once trustless, stakeholder-driven infrastructure like Decred underpins our financial and legal systems.  \n* **Signature Motifs** – circuit-like v..."
+    },
+    {
+      "token": "2d659158c4ed4850",
+      "name": "Creative Direction B - Cyberspace Cowboy",
+      "author": "darthschmitty",
+      "domain": "marketing",
+      "amountUsd": 1000,
+      "event": "published",
+      "date": "2025-07-24",
+      "url": "https://proposals.decred.org/record/2d659158c4ed4850",
+      "summary": "## Creative Direction B: **Cyberspace Cowboy**\n\n> **NOTE**  \n> This is **one** of three sibling signal proposals in Phase 2 of the Creative Refresh plan.  \n> *Phase 1 “Creative Refresh – Signal Vote”* can be reviewed here:  \n> <https://proposals.decred.org/record/c0eb75c>  \n> Stakeholders may vote **Yes** on any number of Creative Direction proposals.  \n> If more than one clears quorum (20 %) **and** approval (≥ 60 %), the direction with the **highest approval percentage** will be adopted for Phase 3 implementation.\n\n---\n\n## 1 · Summary (What)\n\nAdopt **“Cyberspace Cowboy”** as Decred’s next visual & narrative system.\n\n* **Visual DNA** – wide cinemascope compositions, a lone back-facing cowboy framed against a voxel desert; sun-baked oranges & yellows with a vivid digital cosmos overhead. Grain, subtle banding, and atmospherics provide a rich, retro-futurist finish.  \n* **Narrative Core** – the frontier spirit recast for the digital age: a lone rider traverses the open wilderness of self-sovereign finance, mapping uncharted territory so communities can settle and thrive. It embodies the pioneer ethos behind Decred’s permissionless governance and base layer sovereignty.  \n* **Signatu..."
+    },
+    {
+      "token": "2d659158c4ed4850",
+      "name": "Creative Direction B - Cyberspace Cowboy",
+      "author": "darthschmitty",
+      "domain": "marketing",
+      "amountUsd": 1000,
+      "event": "vote started",
+      "date": "2025-07-30",
+      "url": "https://proposals.decred.org/record/2d659158c4ed4850",
+      "summary": "## Creative Direction B: **Cyberspace Cowboy**\n\n> **NOTE**  \n> This is **one** of three sibling signal proposals in Phase 2 of the Creative Refresh plan.  \n> *Phase 1 “Creative Refresh – Signal Vote”* can be reviewed here:  \n> <https://proposals.decred.org/record/c0eb75c>  \n> Stakeholders may vote **Yes** on any number of Creative Direction proposals.  \n> If more than one clears quorum (20 %) **and** approval (≥ 60 %), the direction with the **highest approval percentage** will be adopted for Phase 3 implementation.\n\n---\n\n## 1 · Summary (What)\n\nAdopt **“Cyberspace Cowboy”** as Decred’s next visual & narrative system.\n\n* **Visual DNA** – wide cinemascope compositions, a lone back-facing cowboy framed against a voxel desert; sun-baked oranges & yellows with a vivid digital cosmos overhead. Grain, subtle banding, and atmospherics provide a rich, retro-futurist finish.  \n* **Narrative Core** – the frontier spirit recast for the digital age: a lone rider traverses the open wilderness of self-sovereign finance, mapping uncharted territory so communities can settle and thrive. It embodies the pioneer ethos behind Decred’s permissionless governance and base layer sovereignty.  \n* **Signatu..."
+    },
+    {
+      "token": "f991aa380105d240",
+      "name": "Creative Direction C - Minimalist Manga",
+      "author": "darthschmitty",
+      "domain": "marketing",
+      "amountUsd": 1000,
+      "event": "published",
+      "date": "2025-07-24",
+      "url": "https://proposals.decred.org/record/f991aa380105d240",
+      "summary": "## Creative Direction C: **Minimalist Manga**\n\n> **NOTE**  \n> This is **one** of three sibling signal proposals in Phase 2 of the Creative Refresh plan.  \n> *Phase 1 “Creative Refresh – Signal Vote”* can be reviewed here:  \n> <https://proposals.decred.org/record/c0eb75c>  \n> Stakeholders may vote **Yes** on any number of Creative Direction proposals.  \n> If more than one clears quorum (20 %) **and** approval (≥ 60 %), the direction with the **highest approval percentage** will be adopted for Phase 3 implementation.\n\n---\n\n## 1 · Summary (What)\n\nAdopt **“Minimalist Manga”** as Decred’s next visual & narrative system.\n\n* **Visual DNA** – stark black-and-white line art and awe-inspiring megastructure scale. A nearly monochrome aesthetic with occasional flashes of limited color (Blue, Green, Orange) to signal activity or depth.  Line-work is precise and purposeful; Depth and value are conveyed through sparse dot-matrix textures, evoking the tactile quality of printed manga.  \n* **Narrative Core** – inspired by hard-sci-fi manga (e.g., BLAME!), the style depicts monolithic architectures and endless data corridors. It reflects Decred’s ethos of stripped-down, rules-driven order: complexit..."
+    },
+    {
+      "token": "f991aa380105d240",
+      "name": "Creative Direction C - Minimalist Manga",
+      "author": "darthschmitty",
+      "domain": "marketing",
+      "amountUsd": 1000,
+      "event": "vote started",
+      "date": "2025-07-30",
+      "url": "https://proposals.decred.org/record/f991aa380105d240",
+      "summary": "## Creative Direction C: **Minimalist Manga**\n\n> **NOTE**  \n> This is **one** of three sibling signal proposals in Phase 2 of the Creative Refresh plan.  \n> *Phase 1 “Creative Refresh – Signal Vote”* can be reviewed here:  \n> <https://proposals.decred.org/record/c0eb75c>  \n> Stakeholders may vote **Yes** on any number of Creative Direction proposals.  \n> If more than one clears quorum (20 %) **and** approval (≥ 60 %), the direction with the **highest approval percentage** will be adopted for Phase 3 implementation.\n\n---\n\n## 1 · Summary (What)\n\nAdopt **“Minimalist Manga”** as Decred’s next visual & narrative system.\n\n* **Visual DNA** – stark black-and-white line art and awe-inspiring megastructure scale. A nearly monochrome aesthetic with occasional flashes of limited color (Blue, Green, Orange) to signal activity or depth.  Line-work is precise and purposeful; Depth and value are conveyed through sparse dot-matrix textures, evoking the tactile quality of printed manga.  \n* **Narrative Core** – inspired by hard-sci-fi manga (e.g., BLAME!), the style depicts monolithic architectures and endless data corridors. It reflects Decred’s ethos of stripped-down, rules-driven order: complexit..."
+    },
+    {
+      "token": "a4e62364d61fdc36",
+      "name": "High-bandwidth dedicated testnet nodes",
+      "author": "jholdstock",
+      "domain": "development",
+      "amountUsd": 3500,
+      "event": "published",
+      "date": "2025-07-11",
+      "url": "https://proposals.decred.org/record/a4e62364d61fdc36",
+      "summary": "## What\n\nThis proposal requests funding to deploy a set of seven publicly available testnet full nodes.\nThe nodes will be actively monitored and maintained for a period of 2 years.\n\n## Why\n\nA functioning testnet is important because it provides a safe environment for experimentation, debugging, and validating new features before deploying them to the live network (mainnet).\nAt time of writing there are between seven and nine [public full nodes running on testnet](https://testnet-nodes.jholdstock.uk/).\nThis limited number can lead to difficulty in finding peers with low-latency (important for PoS voting) and/or high-bandwidth (important for initial block download).\nCurrent testnet nodes are run by community volunteers with no guarantee that they will remain online.\n\n## How\n\nThe nodes will be hosted on VPS instances housed in seven different datacenters.\nThey will be available via both IPv4 and IPv6, each with 2GB/s symmetric bandwidth.\nDeployment and management will be via [Ansible](https://docs.ansible.com/ansible/latest/getting_started/introduction.html) scripts which will be made freely available on GitHub for anyone wishing to use or contribute to them.\n\n## When\n\nThe nodes will ..."
+    },
+    {
+      "token": "a4e62364d61fdc36",
+      "name": "High-bandwidth dedicated testnet nodes",
+      "author": "jholdstock",
+      "domain": "development",
+      "amountUsd": 3500,
+      "event": "vote started",
+      "date": "2025-07-22",
+      "url": "https://proposals.decred.org/record/a4e62364d61fdc36",
+      "summary": "## What\n\nThis proposal requests funding to deploy a set of seven publicly available testnet full nodes.\nThe nodes will be actively monitored and maintained for a period of 2 years.\n\n## Why\n\nA functioning testnet is important because it provides a safe environment for experimentation, debugging, and validating new features before deploying them to the live network (mainnet).\nAt time of writing there are between seven and nine [public full nodes running on testnet](https://testnet-nodes.jholdstock.uk/).\nThis limited number can lead to difficulty in finding peers with low-latency (important for PoS voting) and/or high-bandwidth (important for initial block download).\nCurrent testnet nodes are run by community volunteers with no guarantee that they will remain online.\n\n## How\n\nThe nodes will be hosted on VPS instances housed in seven different datacenters.\nThey will be available via both IPv4 and IPv6, each with 2GB/s symmetric bandwidth.\nDeployment and management will be via [Ansible](https://docs.ansible.com/ansible/latest/getting_started/introduction.html) scripts which will be made freely available on GitHub for anyone wishing to use or contribute to them.\n\n## When\n\nThe nodes will ..."
+    },
+    {
+      "token": "a4e62364d61fdc36",
+      "name": "High-bandwidth dedicated testnet nodes",
+      "author": "jholdstock",
+      "domain": "development",
+      "amountUsd": 3500,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 11335,
+      "no": 687,
+      "approvalPct": 94.3,
+      "turnoutPct": 29.2,
+      "quorumMet": true,
+      "date": "2025-07-30",
+      "url": "https://proposals.decred.org/record/a4e62364d61fdc36",
+      "summary": "## What\n\nThis proposal requests funding to deploy a set of seven publicly available testnet full nodes.\nThe nodes will be actively monitored and maintained for a period of 2 years.\n\n## Why\n\nA functioning testnet is important because it provides a safe environment for experimentation, debugging, and validating new features before deploying them to the live network (mainnet).\nAt time of writing there are between seven and nine [public full nodes running on testnet](https://testnet-nodes.jholdstock.uk/).\nThis limited number can lead to difficulty in finding peers with low-latency (important for PoS voting) and/or high-bandwidth (important for initial block download).\nCurrent testnet nodes are run by community volunteers with no guarantee that they will remain online.\n\n## How\n\nThe nodes will be hosted on VPS instances housed in seven different datacenters.\nThey will be available via both IPv4 and IPv6, each with 2GB/s symmetric bandwidth.\nDeployment and management will be via [Ansible](https://docs.ansible.com/ansible/latest/getting_started/introduction.html) scripts which will be made freely available on GitHub for anyone wishing to use or contribute to them.\n\n## When\n\nThe nodes will ..."
+    },
+    {
+      "token": "c0eb75cc3a6adf53",
+      "name": "Decred Creative Refresh - Signal Vote",
+      "author": "darthschmitty",
+      "domain": "design",
+      "amountUsd": 75000,
+      "event": "published",
+      "date": "2025-07-14",
+      "url": "https://proposals.decred.org/record/c0eb75cc3a6adf53",
+      "summary": "## Decred Creative Refresh – Signal Vote\n\n### **Author**\n\nAron Beierschmitt / Codex Venture Partners\nhttps://x.com/abearschmitt\n\n### **Overview**\n\nThis proposal seeks stakeholder approval to pursue a comprehensive creative refresh of Decred’s public-facing assets, per the scope outlined below, capped at **\\$75,000 USD** paid only upon project completion. If approved, the next proposal will ask the community to select one of the three proposed creative directions (**Solarpunk x Cypherpunk, Cyberspace Cowboy, or Minimalist Manga**). Work will then commence, followed by a final proposal seeking retroactive funding after delivery.\n\n### **Why?**\n\n**Decred's substance vastly exceeds its public perception.** Despite pioneering fully on-chain governance, maintaining a self-funded treasury, and achieving almost 10 years of continuous operation without a single hack or governance failure, Decred remains undervalued and overlooked. Our current messaging is fragmented across different platforms, technically dense, and fails to clearly communicate the profound value of our core innovations to a broader audience.\n\nThe accelerating adoption of artificial intelligence provides an unprecedented opp..."
+    },
+    {
+      "token": "c0eb75cc3a6adf53",
+      "name": "Decred Creative Refresh - Signal Vote",
+      "author": "darthschmitty",
+      "domain": "design",
+      "amountUsd": 75000,
+      "event": "vote started",
+      "date": "2025-07-14",
+      "url": "https://proposals.decred.org/record/c0eb75cc3a6adf53",
+      "summary": "## Decred Creative Refresh – Signal Vote\n\n### **Author**\n\nAron Beierschmitt / Codex Venture Partners\nhttps://x.com/abearschmitt\n\n### **Overview**\n\nThis proposal seeks stakeholder approval to pursue a comprehensive creative refresh of Decred’s public-facing assets, per the scope outlined below, capped at **\\$75,000 USD** paid only upon project completion. If approved, the next proposal will ask the community to select one of the three proposed creative directions (**Solarpunk x Cypherpunk, Cyberspace Cowboy, or Minimalist Manga**). Work will then commence, followed by a final proposal seeking retroactive funding after delivery.\n\n### **Why?**\n\n**Decred's substance vastly exceeds its public perception.** Despite pioneering fully on-chain governance, maintaining a self-funded treasury, and achieving almost 10 years of continuous operation without a single hack or governance failure, Decred remains undervalued and overlooked. Our current messaging is fragmented across different platforms, technically dense, and fails to clearly communicate the profound value of our core innovations to a broader audience.\n\nThe accelerating adoption of artificial intelligence provides an unprecedented opp..."
+    },
+    {
+      "token": "c0eb75cc3a6adf53",
+      "name": "Decred Creative Refresh - Signal Vote",
+      "author": "darthschmitty",
+      "domain": "design",
+      "amountUsd": 75000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 7037,
+      "no": 1528,
+      "approvalPct": 82.2,
+      "turnoutPct": 21,
+      "quorumMet": true,
+      "date": "2025-07-22",
+      "url": "https://proposals.decred.org/record/c0eb75cc3a6adf53",
+      "summary": "## Decred Creative Refresh – Signal Vote\n\n### **Author**\n\nAron Beierschmitt / Codex Venture Partners\nhttps://x.com/abearschmitt\n\n### **Overview**\n\nThis proposal seeks stakeholder approval to pursue a comprehensive creative refresh of Decred’s public-facing assets, per the scope outlined below, capped at **\\$75,000 USD** paid only upon project completion. If approved, the next proposal will ask the community to select one of the three proposed creative directions (**Solarpunk x Cypherpunk, Cyberspace Cowboy, or Minimalist Manga**). Work will then commence, followed by a final proposal seeking retroactive funding after delivery.\n\n### **Why?**\n\n**Decred's substance vastly exceeds its public perception.** Despite pioneering fully on-chain governance, maintaining a self-funded treasury, and achieving almost 10 years of continuous operation without a single hack or governance failure, Decred remains undervalued and overlooked. Our current messaging is fragmented across different platforms, technically dense, and fails to clearly communicate the profound value of our core innovations to a broader audience.\n\nThe accelerating adoption of artificial intelligence provides an unprecedented opp..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 703,
+      "title": "brclient: disable autocompact by default.",
+      "author": "dajohi",
+      "mergedAt": "2025-07-24T13:12:42Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/703"
+    },
+    {
+      "repo": "decred/dcrbounty",
+      "number": 100,
+      "title": "Add asilentwolf to HoF.",
+      "author": "jholdstock",
+      "mergedAt": "2025-07-24T08:34:13Z",
+      "url": "https://github.com/decred/dcrbounty/pull/100"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3497,
+      "title": "docker: Update image to golang:1.24.5-alpine3.22.",
+      "author": "davecgh",
+      "mergedAt": "2025-07-15T21:43:16Z",
+      "body": "This updates the docker image to golang:1.24.5-alpine3.22.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.24.5-alpine3.22\n1.24.5-alpine3.22: Pulling from library/golang\n...\nDigest: sha256:ddf52008bce1be455fe2b22d780b6693259aaf97b16383b6372f4b22dd33ad66\n...\n```\n\nAlternatively, the index digest may be confirmed directly on from the [multi-platform image](https://hub.docker.com/layers/library/golang/1.24.5-alpine3.22/images/sha256-44a637dca7f3632232d2a21e6d5091ba5e2bbdc4830be97f54eee76c204dee7f) for `golang:1.24.5-alpine3.22` on docker hub.",
+      "url": "https://github.com/decred/dcrd/pull/3497"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3267,
+      "title": "mm: Multi-hop Arbs",
+      "author": "martonp",
+      "mergedAt": "2025-07-02T06:03:40Z",
+      "body": "```\nlibxc: Support Market Trades and Inverse VWAP\n\nAdds features required for multi-hop arbs.\n\n- Market Trades are now supported.\n- Inverse VWAP, the same as VWAP but using the quote asset, is now\n  supported.\n- A ValidateTrade function is also added, to be able to determine prior\n  to placing an order if the order parameters are valid.\n- The Binance NOTIONAL and MIN_NOTIONAL filters are taken into account\n  when determining the validity of trade parameters.\n```\n\n```\nmm: Update exchange adaptor to support market trades\n```\n\n```\nmm: Add multi-hop strategy to arb market maker\n\nAdds the ability t...",
+      "url": "https://github.com/decred/dcrdex/pull/3267"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3297,
+      "title": "internal/adaptorsigs: Correct endianness conversion for DLEQ verification",
+      "author": "martonp",
+      "mergedAt": "2025-07-02T06:42:32Z",
+      "body": "Resolves intermittent failures in the `VerifyDLEQ` function where it would incorrectly report that ed25519 points do not match.\n\nThe root cause of the bug was an improper conversion of point coordinates from `*big.Int` (used by `dcr/dcrec`) to the fixed-size little-endian byte arrays required by the `filippo.io/edwards25519` library.\n\nThe `(*big.Int).Bytes()` method returns a variable-length big-endian slice that omits leading zeros. The previous code reversed this variable-length slice directly. This process is only correct by chance if the coordinate's value is large enough to occupy all 32 ...",
+      "url": "https://github.com/decred/dcrdex/pull/3297"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3301,
+      "title": "exchange_adaptor: Fix withdrawal amount race.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-07-03T04:29:01Z",
+      "body": "Fixes a race causing a test failure in #3300\n\nhttps://github.com/decred/dcrdex/actions/runs/15932258777/job/44943955714?pr=3300",
+      "url": "https://github.com/decred/dcrdex/pull/3301"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3303,
+      "title": "chore: fix some minor issues in comments",
+      "author": "bytetigers",
+      "mergedAt": "2025-07-09T04:15:16Z",
+      "body": "fix some minor issues in comments",
+      "url": "https://github.com/decred/dcrdex/pull/3303"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3305,
+      "title": "mm: Update run end time after each event",
+      "author": "martonp",
+      "mergedAt": "2025-07-10T04:49:25Z",
+      "body": "Updates the run end time along with each event update in order to avoid having a nil end time if the process is killed during a market making run.\n\nCloses #3227",
+      "url": "https://github.com/decred/dcrdex/pull/3305"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3294,
+      "title": "lexi: Upgrade, add, and delete indexes",
+      "author": "martonp",
+      "mergedAt": "2025-07-10T04:50:31Z",
+      "body": "Adds the ability to upgrade, add, and delete indexes in the lexi db. Instead of using the `Table.AddIndex` function to create indexes, the indexes are configured when creating a table using the `TableCfg` type below. This is needed in order to be able to upgrade the ETH transaction db to support user ops.\n\n``` golang\n// IndexCfg is the configuration for an index.\ntype IndexCfg struct {\n\t// Version is the version of the index. If a different version is passed\n\t// in since the last time the table was created, the index will be\n\t// re-created. FBytes must be used if an index is being upgraded.\n\tV...",
+      "url": "https://github.com/decred/dcrdex/pull/3294"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3222,
+      "title": "bworg: use Tivra's site for bisonwallet.org",
+      "author": "buck54321",
+      "mergedAt": "2025-07-10T10:17:37Z",
+      "body": "Tivra made this great little one-page site. I'm putting it up at bisonwallet.org for now. I'm opening the PR to give a place for people to recommend alterations.",
+      "url": "https://github.com/decred/dcrdex/pull/3222"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3260,
+      "title": "docs: add release notes for v1.0.3",
+      "author": "buck54321",
+      "mergedAt": "2025-07-10T10:27:27Z",
+      "url": "https://github.com/decred/dcrdex/pull/3260"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3308,
+      "title": "eth: Use value of one for gas estimate.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-07-22T05:06:21Z",
+      "body": "closes #3307\n\nbug introduced by https://github.com/decred/dcrdex/commit/98f845d4b5c60dc3568b4d6f0cb93d58b94ab704\n\nBecause a token has less decimals, accounts with less than 1e9 worth of token which may be $1000 if it has six decimals cannot get an estimate as they don't have the ability to send more. Just use 1 for estimate like the v0 contractor.",
+      "url": "https://github.com/decred/dcrdex/pull/3308"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3311,
+      "title": "libxc/binance: MATIC -> POL update",
+      "author": "martonp",
+      "mergedAt": "2025-07-22T05:08:17Z",
+      "body": "The ticker for the polygon ecosystem token was updated from MATIC to POL in the Binance API. This change updates the binance API code to account for this. It also makes the special handling of weth <-> eth mappings more generic.\n\nCloses #3310",
+      "url": "https://github.com/decred/dcrdex/pull/3311"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3312,
+      "title": "client/webserver: Pass cert as []byte to RedeemPrepaidBond",
+      "author": "martonp",
+      "mergedAt": "2025-07-22T05:08:30Z",
+      "body": "Previously the entire certificate was being passed as a string, causing core to think it was the file path of the certificate.\n\nCloses #3309",
+      "url": "https://github.com/decred/dcrdex/pull/3312"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3313,
+      "title": "mmui: Fix CEX surplus allocation bug",
+      "author": "martonp",
+      "mergedAt": "2025-07-22T05:09:27Z",
+      "body": "Removes a code duplication caused additional funds to be allocated to the CEX.",
+      "url": "https://github.com/decred/dcrdex/pull/3313"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3315,
+      "title": "chore: remove redundant words",
+      "author": "pingshuijie",
+      "mergedAt": "2025-07-22T11:40:34Z",
+      "body": "remove redundant words",
+      "url": "https://github.com/decred/dcrdex/pull/3315"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3319,
+      "title": "btc: Fix log format verb.",
+      "author": "jholdstock",
+      "mergedAt": "2025-07-28T01:57:39Z",
+      "url": "https://github.com/decred/dcrdex/pull/3319"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3318,
+      "title": "mm: Allow reconfig to 0 placements",
+      "author": "martonp",
+      "mergedAt": "2025-07-29T04:07:49Z",
+      "body": "Reconfiguring bots to 0 placements did not cancel existing orders because `MultiTrade` would return early when 0 placements are passed in.",
+      "url": "https://github.com/decred/dcrdex/pull/3318"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3322,
+      "title": "core: Use wallet fee rate for dynamic fee assets in SingleLotFees",
+      "author": "martonp",
+      "mergedAt": "2025-07-29T06:10:30Z",
+      "body": "Previously, `SingleLotFees` used the server rate for swap fees. For dynamic fee assets, the server provides the maximum fee rate, which led to excessively high spreads in the market making code due to inflated fees. This change updates `SingleLotFees` to use the wallet's fee rate for dynamic fee assets instead.",
+      "url": "https://github.com/decred/dcrdex/pull/3322"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3317,
+      "title": "lexi: Simplify upgrade API",
+      "author": "martonp",
+      "mergedAt": "2025-07-30T02:39:33Z",
+      "body": "- Gets rid of the upgrade function and exposes GetDBVersion and SetDBVersion instead.\n- Adds a badger.Txn argument to DeleteIndex and ReIndex to be able to do an upgrade and change the DB version in the same transaction.\n- Moves db version to the reserved prefixes.",
+      "url": "https://github.com/decred/dcrdex/pull/3317"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3324,
+      "title": "mmui: Incorrect allocation of dex surplus for running bots",
+      "author": "martonp",
+      "mergedAt": "2025-07-30T02:54:57Z",
+      "body": "Fixes the logic of allocating additional funds to dex when there is a deficit on the cex for a bot that is already running. The cex surplus block was duplicated, and there was no handling of dex surplus.",
+      "url": "https://github.com/decred/dcrdex/pull/3324"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3325,
+      "title": "btc: Log SingleLotRedeemFees estimates.",
+      "author": "jholdstock",
+      "mergedAt": "2025-07-31T02:08:03Z",
+      "body": "This logging already existed in the dcr package but it was absent in btc where it is arguably much more important (btc fees are a lot more variable and have much higher real world value).",
+      "url": "https://github.com/decred/dcrdex/pull/3325"
+    },
+    {
+      "repo": "decred/dcrtime",
+      "number": 98,
+      "title": "Digests' collection start time as servertimestamp.",
+      "author": "amass01",
+      "mergedAt": "2025-07-09T17:52:24Z",
+      "body": "Dcrtimed combines collection of digests in cycles, this commit\nreturns the start of this cycle as the `servertimestamp`, this value\nthen can be used again with the verify command to get all\nthe digests collected in the cycle.\n\nCloses #96",
+      "url": "https://github.com/decred/dcrtime/pull/98"
+    },
+    {
+      "repo": "decred/dcrtime",
+      "number": 101,
+      "title": "ditch `io/ioutil`.",
+      "author": "amass01",
+      "mergedAt": "2025-07-10T12:57:15Z",
+      "body": "closes #99 \ncloses #87",
+      "url": "https://github.com/decred/dcrtime/pull/101"
+    },
+    {
+      "repo": "decred/dcrtime",
+      "number": 102,
+      "title": "add flushtimestamp to verify calls",
+      "author": "amass01",
+      "mergedAt": "2025-07-11T16:56:38Z",
+      "body": "this commit adds a `flushtimestamp` to the single and batch verify digest \nand verify timestamp calls.\n\npart of #100",
+      "url": "https://github.com/decred/dcrtime/pull/102"
+    },
+    {
+      "repo": "decred/dcrtime",
+      "number": 103,
+      "title": "Add flushtimestamp to verify digest & timestamp.",
+      "author": "amass01",
+      "mergedAt": "2025-07-14T20:20:23Z",
+      "body": "This commit populates the `FlushTimestamp` on the backend's `FlushRecord`,\nand returns it in the verify digest and verify timestamp calls.\n\nCloses #100",
+      "url": "https://github.com/decred/dcrtime/pull/103"
+    },
+    {
+      "repo": "decred/dcrtime",
+      "number": 104,
+      "title": "Add wallet log.",
+      "author": "amass01",
+      "mergedAt": "2025-07-14T20:49:05Z",
+      "body": "This commit adds logger for the dcrwallet.\n\nCloses #62.",
+      "url": "https://github.com/decred/dcrtime/pull/104"
+    },
+    {
+      "repo": "decred/dcrtime",
+      "number": 105,
+      "title": "bump golanglint-ci.",
+      "author": "amass01",
+      "mergedAt": "2025-07-18T17:31:54Z",
+      "url": "https://github.com/decred/dcrtime/pull/105"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2496,
+      "title": "chore: fix some minor issues in comments",
+      "author": "kaifulee",
+      "mergedAt": "2025-07-11T12:53:14Z",
+      "body": "fix some minor issues in comments",
+      "url": "https://github.com/decred/dcrwallet/pull/2496"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2497,
+      "title": "refactor: use maps.Clone to simplify code",
+      "author": "socialsister",
+      "mergedAt": "2025-07-16T04:19:29Z",
+      "body": "There is a [new function](https://pkg.go.dev/maps@go1.21.1#Clone) added in the go1.21 standard library, which can make the code more concise and easy to read.",
+      "url": "https://github.com/decred/dcrwallet/pull/2497"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 26,
+      "title": "simplify code in asset pkg, remove unnecessary code",
+      "author": "itswisdomagain",
+      "mergedAt": "2025-07-17T04:17:45Z",
+      "body": "Resolves #24.\n\nThe existing `asset/dcr` folder has the majority of the code we want to keep, so just moved over required code from the now-defunct `asset` folder to the `asset/dcr` folder, and moved the `asset/dcr` folder one level up, eliminating the `asset` folder completely.\n\nCan as well rename the `dcr` folder to `asset` but preferably in a subsequent PR, so this diff looks small and straightforward.",
+      "url": "https://github.com/decred/libwallet/pull/26"
+    }
+  ],
+  "commits": [],
+  "releases": [],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "martonp",
+      "pullRequests": 11,
+      "commits": 0
+    },
+    {
+      "login": "amass01",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "bytetigers",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "itswisdomagain",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "kaifulee",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "pingshuijie",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "socialsister",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

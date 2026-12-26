@@ -1,0 +1,507 @@
+{
+  "month": "2025-05",
+  "from": "2025-05-01",
+  "to": "2025-05-31",
+  "harvestedAt": "2026-12-26T03:13:15Z",
+  "chain": {
+    "heightStart": 970674,
+    "heightEnd": 979541,
+    "blocks": 8868,
+    "transactions": 171667,
+    "ticketsBought": 45172,
+    "votes": 44066,
+    "revocations": 567,
+    "issuedDcr": 56948.43,
+    "supplyEndDcr": 16890035.76825683,
+    "feesDcr": 125.37,
+    "ticketPriceStartDcr": 362.53846775,
+    "ticketPriceEndDcr": 225.82556203,
+    "ticketPriceMinDcr": 197.01878483,
+    "ticketPriceMaxDcr": 348.04133531,
+    "ticketPoolStart": 40987,
+    "ticketPoolEnd": 40679,
+    "difficultyChangePct": -25.3
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 972288,
+      "date": "2025-05-06",
+      "amountDcr": 5600.24,
+      "txid": "d212d85b2737c6576aabb5c80e00c8e79dc3b67e015c665aff02fedd5437f619",
+      "url": "https://data.dcr.pw/tx/d212d85b2737c6576aabb5c80e00c8e79dc3b67e015c665aff02fedd5437f619"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "5a29dafb02c4ec2a",
+      "name": "BRaiBot AI Bot for BisonRelay",
+      "author": "karamblez",
+      "domain": "development",
+      "amountUsd": 3240,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 8345,
+      "no": 935,
+      "approvalPct": 89.9,
+      "turnoutPct": 22.1,
+      "quorumMet": true,
+      "date": "2025-05-07",
+      "url": "https://proposals.decred.org/record/5a29dafb02c4ec2a",
+      "summary": "**1. Introduction**\n\nThis proposal seeks compensation for the work being performed on BRaiBot.\n\nBRaiBot aims to be an accessible AI assistant operating within Bison Relay (BR). BRaiBot provides BR users with AI-powered generation tools (image, video and speech generation). The Bot utilizes Decred (DCR) for its operational funding through a user-tipping mechanism, demonstrating a practical use case for DCR within the BR ecosystem.\n\n**2. Why**\n\nBRaiBot offers access to powerful AI generation tools in a secure and private communication platform directly within the BR interface. Furthermore, there is a continuous need for practical applications demonstrating the utility of  Decred and its Lightning Network implementation. BraiBot addresses both these points by:\nProviding a user-friendly interface for various AI tasks directly within Bison Relay DMs.\n\nIntegrating a Decred-based tipping system, allowing users to fund their usage and showcasing DCR and Lightning Network utility in a real-world application.\n\nThe Bot is available to users who joined the BisonRelay Group Chat. But it is also possible to run your own bot, disable the billing function in the configuration file and use it as  y..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 614,
+      "title": "clients: support async page fetching",
+      "author": "miki-totefu",
+      "mergedAt": "2025-05-05T15:13:06Z",
+      "body": "An async fetch replaces a section of the page with content without full\npage reload. Example syntax:\n\n--form--\ntype=\"action\" value=\"/remote/resource\"\ntype=\"submit\" label=\"Submit Invoice\"\ntype=\"asynctarget\" value=\"section_one\"\n--/form--\n\n--section id=section_one --\n--/section--\n\nWhen the form is submitted, brclient/bruig fetches the contents of\n/remote/resource, then replaces everything inside #section_one with it.\n\nSections and forms should not be nested (that is unsupported).",
+      "url": "https://github.com/companyzero/bisonrelay/pull/614"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 662,
+      "title": "bruig: Add attachment and emojis to comments and replies",
+      "author": "alexlyp",
+      "mergedAt": "2025-05-06T12:03:25Z",
+      "body": "close #661",
+      "url": "https://github.com/companyzero/bisonrelay/pull/662"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 697,
+      "title": "build: bump dcrlnd dep",
+      "author": "miki-totefu",
+      "mergedAt": "2025-05-13T16:17:48Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/697"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 698,
+      "title": "[brclient] add auto wallet unlock",
+      "author": "vctt94",
+      "mergedAt": "2025-05-16T17:05:05Z",
+      "body": "This PR adds the ability to auto-unlock ln-wallets when a `pass.txt` file exists in the ln-wallet internal directory.\n\nIt also updates the dcrlnd dependency to include: https://github.com/decred/dcrlnd/commit/bacc1d2cabca5ec5fcbc3b2c7c48002f3db8c38f, which fixes the gap limit when dcrlnd wallet is unlocking.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/698"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 699,
+      "title": "[brclient] fix hanging on compacting db state",
+      "author": "vctt94",
+      "mergedAt": "2025-05-22T14:43:25Z",
+      "body": "after https://github.com/companyzero/bisonrelay/commit/485805eda93091023c8193e1a0ecf46156e8a1ec it is possible brclient will hang on compactingDb or migratingDb state.\n\nThis PR fixes it",
+      "url": "https://github.com/companyzero/bisonrelay/pull/699"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 700,
+      "title": "brclient: fix shadowed gc name check",
+      "author": "alexlyp",
+      "mergedAt": "2025-05-22T17:18:51Z",
+      "body": "Fix issue with opening incorrect gc windows with /q when prefix matches another",
+      "url": "https://github.com/companyzero/bisonrelay/pull/700"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 740,
+      "title": "chore: make function comment match function name",
+      "author": "welfuture",
+      "mergedAt": "2025-05-06T15:41:09Z",
+      "body": "make function comment match function name",
+      "url": "https://github.com/crypto-power/cryptopower/pull/740"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 741,
+      "title": "update ubuntu 20.04 to 24.04",
+      "author": "dreacot",
+      "mergedAt": "2025-05-06T16:01:17Z",
+      "body": "[The Ubuntu 20.04 Actions runner image will begin deprecation on 2025-02-01 and will be fully unsupported by 2025-04-15](https://github.com/actions/runner-images/issues/11101#top)",
+      "url": "https://github.com/crypto-power/cryptopower/pull/741"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 739,
+      "title": "update dcrwallet to v4.3.1",
+      "author": "dreacot",
+      "mergedAt": "2025-05-06T16:03:42Z",
+      "body": "closes #641",
+      "url": "https://github.com/crypto-power/cryptopower/pull/739"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3235,
+      "title": "multi: house cleaning and bug fixes",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-05-06T03:53:49Z",
+      "body": "1. Bug fixes\n2. Typo fixes\n3. Clean up",
+      "url": "https://github.com/decred/dcrdex/pull/3235"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3261,
+      "title": "refactor: use slices.Contains to simplify code",
+      "author": "findnature",
+      "mergedAt": "2025-05-09T05:59:57Z",
+      "body": "There is a [new function](https://pkg.go.dev/slices@go1.21.0#Contains) added in the go1.21 standard library, which can make the code more concise and easy to read.",
+      "url": "https://github.com/decred/dcrdex/pull/3261"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3263,
+      "title": "client: Deserialize Firo blocks from wire bytes",
+      "author": "dev-warrior777",
+      "mergedAt": "2025-05-12T03:58:46Z",
+      "body": "Fix: #3252\n\n    De-serialize:\n\t- header: for either regtest, mainnet or testnet\n\t- minimally: all Firo transaction types to reach the start of the next transaction in a block stream.\n\t- fully: Normal transparent transactions\n\n\tReturn de-serialized header and any Normal transparent\n\ttransactions as wire.MsgTx's",
+      "url": "https://github.com/decred/dcrdex/pull/3263"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3270,
+      "title": "chore: remove redundant word in comment",
+      "author": "eveneast",
+      "mergedAt": "2025-05-12T04:01:19Z",
+      "body": "remove redundant word in comment",
+      "url": "https://github.com/decred/dcrdex/pull/3270"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2769,
+      "title": "multi: Add fee rate estimate oracle for tatanka",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-05-12T04:58:59Z",
+      "body": "This PR adds the `txfeerates` pkg that provided external fee rate estimates for `tatanka`. To test this PR, use the test at `dex/feerates/oracle_test.go`\n\nChains with `mainnet` and `testnet` coverage are: `btc`, `doge`, `dcr`, `eth`, `ltc`, `dash`, `bch`, `zcash`. Some fee estimate sources require Free API keys that can be generated on the provider's site.\n\nCloses #2726",
+      "url": "https://github.com/decred/dcrdex/pull/2769"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3236,
+      "title": "tatanka: Improve client connection maintenance",
+      "author": "martonp",
+      "mergedAt": "2025-05-13T01:53:04Z",
+      "body": "Starts some groundwork on making the client connection to the mesh more robust.\n\n- Adds an http request to the tatanka node that allows clients to fetch its whitelist.\n- Client connection maintains two connections to the mesh, one primary and one secondary.\n- The primary connection is used for sending messages and subscribing to topics. The secondary connection is maintained for quick failover.\n- Updates the client connect request to include a set of initial subscriptions.\n- Adds a UpdateSubscriptions request to update all the subscriptions of a client in a single request. This is useful when ...",
+      "url": "https://github.com/decred/dcrdex/pull/3236"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2809,
+      "title": "mm/libxc: Coinbase",
+      "author": "martonp",
+      "mergedAt": "2025-05-14T06:43:56Z",
+      "body": "Integrates the Coinbase API into market making.",
+      "url": "https://github.com/decred/dcrdex/pull/2809"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3273,
+      "title": "refactor: use the built-in max/min to simplify the code",
+      "author": "cuinix",
+      "mergedAt": "2025-05-16T04:48:08Z",
+      "body": "In Go 1.21, the standard library includes built-in [max/min](https://pkg.go.dev/builtin@go1.21.0#max) function, which can greatly simplify the code.",
+      "url": "https://github.com/decred/dcrdex/pull/3273"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3274,
+      "title": "Update project readme and docs with `brew install` for Bison Wallet",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-05-19T06:00:37Z",
+      "body": "https://github.com/decred/dcrdex/commit/07c5770d740ac30cf2dd87bf494478c9f390b60c depends on https://github.com/Homebrew/homebrew-cask/pull/212672 (merged)",
+      "url": "https://github.com/decred/dcrdex/pull/3274"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3264,
+      "title": "multi: Update macdrive -> Darwinkit",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-05-19T07:35:30Z",
+      "body": "This PR upgrades the existing `macdrive` to `darwinkit` with some refactoring.\n\n`Darwinkit` is the new implementation of MacOS libraries in Go and it removed/updated a lot of the existing methods in the previous go library.\n\nAlso, there have been changes in how certain types behave, e.g webview (It refuses to load until is is put into a window, this particular behavior causes a white screen until the page is fully loaded)\n\n<img width=\"1680\" alt=\"Screenshot 2025-05-05 at 9 31 26 AM\" src=\"https://github.com/user-attachments/assets/3147340c-1c94-4ecf-b1e7-76cc1841b4ce\" />\n\nBefore now, this is wha...",
+      "url": "https://github.com/decred/dcrdex/pull/3264"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3272,
+      "title": "client: Always set default config values.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-05-19T08:27:39Z",
+      "body": "Existing wallets aren't having default settings set when loading. The settings are only saved when creating or re configuring. This checks every load that the wallet has all defaults.",
+      "url": "https://github.com/decred/dcrdex/pull/3272"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2891,
+      "title": "mm: Internal transfers",
+      "author": "martonp",
+      "mergedAt": "2025-05-19T10:04:46Z",
+      "body": "```\nThis diff updates the market maker to attempt to reallocate available funds\nto bots before doing a deposit or a withdrawal. For example, if a deposit\nis required, and the user has additional available funds on the CEX that are\nnot allocated to any bots, funds will be allocated to the bot on the CEX\nand unallocated from the bot on the wallet to simulate a deposit. Bots may\nbe configured to only attempt these \"internal transfers\", to attempt both\ninternal and external transfers, or to do no rebalancing at all.\n```\n\n<img width=\"951\" alt=\"Screenshot 2024-11-01 at 11 22 03 AM\" src=\"https://gith...",
+      "url": "https://github.com/decred/dcrdex/pull/2891"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3280,
+      "title": "multi: send notifications for change in DEX account status",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-05-21T04:33:07Z",
+      "body": "When a DEX account is disabled or enabled, it could cause stale data/state to be displayed on the market page/other pages since there's no feedback on the action carried out.\n\nThis PR adds a notification for account status toggles. Once the FE receives this notification, user data is retrieved, and the market page is refreshed to reflect the current state.\n\nThis is an extension of the fix introduced in https://github.com/decred/dcrdex/pull/3037.",
+      "url": "https://github.com/decred/dcrdex/pull/3280"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3081,
+      "title": "mm: Add live config and balance updates for running bots",
+      "author": "martonp",
+      "mergedAt": "2025-05-22T05:52:11Z",
+      "body": "This change introduces live balance and configuration updates\nfor active bots, along with UI improvements. Starting bots and bot\nbalance allocation now occurs on the 'mmsettings' page (instead of\nthe main 'mm' page). Two allocation options are now available:\n\n- Quick config: Set buffers based on the number of lots to match on\n  the same side before funds run low. Also possible to set a slippage\n  buffer for the quote asset and fee reserves for EVM assets.\n- Manual config: Specify exact asset amounts to allocate to the bot.\n\n<img width=\"1222\" alt=\"Screenshot 2025-02-11 at 12 19 17 PM\" src=\"http...",
+      "url": "https://github.com/decred/dcrdex/pull/3081"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3278,
+      "title": "multi: house cleaning and bug fixes",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-05-22T06:01:48Z",
+      "body": "This PR fixes over 40% of issues reported by `golangci-lint -c ./.golangci.yml run`.\n\nCommits include fixes for bugs e.g (https://github.com/decred/dcrdex/commit/c0e05fb0f9f05ccfdfab56ab32af3e8418546651, https://github.com/decred/dcrdex/commit/548524eb696b718c7d31dca9f5c3fdccb5972b18, https://github.com/decred/dcrdex/commit/0c588f35cf27786e822017ccd2b0370f94b6be16), code improvements, removal or commenting of unused var/methods.\n\nCloses #3276",
+      "url": "https://github.com/decred/dcrdex/pull/3278"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3244,
+      "title": "tatanka: Use orderbook.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-05-22T07:21:34Z",
+      "body": "~Currently built on #3236~",
+      "url": "https://github.com/decred/dcrdex/pull/3244"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3287,
+      "title": "multi: add `/buildinfo` endpoint and refactor",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-05-23T07:41:14Z",
+      "body": "This PR introduces a new API endpoint to ensure a consistent reporting of the Bison Wallet build ID.\n\nCloses https://github.com/decred/dcrdex/issues/3088",
+      "url": "https://github.com/decred/dcrdex/pull/3287"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3285,
+      "title": "refactor: use slices.Contains to simplify code",
+      "author": "pullmerge",
+      "mergedAt": "2025-05-26T04:34:55Z",
+      "body": "There is a [new function](https://pkg.go.dev/slices@go1.21.0#Contains) added in the go1.21 standard library, which can make the code more concise and easy to read.",
+      "url": "https://github.com/decred/dcrdex/pull/3285"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 227,
+      "title": "fix gap limit set as 0",
+      "author": "vctt94",
+      "mergedAt": "2025-05-02T11:25:21Z",
+      "body": "When using dcrlnd as a daemon, the config builder sets the gap limit to 0, causing the wallet to crash.\n\nThis PR fixes the issue.",
+      "url": "https://github.com/decred/dcrlnd/pull/227"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 228,
+      "title": "dcrwallet: Disable mixing by default",
+      "author": "matheusd",
+      "mergedAt": "2025-05-07T09:53:26Z",
+      "body": "The existing LN interfaces (dcrlncli, decrediton, gRPC) do not support mixing from an embedded wallet instance. This commits disables mixing to avoid unnecessary load in dcrlnd wallets.",
+      "url": "https://github.com/decred/dcrlnd/pull/228"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2488,
+      "title": "refactor: use slices.Contains to simplify code",
+      "author": "findnature",
+      "mergedAt": "2025-05-02T13:46:14Z",
+      "body": "There is a [new function](https://pkg.go.dev/slices@go1.21.0#Contains) added in the go1.21 standard library, which can make the code more concise and easy to read.",
+      "url": "https://github.com/decred/dcrwallet/pull/2488"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2490,
+      "title": "Check that consolidate output is not dust",
+      "author": "jrick",
+      "mergedAt": "2025-05-07T20:00:38Z",
+      "body": "One of consolidate's uses is to sweep up existing dust.  It would be quite ironic for it to create an additional dust output.\n\nAdding this dust check also causes consolidate to error sooner when the estimated fee is greater than the total input sum, preventing creating a transaction output with a negative amount.\n\nCloses #2489.",
+      "url": "https://github.com/decred/dcrwallet/pull/2490"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2382,
+      "title": "chore: make function comment match function names",
+      "author": "tongjicoder",
+      "mergedAt": "2025-05-27T14:30:37Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2382"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 27,
+      "title": "cgo: Reencrypt seed on pw change.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-05-14T04:18:12Z",
+      "url": "https://github.com/decred/libwallet/pull/27"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "karamble/braibot",
+      "count": 8,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "b6deaa8d976c",
+          "message": "reflect model selection in help command for user and group chat contexts",
+          "author": "karamble",
+          "date": "2025-05-23T14:50:30Z",
+          "url": "https://github.com/karamble/braibot/commit/b6deaa8d976c2fc44d7e5c9f4506896aee836d33"
+        },
+        {
+          "sha": "725180883586",
+          "message": "fix balance handling with zkidentity uids",
+          "author": "karamble",
+          "date": "2025-05-23T13:09:33Z",
+          "url": "https://github.com/karamble/braibot/commit/72518088358646358906b8122d07e1159ffb13d3"
+        },
+        {
+          "sha": "4dc808ddb325",
+          "message": "add audio note processing for ai commands",
+          "author": "karamble",
+          "date": "2025-05-23T10:58:06Z",
+          "url": "https://github.com/karamble/braibot/commit/4dc808ddb32588933cd7ccd6bf383e07d11a76db"
+        },
+        {
+          "sha": "34964fd8382c",
+          "message": "add wiki navigation",
+          "author": "karamble",
+          "date": "2025-05-22T10:51:36Z",
+          "url": "https://github.com/karamble/braibot/commit/34964fd8382c2cf3d7f0bde3d0de81404d9210c6"
+        },
+        {
+          "sha": "7aa87a9ae4a9",
+          "message": "add wiki n8n integration guide",
+          "author": "karamble",
+          "date": "2025-05-22T10:48:10Z",
+          "url": "https://github.com/karamble/braibot/commit/7aa87a9ae4a95f6cc723f4103d08736f0916ff57"
+        },
+        {
+          "sha": "efa12ce818b7",
+          "message": "add n8n workflows and wiki (#36)",
+          "author": "karamble",
+          "date": "2025-05-22T10:33:13Z",
+          "url": "https://github.com/karamble/braibot/commit/efa12ce818b7c5712a0c6efbfb29e4f9e4bc45a5"
+        },
+        {
+          "sha": "1017ba4c43b9",
+          "message": "add groupchat functionality",
+          "author": "karamble",
+          "date": "2025-05-21T10:21:56Z",
+          "url": "https://github.com/karamble/braibot/commit/1017ba4c43b9797731ce17970610555587cefafb"
+        },
+        {
+          "sha": "13c78b9949b2",
+          "message": "add ai command with webhook for n8n (#34)",
+          "author": "karamble",
+          "date": "2025-05-17T18:38:33Z",
+          "url": "https://github.com/karamble/braibot/commit/13c78b9949b2274d6dbad2ce3f7f5bf7fa9d6d47"
+        }
+      ]
+    }
+  ],
+  "releases": [],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "karamble",
+      "pullRequests": 0,
+      "commits": 8
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 7,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "vctt94",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "alexlyp",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "dreacot",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "findnature",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "miki-totefu",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "cuinix",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dev-warrior777",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "eveneast",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "matheusd",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "pullmerge",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "tongjicoder",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "welfuture",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

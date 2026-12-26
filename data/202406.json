@@ -1,0 +1,1639 @@
+{
+  "month": "2024-06",
+  "from": "2024-06-01",
+  "to": "2024-06-30",
+  "harvestedAt": "2026-12-26T03:12:26Z",
+  "chain": {
+    "heightStart": 874421,
+    "heightEnd": 883033,
+    "blocks": 8613,
+    "transactions": 155843,
+    "ticketsBought": 43436,
+    "votes": 42938,
+    "revocations": 407,
+    "issuedDcr": 64900.13,
+    "supplyEndDcr": 16224013.35336129,
+    "feesDcr": 76.45,
+    "ticketPriceStartDcr": 279.82097772,
+    "ticketPriceEndDcr": 239.74777842,
+    "ticketPriceMinDcr": 237.378216,
+    "ticketPriceMaxDcr": 282.54374119,
+    "ticketPoolStart": 41653,
+    "ticketPoolEnd": 41012,
+    "difficultyChangePct": -12.3
+  },
+  "treasury": [],
+  "proposals": [
+    {
+      "token": "5895e7004861c450",
+      "name": "Decred Gaming: Integrating Pong & RPS with Bison Relay Betting",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 13500,
+      "event": "published",
+      "date": "2024-06-26",
+      "url": "https://proposals.decred.org/record/5895e7004861c450",
+      "summary": "## Introduction\n\nThis proposal aims to develop Decred-integrated games, starting with Pong and Rock-Paper-Scissors, featuring decentralized betting through Bison Relay. By leveraging Bison Relay's decentralized communication and secure payment handling, I will create a decentralized and non-custodial betting system, offering a novel gaming experience.\n\n## Who\n\n  - Victor Duarte (@vctt) - Decred contributor since 2017.\n\n## Why\n\nThe gaming industry is forecasted to reach US\\$455.30bn in 2024, and the online gambling market is projected to reach US$100.90bn this year. Cryptocurrencies are becoming an integral part of both industries through web3 projects. We can do better!\n\nBison Relay is a remarkable piece of technology with out-of-the-box payment and decentralized communication capabilities. We already have bots that can tip people, and paying tips to others can be done with two clicks. So, why not build a system where people can play games and gamble in a true P2P manner? This way, we can dip our toes in 2 billion-dollar industries while keeping Decred’s cypherpunk philosophy. I believe that success with these first two games will pave the way for more complex and engaging games in..."
+    },
+    {
+      "token": "5895e7004861c450",
+      "name": "Decred Gaming: Integrating Pong & RPS with Bison Relay Betting",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 13500,
+      "event": "vote started",
+      "date": "2024-06-26",
+      "url": "https://proposals.decred.org/record/5895e7004861c450",
+      "summary": "## Introduction\n\nThis proposal aims to develop Decred-integrated games, starting with Pong and Rock-Paper-Scissors, featuring decentralized betting through Bison Relay. By leveraging Bison Relay's decentralized communication and secure payment handling, I will create a decentralized and non-custodial betting system, offering a novel gaming experience.\n\n## Who\n\n  - Victor Duarte (@vctt) - Decred contributor since 2017.\n\n## Why\n\nThe gaming industry is forecasted to reach US\\$455.30bn in 2024, and the online gambling market is projected to reach US$100.90bn this year. Cryptocurrencies are becoming an integral part of both industries through web3 projects. We can do better!\n\nBison Relay is a remarkable piece of technology with out-of-the-box payment and decentralized communication capabilities. We already have bots that can tip people, and paying tips to others can be done with two clicks. So, why not build a system where people can play games and gamble in a true P2P manner? This way, we can dip our toes in 2 billion-dollar industries while keeping Decred’s cypherpunk philosophy. I believe that success with these first two games will pave the way for more complex and engaging games in..."
+    },
+    {
+      "token": "926f8cb38236c030",
+      "name": "Decred Arabia Communications and Content 2024 Proposal",
+      "author": "arij",
+      "domain": "marketing",
+      "amountUsd": 18500,
+      "event": "vote started",
+      "date": "2024-06-09",
+      "url": "https://proposals.decred.org/record/926f8cb38236c030",
+      "summary": "## Introduction\n\nThe **Decred Arabia Communications and Content 2024** proposal aims to significantly enhance Decred's footprint in Arabic-speaking regions through targeted communications, educational content, and community engagement. Building on the success of previous years, this initiative will leverage strategic outreach and innovative content creation to foster a deeper understanding and adoption of Decred technology. By addressing the unique needs of the Arabic-speaking community, this proposal seeks to bridge the knowledge gap, standardize blockchain terminology, and promote Decred's core values of decentralization, transparency, and security.\n\n## Summary\n\nThe **Decred Arabia Communications and Content 2024** proposal aims to expand Decred's presence and engagement in Arabic-speaking regions through strategic communications, educational content, and community events. By leveraging past successes, this initiative will introduce new strategies to enhance Decred's visibility and adoption. Key objectives include producing high-quality educational videos, actively participating in significant events, and creating an Arabic glossary to standardize blockchain terminology. This com..."
+    },
+    {
+      "token": "926f8cb38236c030",
+      "name": "Decred Arabia Communications and Content 2024 Proposal",
+      "author": "arij",
+      "domain": "marketing",
+      "amountUsd": 18500,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 2560,
+      "no": 6111,
+      "approvalPct": 29.5,
+      "turnoutPct": 21.3,
+      "quorumMet": true,
+      "date": "2024-06-17",
+      "url": "https://proposals.decred.org/record/926f8cb38236c030",
+      "summary": "## Introduction\n\nThe **Decred Arabia Communications and Content 2024** proposal aims to significantly enhance Decred's footprint in Arabic-speaking regions through targeted communications, educational content, and community engagement. Building on the success of previous years, this initiative will leverage strategic outreach and innovative content creation to foster a deeper understanding and adoption of Decred technology. By addressing the unique needs of the Arabic-speaking community, this proposal seeks to bridge the knowledge gap, standardize blockchain terminology, and promote Decred's core values of decentralization, transparency, and security.\n\n## Summary\n\nThe **Decred Arabia Communications and Content 2024** proposal aims to expand Decred's presence and engagement in Arabic-speaking regions through strategic communications, educational content, and community events. By leveraging past successes, this initiative will introduce new strategies to enhance Decred's visibility and adoption. Key objectives include producing high-quality educational videos, actively participating in significant events, and creating an Arabic glossary to standardize blockchain terminology. This com..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 570,
+      "title": "bruig: fix preformatted code blocks rendering",
+      "author": "miki-totefu",
+      "mergedAt": "2024-06-05T12:09:15Z",
+      "body": "fix #557",
+      "url": "https://github.com/companyzero/bisonrelay/pull/570"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 571,
+      "title": "brclient: show local pages when offline",
+      "author": "miki-totefu",
+      "mergedAt": "2024-06-05T13:10:40Z",
+      "body": "fix #361",
+      "url": "https://github.com/companyzero/bisonrelay/pull/571"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 566,
+      "title": "bruig: move active chat and chats lists into own models",
+      "author": "miki-totefu",
+      "mergedAt": "2024-06-05T15:25:43Z",
+      "body": "fix #516\nfix #567\nfix #144\nfix #8\nfix #324\nfix #305\nfix #380\nfix #541\nfix #555\nfix #569",
+      "url": "https://github.com/companyzero/bisonrelay/pull/566"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 572,
+      "title": "build: bump dcrlnd dep",
+      "author": "miki-totefu",
+      "mergedAt": "2024-06-05T16:05:46Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/572"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 573,
+      "title": "Add v0.2.1 release notes",
+      "author": "alexlyp",
+      "mergedAt": "2024-06-06T17:22:40Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/573"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 580,
+      "title": "bruig: update to material 3 theme",
+      "author": "miki-totefu",
+      "mergedAt": "2024-06-24T12:51:52Z",
+      "body": "only works on flutter 3.22.0\n\nfix #576\nfix #577\nfix #578\nfix #232",
+      "url": "https://github.com/companyzero/bisonrelay/pull/580"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 582,
+      "title": "bruig: show inbound LN channel additional info",
+      "author": "miki-totefu",
+      "mergedAt": "2024-06-25T12:47:21Z",
+      "body": "fix #125",
+      "url": "https://github.com/companyzero/bisonrelay/pull/582"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 534,
+      "title": "Transactions and governance tab is not came back correctly",
+      "author": "bugjt",
+      "mergedAt": "2024-06-11T10:44:42Z",
+      "body": "Close #533 \nThis PR fixes the error that when returning to the home page, the Transactions/Governance tab was not activated correctly\n**Screenshot**\n![003](https://github.com/crypto-power/cryptopower/assets/89973752/0792ae88-4fa0-4ae9-aa7a-0117cea48cb6)\n![002](https://github.com/crypto-power/cryptopower/assets/89973752/5bde810d-2133-4562-bb54-eca55a474ab6)\n![001](https://github.com/crypto-power/cryptopower/assets/89973752/6ca329b2-82f4-4635-863e-3b713466c28d)",
+      "url": "https://github.com/crypto-power/cryptopower/pull/534"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 536,
+      "title": "add a mutex to the write operation on syncprogressinfo",
+      "author": "dreacot",
+      "mergedAt": "2024-06-11T10:59:14Z",
+      "body": "closes #535 \n\nmultiple goroutines were attempting to write to the same map concurrently, which caused the app to crash with a `fatal error: concurrent map writes`. This PR fixes that",
+      "url": "https://github.com/crypto-power/cryptopower/pull/536"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 525,
+      "title": "Support 12 and 24 word seeds from other wallet",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-06-11T12:49:26Z",
+      "body": "Close #518 \n\nThis PR support 12 and 24 word seed from other wallet, update logic when restore wallet and create wallet\n\n**Screenshot**\n\n![seed2](https://github.com/crypto-power/cryptopower/assets/19331824/79bd7bd4-243b-4548-9c67-d8ba431bf6d3)\n\nThe input hex need the dropdown because we need to know the entropy use BIP32 or BIP39\n![seed1](https://github.com/crypto-power/cryptopower/assets/19331824/36476b9f-b503-4d67-8407-07203a8b5440)",
+      "url": "https://github.com/crypto-power/cryptopower/pull/525"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 521,
+      "title": "Update logic of get exchange rate and add more sources to get rate",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-06-12T13:15:10Z",
+      "body": "Close #510 \nThis PR update logic get rate and handle retry for get rate\nUpdate layout on setting exchange rate\nAdd more sources to get rate\n\n**Screenshot**\n<img width=\"617\" alt=\"image\" src=\"https://github.com/crypto-power/cryptopower/assets/19331824/32fb99b4-51a6-4721-aa1e-2bc8fd830903\">",
+      "url": "https://github.com/crypto-power/cryptopower/pull/521"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 545,
+      "title": "Update golangci-lint to v1.59.1 and disable pkg caching",
+      "author": "dmigwi",
+      "mergedAt": "2024-06-21T13:37:18Z",
+      "body": "Due to caching the golangci linter is failing during the environment preparation phase:\n\n```\n  Error: /usr/bin/tar: ../../../go/pkg/mod/github.com/h2non/go-is-svg@v0.0.0-20160927212452-35e8c4b0612c/svg.go: Cannot open: File exists\n  Error: /usr/bin/tar: ../../../go/pkg/mod/github.com/pkg/errors@v0.9.1/format_test.go: Cannot open: File exists\n  Error: /usr/bin/tar: ../../../go/pkg/mod/github.com/pkg/errors@v0.9.1/json_test.go: Cannot open: File exists\n  Error: /usr/bin/tar: ../../../go/pkg/mod/github.com/pkg/errors@v0.9.1/example_test.go: Cannot open: File exists\n  Error: /usr/bin/tar: ../../.....",
+      "url": "https://github.com/crypto-power/cryptopower/pull/545"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 550,
+      "title": "Fix the accounts selector during intra-accounts funds transfer",
+      "author": "dmigwi",
+      "mergedAt": "2024-06-24T11:33:54Z",
+      "body": "closes: https://github.com/crypto-power/cryptopower/issues/548\n\nDuring Intra-Accounts funds transfer (transfer between accounts of the same wallet) only the mixed account are available for selection.\n\n**To enable the intra-accounts transfer the following conditions are required:**\n1. There is only one recipient instance available.\n2. Both (i.e. source and recipient accounts) are from the same wallet.\n3. Source account selected must have a spendable balance\n4. Recipient's wallet tab option must be active.\n5. The destination and source accounts must be different.\n\n<h2>Source Account Selector Whe...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/550"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 537,
+      "title": "image optimization",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-06-26T08:25:47Z",
+      "body": "This PR:\n- Optimize the size of PNG files and replace large images\n- Remove unnecessary PNG icons\n- Convert some icons from using PNG to using IconVG\n- Update the layout for the new icons\n- Clean up some files\n\nResult\n\n![telegram-cloud-photo-size-5-6307382916010851700-y](https://github.com/crypto-power/cryptopower/assets/19331824/7bbdcebc-d8e2-4776-bbec-03feb244121f)",
+      "url": "https://github.com/crypto-power/cryptopower/pull/537"
+    },
+    {
+      "repo": "decred/dcps",
+      "number": 37,
+      "title": "DCP0006: Fix typo (TPE -> TEP).",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-03T23:07:07Z",
+      "body": "The `Chain Parameters` and `Debit Treasury ` sections do not mention a `TPE` param. This I think is a typo referring to `TEP`.",
+      "url": "https://github.com/decred/dcps/pull/37"
+    },
+    {
+      "repo": "decred/dcrctl",
+      "number": 82,
+      "title": "deps: Update to latest modules.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-04T21:06:32Z",
+      "body": "This updates the module dependencies as follows:\n\n- decred.org/dcrwallet/v4@v4.1.1",
+      "url": "https://github.com/decred/dcrctl/pull/82"
+    },
+    {
+      "repo": "decred/dcrctl",
+      "number": 83,
+      "title": "[release-v2.0] multi: Prepare 2.0.2.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-04T21:07:03Z",
+      "body": "This is backports #82 to the 2.0 release branch and bumps the version for 2.0.2.",
+      "url": "https://github.com/decred/dcrctl/pull/83"
+    },
+    {
+      "repo": "decred/dcrctl",
+      "number": 84,
+      "title": "docs: Update README.md for rel 2.0.2.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-04T21:15:21Z",
+      "url": "https://github.com/decred/dcrctl/pull/84"
+    },
+    {
+      "repo": "decred/dcrctl",
+      "number": 85,
+      "title": "deps: Update to latest modules.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-19T22:16:03Z",
+      "body": "This updates the module dependencies as follows:\n\n- decred.org/dcrwallet/v4@v4.1.2",
+      "url": "https://github.com/decred/dcrctl/pull/85"
+    },
+    {
+      "repo": "decred/dcrctl",
+      "number": 86,
+      "title": "[release-v2.0] multi: Prepare 2.0.3.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-19T22:20:07Z",
+      "body": "This is backports https://github.com/decred/dcrctl/pull/85 to the 2.0 release branch and bumps the version for 2.0.3.",
+      "url": "https://github.com/decred/dcrctl/pull/86"
+    },
+    {
+      "repo": "decred/dcrctl",
+      "number": 87,
+      "title": "docs: Update README.md for rel 2.0.3.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-20T16:56:32Z",
+      "url": "https://github.com/decred/dcrctl/pull/87"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3336,
+      "title": "server: Prefer min one mix capable outbound peer.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-01T18:37:58Z",
+      "body": "This adds logic to attempt to help maintain at least one mix capable outbound peer to ensure better connectivity among the mix capable peers.",
+      "url": "https://github.com/decred/dcrd/pull/3336"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3323,
+      "title": "multi: Add dynamic profile server infrastructure.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-01T18:50:53Z",
+      "labels": [
+        "documentation",
+        "rpc server api change"
+      ],
+      "body": "This adds support for dynamically starting and stopping the profile server via the RPC server by introducing two new rpc commands named `startprofiler` and `stopprofiler` and updates the JSON-RPC API documentation accordingly.\n\nIt also updates the code that allows the profile to be started via the `--profile` command line / `profile=` config file option to use the new infrastructure such that it retains the existing behavior.\n\nAs a part of the changes, it expands the capabilities of the aforementioned `profile` options to allow specifying an interface name so it is more consistent with the oth...",
+      "url": "https://github.com/decred/dcrd/pull/3323"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3344,
+      "title": "mixpool: Remove unused exported methods",
+      "author": "jrick",
+      "mergedAt": "2024-06-03T23:05:11Z",
+      "body": "The MixPRs method has been modified to remove the query parameter, as it was\nonly ever called with nil.\n\nThe RPC server no longer needs access to directly call RemoveConfirmedMixes.\nThis same operation is already (and incorrectly) done by MixPRs, and it will\nneed the eventual fix.\n\nOne exception: we are keeping RemoveConfirmedMixes which is still not used\nanywhere.  This method behaves similarly to RemoveSpentPRs but removes mixes\nthat completed with a confirmed coinjoin transaction matching any of the\nprovided hashes.  This may be used later by wallet to remove mixes that\ninclude transaction ...",
+      "url": "https://github.com/decred/dcrd/pull/3344"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3345,
+      "title": "mixpool: Only ban full nodes for bad UTXO sigs",
+      "author": "jrick",
+      "mergedAt": "2024-06-04T18:19:26Z",
+      "body": "If an invalid UTXO signature in a pair request message is received from any\nnode besides a full node, reject the message but do not ban for the error.\nHowever, full nodes are required to check this before relaying.  Ban any\nself-reporting full node that still sends these invalid messages.\n\nBecause the banning logic is currently isolated to the mixpool package and\nmixpool is unaware of the capabilities of the peer that provided the message,\ngive IsBannable an additional service flags argument.  This changes the\nsemantics of the bannable errors to only be bannable when all of the required\nservic...",
+      "url": "https://github.com/decred/dcrd/pull/3345"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3338,
+      "title": "mixclient: Respect standard tx size limits",
+      "author": "jrick",
+      "mergedAt": "2024-06-04T18:19:48Z",
+      "body": "In order to meet the standard tx size requirements on mainnet, peers who contribute too much to the coinjoin transaction size must be excluded from the current run before the pairing is finalized.  Failing to do so will only result in a transaction that fails to publish if all peers continue the mix to completion.\n\nExclusion is performed by iterating all current PRs in the random order determined by the set of all PRs and the current epoch.  A fake coinjoin transaction which is only meant to measure the expected tx size is added to only if that peer does not overcontribute to the size.  The ra...",
+      "url": "https://github.com/decred/dcrd/pull/3338"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3343,
+      "title": "mixing: Create new sessions over incrementing runs",
+      "author": "jrick",
+      "mergedAt": "2024-06-04T18:20:40Z",
+      "body": "This simplifies the code significantly while simultaneously making mixpool acceptance checks stricter in ruruns after blame due to the session validation and PR inclusion rules that were only being performed during run 0.\n\nThis avoids an issue where peers who have been excluded in a later rerun continue to submit messages in the rerun.  These messages were not being correctly rejected by mixpool, and could be improperly received by clients. Rejecting these messages would have required wallets to provide additional hints to the mixpool about which peers are still in the rerun, and this informat...",
+      "url": "https://github.com/decred/dcrd/pull/3343"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3347,
+      "title": "mixclient: Fix build",
+      "author": "jrick",
+      "mergedAt": "2024-06-04T18:34:32Z",
+      "body": "The two most recent merged pull requests merged cleanly but should have been manually rebased to avoid breaking the build.",
+      "url": "https://github.com/decred/dcrd/pull/3347"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3348,
+      "title": "mixpool: Don't alloc error on unknown msg",
+      "author": "jrick",
+      "mergedAt": "2024-06-04T18:50:51Z",
+      "url": "https://github.com/decred/dcrd/pull/3348"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3350,
+      "title": "[release-v2.0] main: Use backported peer updates.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-04T19:23:28Z",
+      "body": "This updates the 2.0 release branch to use the latest version of the `peer` module which includes updates to immediately hash mix messages when they are read from the wire and to include mix message summaries in the debug logging output.\n\nIn particular, the following updated module version is used:\n\n- github.com/decred/dcrd/peer/v3@v3.1.1\n\nNote that it also cherry picks all of the commits included in updates to the `peer/v3` module to ensure they are also included in the release branch even though it is not strictly necessary since `go.mod` has been updated to require the new `peer/v3.1.1` rel...",
+      "url": "https://github.com/decred/dcrd/pull/3350"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3349,
+      "title": "main: Update to use all new module versions.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-04T19:24:12Z",
+      "body": "This updates all code in the main module to use the latest module versions to pull in the latest updates.",
+      "url": "https://github.com/decred/dcrd/pull/3349"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3351,
+      "title": "[release-v2.0] main: Use backported mixing updates.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-04T19:44:47Z",
+      "body": "This updates the 2.0 release branch to use the latest version of the `mixing` module which includes updates to respect maximum standard transaction size limits and improvements to the blame assignment and resulting rerun process.\n\nIn particular, the following updated module version is used:\n\n- github.com/decred/dcrd/mixing@v0.3.0\n\nNote that it also cherry picks all of the commits included in updates to the `mixing` module to ensure they are also included in the release branch even though it is not strictly necessary since `go.mod` has been updated to require the new release and thus will pull ...",
+      "url": "https://github.com/decred/dcrd/pull/3351"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3352,
+      "title": "[release-v2.0] multi: Main module backports.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-04T20:14:23Z",
+      "body": "This is a backport of the following PRs to the 2.0 release branch:\n\n* #3321\n* #3325\n* #3329 \n* #3334 \n* #3335 \n* #3337 \n* #3336",
+      "url": "https://github.com/decred/dcrd/pull/3352"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3353,
+      "title": "[release-v2.0] release: Bump for 2.0.2.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-04T20:19:10Z",
+      "body": "**This requires #3352**.",
+      "url": "https://github.com/decred/dcrd/pull/3353"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3354,
+      "title": "docs: Add release notes for v2.0.2.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-05T14:36:48Z",
+      "labels": [
+        "documentation"
+      ],
+      "url": "https://github.com/decred/dcrd/pull/3354"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3358,
+      "title": "main: Add .gitattributes.",
+      "author": "matthawkins90",
+      "mergedAt": "2024-06-08T19:58:41Z",
+      "body": "This change ensures that devs using Windows:\n1) Will avoid accidentally pushing modified files with CRLF line endings (i.e. this repo will maintain a consistent use of LF line endings)\n2) Won't see files as modified in git due to line ending changes\n3) Can still use CRLF in their working trees\n\nBy default, git doesn't perform any line ending normalization. Therefore, Windows devs will use CRLF line endings, and Unix/Mac devs will use LF. If a file is saved on Windows, line endings will be replaced with CRLF, even if nothing else changed in the file. This is difficult to detect, other than git ...",
+      "url": "https://github.com/decred/dcrd/pull/3358"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3361,
+      "title": "mixing: Prealloc buffers",
+      "author": "jrick",
+      "mergedAt": "2024-06-10T18:42:19Z",
+      "body": "The buffers written to during signature creation and validation have a known constant size.  Preallocate these buffers to reduce the total number of allocations that are needed as fmt.Sprintf writes to the buffer.",
+      "url": "https://github.com/decred/dcrd/pull/3361"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3364,
+      "title": "mixpool: Remove Receive expectedMessages argument",
+      "author": "jrick",
+      "mergedAt": "2024-06-11T19:04:06Z",
+      "body": "The number of expected messages can be determined by the capacity of the intended message type's slice.",
+      "url": "https://github.com/decred/dcrd/pull/3364"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3365,
+      "title": "build: Rework lint script to use go.mod files.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-12T16:20:45Z",
+      "body": "This reworks the logic in the lint script for determining which modules to lint to use the existence of a `go.mod` file instead of attempting to use the result of `go list`.\n\nThe existing logic is to pick the dependencies out of output of `go list` which have the main module as a prefix.  However, that is error prone because `go list` also reports indirect dependencies which may themselves depend on older versions of modules that are no longer in the repo, but naturally have the prefix that is being filtered.\n\nSearching for the `go.mod` files in the repo is a simpler approach that isn't prone ...",
+      "url": "https://github.com/decred/dcrd/pull/3365"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3359,
+      "title": "container/lru: Implement type safe generic LRUs.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-12T17:01:58Z",
+      "body": "This implements a new module named `container/lru` which provides two efficient and full-featured generic least recently used (LRU) data structures with additional support for optional configurable per-item expiration timeouts via a time to live (TTL) mechanism.\n\nAs compared to the existing module that this intends to replace, this new implementation makes use of generics introduced in Go 1.18 in order to provide full type safety and avoid forced allocations that the previous implementation based on interfaces required.\n\nBoth implementations are safe for use in multi-threaded (concurrent) work...",
+      "url": "https://github.com/decred/dcrd/pull/3359"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3363,
+      "title": "peer: Randomize inv batching delays",
+      "author": "jrick",
+      "mergedAt": "2024-06-12T22:25:55Z",
+      "body": "This changes the inventory batching delay from a static 500ms ticker to a random delay uniformly distributed between 100-500ms.  The intention is to improve privacy while simultaneously increasing the network propagation speed of inventoried messages (including transactions, blocks, and mixing messages) and continuing to keep inventory batching useful and occurring when many messages are inventoried in the same short duration.\n\nAs this change rolls out to more nodes on the network, this will cause not only more random jitter into the sending and timing of messages, but also change the message ...",
+      "url": "https://github.com/decred/dcrd/pull/3363"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3368,
+      "title": "build: Rework test script to use go.mod files.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-12T22:47:33Z",
+      "labels": [
+        "test coverage"
+      ],
+      "body": "This reworks the logic in the test run script for determining which modules to test to use the existence of a go.mod file instead of attempting to use the result of go list.\n\nThe existing logic is to determine the root module via go list and then test everything that has that as a prefix.  However, that is error prone because indirect dependencies may depend on older versions of modules that are no longer in the repo, but naturally still have the prefix that is specified to test.\n\nSearching for the go.mod files in the repo isn't prone to the aforementioned issue and is generally more robust be...",
+      "url": "https://github.com/decred/dcrd/pull/3368"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3369,
+      "title": "peer/uprng: Remove unneeded carry add.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-13T00:58:26Z",
+      "body": "This removes an unnecessary and technically incorrect carry add on the nonce increment.  While there really isn't a security concern since the wraparound will never actually be hit in practice given it's working modulo 2^96 and only incremented once on each reseed, removing it to have the correct wraparound behavior also has the benefit of one less addition on every invocation.",
+      "url": "https://github.com/decred/dcrd/pull/3369"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3371,
+      "title": "crypto/rand: Implement module.",
+      "author": "jrick",
+      "mergedAt": "2024-06-13T19:17:11Z",
+      "body": "The github.com/decred/dcrd/crypto/rand module provides an alternative to the\nstandard library's math/rand, math/rand/v2, and crypto/rand packages.  It\nimplements a package-global fast userspace CSPRNG that never errors after\ninitial seeding at init time with the ability to create additional PRNGs\nwithout locking overhead if needed.  In addition to providing random bytes,\nthe PRNG is also capable of generating cryptographically secure integers with\nuniform distribution, and provides a Fisher-Yates shuffle function that can be\nused to shuffle slices with random indexes.",
+      "url": "https://github.com/decred/dcrd/pull/3371"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3372,
+      "title": "docs: Update for crypto/rand module.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-13T20:46:45Z",
+      "body": "This updates the `docs/README.md` file, module hierarchy graphviz, and module hierarchy diagram to reflect the new `crypto/rand` module.",
+      "url": "https://github.com/decred/dcrd/pull/3372"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3360,
+      "title": "multi: Use new container/lru module.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-13T20:50:28Z",
+      "body": "~**This requires #3359**.~\n\nThis consists of a series of commits to update the code to make use of the new `container/lru` module as well as deprecate and remove the existing interface-based `lru` module.\n\nIn addition to being a bit more efficient, it also has the benefit of using the expiration functionality the new module provides to impose an expiration time of 15 minutes on the known inventory entries for peers.  This allows the possibility of the cache shrinking over time in periods of low activity versus the current behavior where it will eventually reach the limit and stay there indefin...",
+      "url": "https://github.com/decred/dcrd/pull/3360"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3374,
+      "title": "rand: Add BigInt",
+      "author": "jrick",
+      "mergedAt": "2024-06-13T20:56:00Z",
+      "url": "https://github.com/decred/dcrd/pull/3374"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3375,
+      "title": "rand: Uppercase N in half-open-range funcs",
+      "author": "jrick",
+      "mergedAt": "2024-06-13T22:54:26Z",
+      "body": "To match the naming used by math/rand/v2, as well as staying consistent with the already existing funcs IntN/UintN, uppercase all other Ns in the *{32,64}N functions.",
+      "url": "https://github.com/decred/dcrd/pull/3375"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3373,
+      "title": "multi: Use new crypto/rand module",
+      "author": "jrick",
+      "mergedAt": "2024-06-14T00:08:07Z",
+      "body": "This change requires, imports, and converts non-test code across the dcrd\nrepo, replacing existing usage of math/rand, stdlib crypto/rand,\nwire.RandomUint64, and other instances of Fisher-Yates shuffling.\n\nExceptions to the non-test code have been made for wire (stdlib used\nby RandomUint64) and secp256k1.",
+      "url": "https://github.com/decred/dcrd/pull/3373"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3376,
+      "title": "rand: Add rand.N generic func",
+      "author": "jrick",
+      "mergedAt": "2024-06-14T00:20:07Z",
+      "url": "https://github.com/decred/dcrd/pull/3376"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3377,
+      "title": "rand: Add ShuffleSlice",
+      "author": "jrick",
+      "mergedAt": "2024-06-14T03:16:20Z",
+      "url": "https://github.com/decred/dcrd/pull/3377"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3383,
+      "title": "multi: Fix some function names in comments.",
+      "author": "tongjicoder",
+      "mergedAt": "2024-06-14T15:19:29Z",
+      "url": "https://github.com/decred/dcrd/pull/3383"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3378,
+      "title": "rand: Add benchmarks.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-14T15:30:07Z",
+      "body": "```\nBenchmarkDcrdRead/4b        54476367      22 ns/op   0 B/op   0 allocs/op\nBenchmarkDcrdRead/8b        43589287      28 ns/op   0 B/op   0 allocs/op\nBenchmarkDcrdRead/32b       17633469      68 ns/op   0 B/op   0 allocs/op\nBenchmarkDcrdRead/512b       1691400     709 ns/op   0 B/op   0 allocs/op\nBenchmarkDcrdRead/1KiB        827288    1380 ns/op   0 B/op   0 allocs/op\nBenchmarkDcrdRead/4KiB        220063    5475 ns/op   0 B/op   0 allocs/op\nBenchmarkStdlibRead/4b       2659458     456 ns/op   0 B/op   0 allocs/op\nBenchmarkStdlibRead/8b       2697830     448 ns/op   0 B/op   0 allocs/op\nBenc...",
+      "url": "https://github.com/decred/dcrd/pull/3378"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3379,
+      "title": "rand: Add README.md.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-14T15:33:31Z",
+      "url": "https://github.com/decred/dcrd/pull/3379"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3380,
+      "title": "contrib: Add crypto/rand to workspace script.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-14T15:36:52Z",
+      "body": "This adds the new crypto/rand module to the multimod go workspace setup script.",
+      "url": "https://github.com/decred/dcrd/pull/3380"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3381,
+      "title": "multi: Bump rand consumer mods to require 1.18.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-14T15:39:26Z",
+      "body": "This bumps all of the modules in the repository that depend on the new crypto/rand module to require Go 1.18 since crypto/rand itself requires it.",
+      "url": "https://github.com/decred/dcrd/pull/3381"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3382,
+      "title": "multi: Use rand.ShuffleSlice.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-14T15:44:02Z",
+      "body": "**This requires #3381**.",
+      "url": "https://github.com/decred/dcrd/pull/3382"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3385,
+      "title": "mixpool: Remove run from conflicting msg err",
+      "author": "jrick",
+      "mergedAt": "2024-06-14T16:46:45Z",
+      "body": "Runs are always required to be zero now.",
+      "url": "https://github.com/decred/dcrd/pull/3385"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3384,
+      "title": "multi: Use release version of dcrd/crypto/rand.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-14T17:09:15Z",
+      "url": "https://github.com/decred/dcrd/pull/3384"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3386,
+      "title": "mixpool: Remove more references to runs",
+      "author": "jrick",
+      "mergedAt": "2024-06-14T17:44:09Z",
+      "url": "https://github.com/decred/dcrd/pull/3386"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3362,
+      "title": "server: Cache advertised txns.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-15T00:12:23Z",
+      "body": "**This requires #3360**.\n\nThis adds a cache to house transactions that have recently been advertised to other peers.  It makes use of the new container/lru module to handle automatic expiration of entries and maximum entry limiting.\n\nThe rationale for this change is that it is considered misbehavior to advertise a transaction and then claim it is not found when the corresponding request arrives.  Maintaining a separate cache of advertised transactions for a short period of time after they were advertised significantly increases the probability they are available to serve when a request for the...",
+      "url": "https://github.com/decred/dcrd/pull/3362"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3370,
+      "title": "docker: Update image to golang:1.22.4-alpine3.20.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-15T03:20:28Z",
+      "body": "This updates the docker image to golang:1.22.4-alpine3.20.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.22.4-alpine3.20\n1.22.4-alpine3.20: Pulling from library/golang\n...\nDigest: sha256:6522f0ca555a7b14c46a2c9f50b86604a234cdc72452bf6a268cae6461d9000b\n...\n```",
+      "url": "https://github.com/decred/dcrd/pull/3370"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3387,
+      "title": "mixing: Reduce slot reservation mix pads allocs.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-15T17:59:04Z",
+      "body": "This significantly reduces the number of allocations needed to create a vector of exponential DC-net pads by reusing a digest slice prior to converting the result to a big integer.\n\nSpecifically, it reduces the allocations for the digest calculation from quadratic in the number of participants to a single alloc.  The big integers themselves are still predominantly linear in the number of participants, however, they are not entirely linear because the big ints involve multiple allocations as the numbers grow larger prior to the modular reduction.\n\nFor a concrete example, with 15 participants, t...",
+      "url": "https://github.com/decred/dcrd/pull/3387"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3366,
+      "title": "mixpool: Cache recently removed msgs.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-17T16:09:12Z",
+      "body": "**This requires #3360 and is rebased on #3362**.\n\nThis adds a cache to house mix messages that have recently been removed from the mixpool.  It makes use of the new `container/lru` module to handle automatic expiration of entries and maximum entry limiting.\n\nThe rationale for this change is that it is considered misbehavior to advertise a mix message and then claim it is not found when the corresponding request arrives.  Maintaining a separate cache of mix messages recently removed from the mixpool for a short period of time significantly increases the probability they are available to serve w...",
+      "url": "https://github.com/decred/dcrd/pull/3366"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3367,
+      "title": "netsync: Remove spent PRs from tip block txns.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-17T16:18:22Z",
+      "body": "**This requires #3366**.\n\nNow that recently removed mix messages are independently cached for a short period, this reverts the change that only removed spent pair requests from previous block transactions to make it track the current best tip again.\n\nFor reference, the change was originally made to avoid immediately removing mixpool messages that are still propagating the network when a block was quickly mined which includes transactions created from those very same mix messages.\n\nHowever, as noted when the change was made, while it was a quick way to address the stated scenario, it doesn't de...",
+      "url": "https://github.com/decred/dcrd/pull/3367"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3389,
+      "title": "server: Prefer 3 min mix capable outbound peers.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-18T18:43:25Z",
+      "body": "The current logic attempts to maintain at least one mix capable outbound peer to ensure better connectivity among the mix capable peers.  It works as intended, however, only having a single mix capable peer means there will be delays if that peer goes offline until a replacement is found.  A possible consequence is that any mix clients might potentially get interrupted if that peer goes offline and a replacement isn't found quickly enough.\n\nAttempting to maintain a minimum of three mix capable outbound peers will significantly reduce the likelihood of having periods without any mix capable pee...",
+      "url": "https://github.com/decred/dcrd/pull/3389"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3388,
+      "title": "mixclient: Introduce random message jitter",
+      "author": "jrick",
+      "mergedAt": "2024-06-19T20:01:56Z",
+      "body": "In this change, random per-peer (per-identity) and per-message jitter are added to add additional delay to all message broadcasts.  The jitter delay will range from 0-3s, with a random 0-2700ms of that being per-peer and 0-300ms being per-message.  The total delay is calculated as 1/10 of the stage timeout duration, and the per-message delay is calculated is both the mean and median of dcrd's inventory trickling delay.\n\nWhile here, pair request messages are also submitted to the network with random delays spanning over the entire epoch duration, while avoiding any PR sends during the 30s befor...",
+      "url": "https://github.com/decred/dcrd/pull/3388"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3390,
+      "title": "[release-v2.0] main: Use backported peer updates.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-19T20:03:50Z",
+      "body": "This updates the 2.0 release branch to use the latest version of the `peer` module which includes updates to improve the privacy propagation speed of inventory announcements as well as expire known inventory cache entries after a timeout.\n\nIn particular, the following updated module version is used:\n\n- github.com/decred/dcrd/peer/v3@v3.1.2\n\nNote that it also cherry picks all of the commits included in updates to the `peer/v3` module and the new dependency modules those updates rely on (`container/lru` and `crypto/rand`) to ensure they are also included in the release branch even though it is n...",
+      "url": "https://github.com/decred/dcrd/pull/3390"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3391,
+      "title": "[release-v2.0] main: Use backported mixing updates.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-19T21:20:43Z",
+      "body": "This updates the 2.0 release branch to use the latest version of the `mixing` module which includes updates to improve sender privacy through the use of randomized broadcasts and increase performance.\n\nIn particular, the following updated module version is used:\n\n- github.com/decred/dcrd/mixing@v0.4.0\n\nNote that it also cherry picks all of the commits included in updates to the `mixing` module to ensure they are also included in the release branch even though it is not strictly necessary since `go.mod` has been updated to require the new release and thus will pull in the new code. However, fro...",
+      "url": "https://github.com/decred/dcrd/pull/3391"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3392,
+      "title": "[release-v2.0] multi: Main module backports.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-19T21:42:28Z",
+      "body": "This is a backport of the following PRs to the 2.0 release branch:\n\n* #3362\n* #3367\n* #3389",
+      "url": "https://github.com/decred/dcrd/pull/3392"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3393,
+      "title": "[release-v2.0] release: Bump for 2.0.3.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-19T21:47:51Z",
+      "url": "https://github.com/decred/dcrd/pull/3393"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3394,
+      "title": "docs: Add release notes for v2.0.3.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-21T16:05:44Z",
+      "labels": [
+        "documentation"
+      ],
+      "url": "https://github.com/decred/dcrd/pull/3394"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3395,
+      "title": "mixclient: Remove completely unused var.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-28T19:59:41Z",
+      "url": "https://github.com/decred/dcrd/pull/3395"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3396,
+      "title": "mixpool: Remove error which is always returned nil.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-28T20:01:18Z",
+      "url": "https://github.com/decred/dcrd/pull/3396"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3397,
+      "title": "mixclient: Dont append to slice with non-zero length.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-28T20:03:16Z",
+      "body": "Immediately appending to a slice initialized with a non-zero length will lead to a slice which is twice as large as intended, with the initial half of the entries being left at their zero value.\n\nThis is fixed by initializing the slice with **capacity** instead of length.",
+      "url": "https://github.com/decred/dcrd/pull/3397"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3399,
+      "title": "mixing/mixclient: Add missing copyright headers.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-28T20:06:47Z",
+      "url": "https://github.com/decred/dcrd/pull/3399"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3398,
+      "title": "multi: Address linter comment complaints.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-30T16:11:50Z",
+      "body": "A few random fixes found by running some automated linters.",
+      "url": "https://github.com/decred/dcrd/pull/3398"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 1990,
+      "title": "cmd/dcrdata/views: add onion link to html header",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-05T23:58:24Z",
+      "body": "Closes https://github.com/decred/dcrdata/issues/1770",
+      "url": "https://github.com/decred/dcrdata/pull/1990"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 1988,
+      "title": "Use `-n` to test for bash script argument",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-05T23:59:40Z",
+      "body": "`./run_tests.sh` fails on my Mac. \n\nError message: `./run_tests.sh: line 16: conditional binary operator expected.` \n\n```\n% bash --version\nGNU bash, version 3.2.57(1)-release (x86_64-apple-darwin22)\nCopyright (C) 2007 Free Software Foundation, Inc.\n```\n\nThis PR uses a stable conditional expression `-n` to test for bash script argument in `./run_tests.sh`.",
+      "url": "https://github.com/decred/dcrdata/pull/1988"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 1989,
+      "title": "{cmd/dcrdata}: Fix zero fee display",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-06T00:01:04Z",
+      "body": "Closes https://github.com/decred/dcrdata/issues/1746\n\n<img width=\"621\" alt=\"Screenshot 2024-06-04 at 6 08 58 PM\" src=\"https://github.com/decred/dcrdata/assets/57448127/7f360fc0-caf3-4754-9bd4-dea85aba1b0a\">",
+      "url": "https://github.com/decred/dcrdata/pull/1989"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 1992,
+      "title": "{cmd/dcrdata/views}: Fix orphan block `api` link on the block view",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-06T00:31:56Z",
+      "body": "Closes #1745\n\nIssue: Visit the https://dcrdata.decred.org/side and click on any block, then click on the `api` link on the displayed block view. It'll display data for the mainchain block.",
+      "url": "https://github.com/decred/dcrdata/pull/1992"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2762,
+      "title": "ui: fee info and best unit functions",
+      "author": "buck54321",
+      "mergedAt": "2024-06-04T00:45:15Z",
+      "body": "Adds a dialog to display fee information for a blockchain.\n\n![image](https://github.com/decred/dcrdex/assets/6109680/5e3b1cb6-45a5-44f5-b5e1-7aead3ed3b16)\n\nAdds `Doc` methods for selecting the most appropriate unit for a value. Adds a standardized element set that allows quickly setting values with units or rates with units. Adds hover menu to allow user to select different units for a displayed value. Populates alternative units in various `UnitInfo`.",
+      "url": "https://github.com/decred/dcrdex/pull/2762"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2776,
+      "title": "mm: light refactoring. more logging",
+      "author": "buck54321",
+      "mergedAt": "2024-06-04T00:46:49Z",
+      "body": "- Update architecture such that bots embed `unifiedExchangeAdaptor`, which reduces duplication and enables sharing of utilities and more concise access to immutable properties.\n- Move pause handling to `unifiedExchangeAdaptor`\n- Add log formatting utilities\n- More trace logging\n- Normalizes some naming",
+      "url": "https://github.com/decred/dcrdex/pull/2776"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2782,
+      "title": "client/btc: Swap / Bond redemptions to external address",
+      "author": "martonp",
+      "mergedAt": "2024-06-04T00:53:09Z",
+      "body": "Updates swap redemption/refunds and bond redemptions to be sent to external addresses.",
+      "url": "https://github.com/decred/dcrdex/pull/2782"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2748,
+      "title": "client/dcr: Identify unknown txs",
+      "author": "martonp",
+      "mergedAt": "2024-06-13T23:16:05Z",
+      "body": "This diff updates the DCR wallet to identify any unknown transaction and add it to the transaction history. Redeems, refunds, and bond refund transactions are updated to use an external address instead of an internal one. Otherwise, the RPC wallet's listsinceblock command would not return them.\n\nCloses #2744",
+      "url": "https://github.com/decred/dcrdex/pull/2748"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2790,
+      "title": "Windows builder/installer rebrand",
+      "author": "peterzen",
+      "mergedAt": "2024-06-14T23:49:11Z",
+      "body": "- Updated builder files \n- Updated WixToolset.Sdk to 5.0.0 (previous version had a vulnerability)",
+      "url": "https://github.com/decred/dcrdex/pull/2790"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2807,
+      "title": "client/asset/btc: check for nil `txHistoryDB` before write operation",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-15T15:18:47Z",
+      "body": "This PR fixes a bug where a write operation might be attempted even when `txHistoryDB` might be nil resulting in a panic.",
+      "url": "https://github.com/decred/dcrdex/pull/2807"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2756,
+      "title": "dcr: Allow ticket purchasing for rpc spv wallets",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-06-19T13:22:02Z",
+      "body": "closes #2611 \n\nTesters must update their system's `vspd` to latest or it will panic in the harness.",
+      "url": "https://github.com/decred/dcrdex/pull/2756"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2767,
+      "title": "dcr: enable rescans for spv wallets",
+      "author": "buck54321",
+      "mergedAt": "2024-06-19T14:08:18Z",
+      "body": "Makes Decred SPV wallet an `asset.Rescanner`",
+      "url": "https://github.com/decred/dcrdex/pull/2767"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2794,
+      "title": "zec: Satisfy WalletHistorian.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-06-19T14:22:33Z",
+      "body": "Copies a lot of code from #2748",
+      "url": "https://github.com/decred/dcrdex/pull/2794"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2799,
+      "title": "server/swap: Do not increase reputation on self-match",
+      "author": "martonp",
+      "mergedAt": "2024-06-19T14:41:36Z",
+      "body": "Closes #2751",
+      "url": "https://github.com/decred/dcrdex/pull/2799"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2815,
+      "title": "bch: disable Bitcoin Cash SPV wallet",
+      "author": "buck54321",
+      "mergedAt": "2024-06-19T14:45:06Z",
+      "body": "[bchd](https://github.com/gcash/bchd) was the only node implementation that served filters, it's been [busted for some time](https://github.com/gcash/bchd/issues/531), and [efforts to upgrade are stalled](https://github.com/gcash/bchd/pull/528). Similarly, [efforts at gitlab.com/bitcoin-cash-node](https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node/-/issues/261) have been stalled for years.\n\nThe fact that the spv wallet hasn't worked for so long and nobody has sought support leads me to believe that nobody is using this wallet. That said, we need to provide a way for those users to move fun...",
+      "url": "https://github.com/decred/dcrdex/pull/2815"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2820,
+      "title": "mm: careful with mmcore interface for webserver",
+      "author": "buck54321",
+      "mergedAt": "2024-06-19T14:45:32Z",
+      "url": "https://github.com/decred/dcrdex/pull/2820"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2796,
+      "title": "ui: mmbot ui for new live reconfig api",
+      "author": "buck54321",
+      "mergedAt": "2024-06-20T12:39:12Z",
+      "body": "Update the UI to work with the new mmbot start/stop paradigm. \n\n- Since initial allocations are submitted with the start data, we no longer store allocations as part of `BotConfig`. Instead, we store a handful of user parameters from which allocations can be calculated at start time . See `UIConfig` and `BotAssetConfig` in ***registry.ts***. These parameters are designed to be asset-independent and often unitless so that they adapt seamlessly to changing market conditions.\n- Allocations are not a free-for-all anymore. Minimum allocations are not enforced, but strongly suggested by the UI thoug...",
+      "url": "https://github.com/decred/dcrdex/pull/2796"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2835,
+      "title": "client/eth: Do not store ETH receiving transactions",
+      "author": "martonp",
+      "mergedAt": "2024-06-21T03:15:30Z",
+      "body": "This causes a bug in the missing nonce detection.",
+      "url": "https://github.com/decred/dcrdex/pull/2835"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2781,
+      "title": "core: Skip locking wallet if not unlocked ",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-21T14:52:32Z",
+      "body": "Closes https://github.com/decred/dcrdex/issues/2779",
+      "url": "https://github.com/decred/dcrdex/pull/2781"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2798,
+      "title": "eth: Use Transfer to determine ERC20 incoming amount",
+      "author": "martonp",
+      "mergedAt": "2024-06-25T14:37:41Z",
+      "body": "Centralized exchanges batch ERC20 withdrawals. In order to determine how much the wallet recieved in a withdrawal, we must use the Transfer event log. The TestToken is also updated to emit the Transfer log.",
+      "url": "https://github.com/decred/dcrdex/pull/2798"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2803,
+      "title": "multi: Bug fixes and remove/ignore unused param",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-25T14:40:08Z",
+      "body": "- Fixes an issue where a test case in `TestDeleteArchivedRecords` deals with the same file when it should have been two different files.\n- Remove unused `lots` argument passed to `core.createTradeRequest`\n- Ignore other unused variables\n- Fix error check in `*multiRPCClient.withAll(...)`",
+      "url": "https://github.com/decred/dcrdex/pull/2803"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2814,
+      "title": "client,testing: update minimum Firo & Dash version",
+      "author": "dev-warrior777",
+      "mergedAt": "2024-06-25T16:40:57Z",
+      "body": "Firo: 0.14.13.3 - latest\n\tDash: 20.1.1    - latest\n\n    Note: This is a further bump of Firo from 0.14.13.2 -> 0.14.13.3 released today (Jun 19 2024)\n    and marked as mandatory.\n\n\tFor dash project this was not considered\n\ta breaking change but it broke our harness\n\tdue to an RPC parameter change in 20.1.0.",
+      "url": "https://github.com/decred/dcrdex/pull/2814"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2771,
+      "title": "asset/eth: Ignore unused parameters and refactor",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-25T18:28:02Z",
+      "body": "Fixes typos, ignore unused params and light test refactoring in the `eth` pkg.",
+      "url": "https://github.com/decred/dcrdex/pull/2771"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2844,
+      "title": "mm: Use proper context in bot loop",
+      "author": "martonp",
+      "mergedAt": "2024-06-25T20:14:55Z",
+      "body": "The bot loops were using the exchange adaptor's context instead of the one in the parameters.",
+      "url": "https://github.com/decred/dcrdex/pull/2844"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2848,
+      "title": "Remove Deprecated CPP Funds Mixer Configuration",
+      "author": "dmigwi",
+      "mergedAt": "2024-06-28T18:19:01Z",
+      "body": "The `CSPPServer` and `Cert` configurations are no longer necessary when setting the mixing configuration.\nTo activate a the Peer-to-peer of a boolean true that is required.",
+      "url": "https://github.com/decred/dcrdex/pull/2848"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2836,
+      "title": "ui: simplify login, normalize form styling",
+      "author": "buck54321",
+      "mergedAt": "2024-06-29T00:39:54Z",
+      "body": "This is sort of roundup of some ui stuff. The biggest change is that \"remember my password\" is the only mode for the gui now. Other big change is normalizing the layout and styling of forms.",
+      "url": "https://github.com/decred/dcrdex/pull/2836"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2840,
+      "title": "bisonw-desktop: Finish rebrand for darwin",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-29T00:40:32Z",
+      "body": "Part of https://github.com/decred/dcrdex/issues/2828\n\n<img width=\"370\" alt=\"Screenshot 2024-06-21 at 5 32 19 PM\" src=\"https://github.com/decred/dcrdex/assets/57448127/a129bf48-6f98-48e9-9a16-fdeceeac4650\">\n<img width=\"545\" alt=\"Screenshot 2024-06-21 at 5 32 46 PM\" src=\"https://github.com/decred/dcrdex/assets/57448127/55a0c57a-7e81-4f13-9534-1321241f8a92\">",
+      "url": "https://github.com/decred/dcrdex/pull/2840"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2817,
+      "title": "client: Update bch, btc, doge, and zcl versions.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-06-29T00:47:40Z",
+      "url": "https://github.com/decred/dcrdex/pull/2817"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2806,
+      "title": "{webserver/site}: Set market tickers on order form",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-06-29T01:07:47Z",
+      "body": "Before:\n\nhttps://github.com/decred/dcrdex/assets/57448127/aa22783d-ee09-450d-8fab-fd4612d57b7a\n\nAfter:\n\nhttps://github.com/decred/dcrdex/assets/57448127/efd835e6-9c9c-48ec-8dce-e7ffc1f5461b",
+      "url": "https://github.com/decred/dcrdex/pull/2806"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2843,
+      "title": "electrum: Satisfy WalletHistorian.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-06-29T14:00:56Z",
+      "body": "Implements #2813 for electrum and zec as well\ncloses #2741",
+      "url": "https://github.com/decred/dcrdex/pull/2843"
+    },
+    {
+      "repo": "decred/dcrdocs",
+      "number": 1241,
+      "title": "Update CSPP instructions for DCR 2.0+",
+      "author": "dajohi",
+      "mergedAt": "2024-06-26T07:24:08Z",
+      "url": "https://github.com/decred/dcrdocs/pull/1241"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 217,
+      "title": "chainntnfs: Fix detection for no txindex error",
+      "author": "matheusd",
+      "mergedAt": "2024-06-03T13:36:14Z",
+      "body": "This was changed at some point in dcrd, so it need to be fixed here.",
+      "url": "https://github.com/decred/dcrlnd/pull/217"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 218,
+      "title": "dcrlncli: Remove additional newline",
+      "author": "matheusd",
+      "mergedAt": "2024-06-03T15:16:49Z",
+      "body": "Pointed out by @davecgh.",
+      "url": "https://github.com/decred/dcrlnd/pull/218"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 219,
+      "title": "Update to version v0.7.2",
+      "author": "matheusd",
+      "mergedAt": "2024-06-04T21:45:09Z",
+      "body": "Bump dcrwallet to v4.1.1.",
+      "url": "https://github.com/decred/dcrlnd/pull/219"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 220,
+      "title": "Update lightning-onion dependency",
+      "author": "matheusd",
+      "mergedAt": "2024-06-19T17:14:07Z",
+      "url": "https://github.com/decred/dcrlnd/pull/220"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 221,
+      "title": "main: Update dependencies to decred v2.0.3",
+      "author": "matheusd",
+      "mergedAt": "2024-06-20T13:50:10Z",
+      "url": "https://github.com/decred/dcrlnd/pull/221"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 222,
+      "title": "go.mod: Update dcrwallet dep",
+      "author": "matheusd",
+      "mergedAt": "2024-06-24T21:21:29Z",
+      "url": "https://github.com/decred/dcrlnd/pull/222"
+    },
+    {
+      "repo": "decred/dcrpool",
+      "number": 434,
+      "title": "build: Bump deps to Decred 2.0",
+      "author": "dajohi",
+      "mergedAt": "2024-06-04T15:49:51Z",
+      "url": "https://github.com/decred/dcrpool/pull/434"
+    },
+    {
+      "repo": "decred/dcrtest",
+      "number": 26,
+      "title": "dcrdtest: Use latest main dcrd release module.",
+      "author": "davecgh",
+      "mergedAt": "2024-06-13T15:57:10Z",
+      "body": "This updates to the latest released main dcrd module and other dependencies it hoists forward.",
+      "url": "https://github.com/decred/dcrtest/pull/26"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2374,
+      "title": "p2p: Ban peer with mix inv when disablerelaytx is active",
+      "author": "matheusd",
+      "mergedAt": "2024-06-04T12:56:14Z",
+      "body": "Version 2.0.1 of dcrd will now not send invs related to mixing when disablerelaytx is signalled during the peer negotiation stage. Therefore, the wallet should ban peers that incorrectly send such invs when the wallet was configured with this flag.\n\nWhile there may still be some peers running v2.0.0 (which would cause them to be banned from the wallet), their number should be small enough to not cause significant connection issues.",
+      "url": "https://github.com/decred/dcrwallet/pull/2374"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2375,
+      "title": "Update to latest mixing module",
+      "author": "jrick",
+      "mergedAt": "2024-06-04T19:42:50Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2375"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2376,
+      "title": "Backports, module updates, and version bump for 2.0.2",
+      "author": "jrick",
+      "mergedAt": "2024-06-04T20:35:09Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2376"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2378,
+      "title": "Use dcrd's crypto/rand module",
+      "author": "jrick",
+      "mergedAt": "2024-06-13T23:30:08Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2378"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2379,
+      "title": "Replace hand rolled shuffle with rand.Shuffle",
+      "author": "jrick",
+      "mergedAt": "2024-06-13T23:58:38Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2379"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2380,
+      "title": "Replace additional rand funcs",
+      "author": "jrick",
+      "mergedAt": "2024-06-14T00:13:41Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2380"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2381,
+      "title": "Use rand.ShuffleSlice",
+      "author": "jrick",
+      "mergedAt": "2024-06-14T12:54:16Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2381"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2383,
+      "title": "Add 100-500ms of per-peer inventory delay",
+      "author": "jrick",
+      "mergedAt": "2024-06-18T17:00:30Z",
+      "body": "Similar to a recent dcrd change, we want published inventory by SPV wallet peers be submitted with a small random amount of delay.  In this change we use the same logic that dcrd now uses to pick, for each connected peer, a random delay between 100-500ms before the inventory is sent.",
+      "url": "https://github.com/decred/dcrwallet/pull/2383"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2384,
+      "title": "Attempt cxns to >=3 mixing-capable peers",
+      "author": "jrick",
+      "mergedAt": "2024-06-18T19:08:08Z",
+      "body": "Similar to dcrd, we want SPV wallets to maintain a minimum number of peers that support the mixing protocol version.  This will be especially important after dcrwallet is updated to a mixclient branch that submits PR messages over the entire duration before the epoch occurs, as any errors for failed message sends due to not having a single mixing-capable peer connected would be delayed far into the future.",
+      "url": "https://github.com/decred/dcrwallet/pull/2384"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2386,
+      "title": "walletsetup: Return birthday prompt error.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-06-19T16:20:55Z",
+      "body": "closes #2377",
+      "url": "https://github.com/decred/dcrwallet/pull/2386"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2387,
+      "title": "Update to latest dcrd modules",
+      "author": "jrick",
+      "mergedAt": "2024-06-19T20:56:59Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2387"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2388,
+      "title": "Backports, module updates, and version bump for 2.0.3",
+      "author": "jrick",
+      "mergedAt": "2024-06-19T21:31:28Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2388"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2390,
+      "title": "spv: Fix request of new blocks after initial sync",
+      "author": "matheusd",
+      "mergedAt": "2024-06-21T14:50:40Z",
+      "body": "This fixes an issue where SPV wallets would only request blocks from peers after a new block was mined.\n\nThe issue could be triggered if the number of peers ever dropped to zero, causing the SPV syncer to consider itself unsynced, and if blocks were mined in the intervening period until a new peer was connected.\n\nThe root cause was the addition of the unsynced status on the refactoring made in commit 6cde2cc7. That made the sync status atomic decoupled to the state of the initialSyncDone signalling channel, which meant that if the atomic was switched to zero after the initial sync was done, ne...",
+      "url": "https://github.com/decred/dcrwallet/pull/2390"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2391,
+      "title": "[release-v2.0] spv: Fix request of new blocks after initial sync",
+      "author": "jrick",
+      "mergedAt": "2024-06-24T16:32:54Z",
+      "body": "This fixes an issue where SPV wallets would only request blocks from peers after a new block was mined.\n\nThe issue could be triggered if the number of peers ever dropped to zero, causing the SPV syncer to consider itself unsynced, and if blocks were mined in the intervening period until a new peer was connected.\n\nThe root cause was the addition of the unsynced status on the refactoring made in commit 6cde2cc. That made the sync status atomic decoupled to the state of the initialSyncDone signalling channel, which meant that if the atomic was switched to zero after the initial sync was done, new...",
+      "url": "https://github.com/decred/dcrwallet/pull/2391"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1178,
+      "title": "Update for v2.0.2",
+      "author": "alexlyp",
+      "mergedAt": "2024-06-05T14:42:05Z",
+      "url": "https://github.com/decred/dcrweb/pull/1178"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1179,
+      "title": "Update for release v2.0.3",
+      "author": "alexlyp",
+      "mergedAt": "2024-06-21T15:55:53Z",
+      "url": "https://github.com/decred/dcrweb/pull/1179"
+    },
+    {
+      "repo": "decred/decred-binaries",
+      "number": 156,
+      "title": "Add v2.0.1 release notes",
+      "author": "alexlyp",
+      "mergedAt": "2024-06-05T00:42:13Z",
+      "url": "https://github.com/decred/decred-binaries/pull/156"
+    },
+    {
+      "repo": "decred/decred-binaries",
+      "number": 157,
+      "title": "Add release notes for v2.0.2",
+      "author": "alexlyp",
+      "mergedAt": "2024-06-20T18:47:09Z",
+      "url": "https://github.com/decred/decred-binaries/pull/157"
+    },
+    {
+      "repo": "decred/decred-binaries",
+      "number": 158,
+      "title": "Add release notes for v2.0.3",
+      "author": "alexlyp",
+      "mergedAt": "2024-06-20T22:10:58Z",
+      "url": "https://github.com/decred/decred-binaries/pull/158"
+    },
+    {
+      "repo": "decred/decred-release",
+      "number": 240,
+      "title": "Add v2.0.2 manifests",
+      "author": "alexlyp",
+      "mergedAt": "2024-06-05T13:43:55Z",
+      "url": "https://github.com/decred/decred-release/pull/240"
+    },
+    {
+      "repo": "decred/decred-release",
+      "number": 241,
+      "title": "Add/update dcrinstall manifests for 2.0.3",
+      "author": "jrick",
+      "mergedAt": "2024-06-21T13:12:44Z",
+      "url": "https://github.com/decred/decred-release/pull/241"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 4,
+      "title": "sync: Add rescan progress.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-06-19T08:42:14Z",
+      "url": "https://github.com/decred/libwallet/pull/4"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 5,
+      "title": "sync: Add birth state.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-06-19T09:06:45Z",
+      "url": "https://github.com/decred/libwallet/pull/5"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 6,
+      "title": "cgo: Use int64 for birthday time.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-06-27T03:27:43Z",
+      "body": "Also fix target height. Update wallet to the latest version. Set sync\ntargets when finished.",
+      "url": "https://github.com/decred/libwallet/pull/6"
+    },
+    {
+      "repo": "decred/lightning-onion",
+      "number": 18,
+      "title": "path: Add length check to TLV payload decoding",
+      "author": "matheusd",
+      "mergedAt": "2024-06-19T14:11:54Z",
+      "url": "https://github.com/decred/lightning-onion/pull/18"
+    },
+    {
+      "repo": "decred/release",
+      "number": 103,
+      "title": "Prepare v2.0.2",
+      "author": "jrick",
+      "mergedAt": "2024-06-05T13:50:49Z",
+      "body": "Updates dcrd to release-v2.0.2 tag.\n\nUpdates dcrwallet to release-v2.0.2 tag.\n\nUpdates dcrctl to release-v2.0.2 tag.\n\nUpdates dcrlnd to v0.7.2 tag.",
+      "url": "https://github.com/decred/release/pull/103"
+    },
+    {
+      "repo": "decred/release",
+      "number": 104,
+      "title": "Prepare v2.0.3",
+      "author": "jrick",
+      "mergedAt": "2024-06-20T19:04:03Z",
+      "body": "Updates dcrd to release-v2.0.3 tag.\n\nUpdates dcrwallet to release-v2.0.3 tag.\n\nUpdates dcrctl to release-v2.0.3 tag.\n\nUpdates dcrlnd to v0.7.3 tag.",
+      "url": "https://github.com/decred/release/pull/104"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 477,
+      "title": "database: Don't run unnecessary upgrades.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-07T12:10:17Z",
+      "body": "New databases are now created at the latest version by default, rather than being version 1 and immediately requiring all upgrades to be executed.",
+      "url": "https://github.com/decred/vspd/pull/477"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 479,
+      "title": "Combine concepts: xpub and last used index ",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-11T10:26:12Z",
+      "body": "Previously the extended public key and the last used address index for that key were two values stored and handled separately. This PR combines the concepts and handles them as a single unit by wrapping them into a new struct `FeeXPub`.\n\nThe underlying format for storing these values in the database does not change. The only change is the interface between the database code and the calling code.",
+      "url": "https://github.com/decred/vspd/pull/479"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 476,
+      "title": "Introduce vspadmin binary.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-19T08:35:41Z",
+      "body": "vspadmin is a new binary which implements one-off admin tasks which are necessarily interactive and thus do not fit neatly into the long-lived vspd binary.\n\nThe initial features added to vspadmin are creating blank databases and default config files, both part of the deployment procedure for a new instance of vspd.\n\nIn future this binary can become home for additional features such as changing the admin password (#281, #311) and changing the fee xpub (#461).\n\nCloses #465",
+      "url": "https://github.com/decred/vspd/pull/476"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 478,
+      "title": "vspadmin: Reject private keys in fee xpub config.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-19T08:56:29Z",
+      "body": "The provided key should always be a public key, enforcing this in software provides an extra safety net for users.\n\nBased on #476",
+      "url": "https://github.com/decred/vspd/pull/478"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 480,
+      "title": "vspadmin: Add retirexpub command",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-27T08:20:32Z",
+      "body": "**Database Upgrade Warning**\n\nThis PR adds a new command `retirexpub` to vspadmin. It opens an existing vspd database and replaces the currently used xpub with a new one. A database upgrade was required in order to support this functionality.\n\nCurrent and historic xpubs are displayed on a new tab in the admin page of the web UI.\n\nCloses #461",
+      "url": "https://github.com/decred/vspd/pull/480"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 482,
+      "title": "vote-validator: Use stdlib built-in \"POST\" const.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-30T08:16:31Z",
+      "url": "https://github.com/decred/vspd/pull/482"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 481,
+      "title": "multi: Consider DCP0012 in VSP fee calculations.",
+      "author": "jholdstock",
+      "mergedAt": "2024-06-30T08:22:22Z",
+      "body": "Upgrade the dcrwallet dependency to pick up the new version of txrules.StakePoolTicketFee which considers the status of DCP0012 in its fee calculation.",
+      "url": "https://github.com/decred/vspd/pull/481"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "jzbz/node.dcr.pw",
+      "count": 4,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "f0ca485e5040",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2024-06-03T18:44:00Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/f0ca485e504056d77b8f3e5294b8f9ef0fcb059f"
+        },
+        {
+          "sha": "68fabd404a79",
+          "message": "Update pi",
+          "author": "jzbz",
+          "date": "2024-06-03T18:43:41Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/68fabd404a79308be7469bc4e9934f57829d125f"
+        },
+        {
+          "sha": "dbe4c368bfeb",
+          "message": "Update pi",
+          "author": "jzbz",
+          "date": "2024-06-03T18:42:26Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/dbe4c368bfeb29aeba279165ba1110b581fa8bb9"
+        },
+        {
+          "sha": "b25587af7591",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2024-06-03T18:42:14Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/b25587af75916c92c6c71debd4637464bfff6045"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "repo": "decred/dcrd",
+      "tag": "release-v2.0.3",
+      "name": "dcrd v2.0.3",
+      "prerelease": false,
+      "publishedAt": "2024-06-20T15:51:47Z",
+      "body": "# dcrd v2.0.3 Release Notes\n\nThis is a patch release of dcrd which includes the following changes:\n\n- Improved sender privacy for transactions and mix messages via randomized announcements\n- Nodes now prefer to maintain at least three mixing-capable outbound connections\n- Recent transactions and mix messages will now be available to serve for longer\n- Reduced memory usage during periods of lower activity\n- Mixing-related performance enhancements\n\n## Changelog\n\nThis patch release consists of 26 commits from 2 contributors which total to 37 files changed, 4527 additional lines of code, and 499 deleted lines of code.\n\nAll commits since the last release may be viewed on GitHub [here](https://github.com/decred/dcrd/compare/release-v2.0.2...release-v2.0.3).\n\n### Protocol and network:\n\n- [release-v2.0] peer: Randomize inv batching delays ([decred/dcrd#3390](https://github.com/decred/dcrd/pull/3390))\n- [release-v2.0] server: Cache advertised txns ([decred/dcrd#3392](https://github.com/decred/dcrd/pull/3392))\n- [release-v2.0] server: Prefer 3 min mix capable outbound peers ([decred/dcrd#3392](https://github.com/decred/dcrd/pull/3392))\n\n### Mixing message relay (mix pool):\n\n- [release-v2.0] mixpool: Cache recently removed msgs ([decred/dcrd#3391](https://github.com/decred/dcrd/pull/3391))\n- [release-v2.0] mixclient: Introduce random message jitter ([decred/dcrd#3391](https://github.com/decred/dcrd/pull/3391))\n- [release-v2.0] netsync: Remove spent PRs from tip block txns ([decred/dcrd#3392](https://github.com/decred/dcrd/pull/3392))\n\n### Documentation:\n\n- [release-v2.0] docs: Update for container/lru module ([decred/dcrd#3390](https://github.com/decred/dcrd/pull/3390))\n- [release-v2.0] rand: Add README.md ([decred/dcrd#3390](https://github.com/decred/dcrd/pull/3390))\n\n### Developer-related package and module changes:\n\n- [release-v2.0] container/lru: Implement type safe generic LRUs ([decred/dcrd#3390](https://github.com/decred/dcrd/pull/3390))\n- [release-v2.0] peer: Use container/lru module ([decred/dcrd#3390](https://github.com/decred/dcrd/pull/3390))\n- [release-v2.0] crypto/rand: Implement module ([decred/dcrd#3390](https://github.com/decred/dcrd/pull/3390))\n- [release-v2.0] rand: Add BigInt ([decred/dcrd#3390](https://github.com/decred/dcrd/pull/3390))\n- [release-v2.0] rand: Uppercase N in half-open-range funcs ([decred/dcrd#3390](https://github.com/decred/dcrd/pull/3390))\n- [release-v2.0] rand: Add rand.N generic func ([decred/dcrd#3390](https://github.com/decre...",
+      "url": "https://github.com/decred/dcrd/releases/tag/release-v2.0.3"
+    },
+    {
+      "repo": "decred/dcrd",
+      "tag": "release-v2.0.2",
+      "name": "dcrd v2.0.2",
+      "prerelease": false,
+      "publishedAt": "2024-06-05T15:40:35Z",
+      "body": "This is a patch release of dcrd which includes the following key changes:\n\n- Nodes now prefer to maintain at least one mixing-capable outbound connection\n- Peers will no longer potentially be improperly banned due to missing mix messages\n- Mixing messages that are not available will now be obtained from elsewhere\n- Improves mixing message availability during network propagation\n\n## Changelog\n\nThis patch release consists of 26 commits from 3 contributors which total to 18 files changed, 468 additional lines of code, and 451 deleted lines of code.\n\nAll commits since the last release may be viewed on GitHub [here](https://github.com/decred/dcrd/compare/release-v2.0.1...release-v2.0.2).\n\n### Protocol and network:\n\n- [release-v2.0] server: Add missing ban reason ([decred/dcrd#3352](https://github.com/decred/dcrd/pull/3352))\n- [release-v2.0] server: Prefer min one mix capable outbound peer ([decred/dcrd#3352](https://github.com/decred/dcrd/pull/3352))\n\n### Mixing message relay (mix pool):\n\n- [release-v2.0] mixpool: Only ban full nodes for bad UTXO sigs ([decred/dcrd#3351](https://github.com/decred/dcrd/pull/3351))\n- [release-v2.0] mixing: Create new sessions over incrementing runs ([decred/dcrd#3351](https://github.com/decred/dcrd/pull/3351))\n- [release-v2.0] netsync: Handle notfound mix messages ([decred/dcrd#3352](https://github.com/decred/dcrd/pull/3352))\n- [release-v2.0] netsync: Remove spent PRs from prev block txs ([decred/dcrd#3352](https://github.com/decred/dcrd/pull/3352))\n\n### Developer-related package and module changes:\n\n- [release-v2.0] peer,server: Hash mix messages ASAP ([decred/dcrd#3350](https://github.com/decred/dcrd/pull/3350))\n- [release-v2.0] peer: Add mix message summary strings ([decred/dcrd#3350](https://github.com/decred/dcrd/pull/3350))\n- [release-v2.0] mixpool: Debug log all removed messages ([decred/dcrd#3351](https://github.com/decred/dcrd/pull/3351))\n- [release-v2.0] mixclient: Unexport ErrExpired ([decred/dcrd#3351](https://github.com/decred/dcrd/pull/3351))\n- [release-v2.0] mixclient: Log identities of blamed peers ([decred/dcrd#3351](https://github.com/decred/dcrd/pull/3351))\n- [release-v2.0] mixclient: Avoid overwriting prev PRs slice ([decred/dcrd#3351](https://github.com/decred/dcrd/pull/3351))\n- [release-v2.0] mixclient: Log reasons for blaming during run ([decred/dcrd#3351](https://github.com/decred/dcrd/pull/3351))\n- [release-v2.0] mixpool: Debug log accepted messages ([decred/dcrd#3351](https://github.com/decred/dcrd/pull/...",
+      "url": "https://github.com/decred/dcrd/releases/tag/release-v2.0.2"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "tag": "release-v2.0.3",
+      "name": "v2.0.3",
+      "prerelease": false,
+      "publishedAt": "2024-06-20T14:51:31Z",
+      "body": "# dcrwallet v2.0.3\n\nThis release includes several important privacy and performance improvements for mixing users.  All 2.0.2 users are advised to upgrade.\n\n## Bug Fixes\n\n* Ending the initial wallet setup prompts before the birthday prompt has been completed will no longer panic the wallet ([`37e81f87`](https://github.com/decred/dcrwallet/commit/37e81f87)).\n\n## Other Improvements\n\n* The mixing client was modified to space out the publishing of pair request messages throughout the entire duration up until 30s before and after the epoch, and to add a small random delay before the broadcast of all messages.  Together these changes reduce the ability to deanonymize which messages belong to the same wallets depending on when they were seen or received ([dcrd/3388](https://github.com/decred/dcrd/pull/3388)).\n\n* In SPV mode, a uniform random 100-500ms of per-peer delay is added to each inventory broadcast.  This also has the effect of batching recent inventory into fewer `inv` messages ([`fee60562`](https://github.com/decred/dcrwallet/commit/fee60562)).\n\n* In SPV mode, a minimum of 3 (out of 8 total) full node peers which implement the mix message broadcasting protocol version will be targeted.  If too many connected peers do not support this protocol version, they will be disconnected for other peers which do ([`7830dd64`](https://github.com/decred/dcrwallet/commit/7830dd64)).\n\n## Changelog\n\nThe following lists all commits since dcrwallet v2.0.2:\n\n* [`e176480e`](https://github.com/decred/dcrwallet/commit/e176480e): [release-v2.0] version: Update for v2.0.3\n* [`42318906`](https://github.com/decred/dcrwallet/commit/42318906): [release-v2.0] Update to latest dcrd modules\n* [`37e81f87`](https://github.com/decred/dcrwallet/commit/37e81f87): [release-v2.0] walletsetup: Return birthday prompt error.\n* [`7830dd64`](https://github.com/decred/dcrwallet/commit/7830dd64): [release-v2.0] Attempt cxns to >=3 mixing-capable peers\n* [`fee60562`](https://github.com/decred/dcrwallet/commit/fee60562): [release-v2.0] Add 100-500ms of per-peer inventory delay\n* [`434d7f94`](https://github.com/decred/dcrwallet/commit/434d7f94): [release-v2.0] Use rand.ShuffleSlice\n* [`b0e19ee5`](https://github.com/decred/dcrwallet/commit/b0e19ee5): [release-v2.0] Replace additional rand funcs\n* [`477f1888`](https://github.com/decred/dcrwallet/commit/477f1888): [release-v2.0] Replace hand rolled shuffle with rand.Shuffle\n* [`fdcde4c3`](https://github.com/decred/dcrwallet/commit/fdcde4c3): [release-v2....",
+      "url": "https://github.com/decred/dcrwallet/releases/tag/release-v2.0.3"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "tag": "release-v2.0.2",
+      "name": "v2.0.2",
+      "prerelease": false,
+      "publishedAt": "2024-06-05T13:40:23Z",
+      "body": "# dcrwallet v2.0.2\n\nThis release includes several important bug fixes for mixing users.  All 2.0.1 users are advised to ugrade.\n\n## Bug Fixes\n\n* The mixing client will no longer attempt to create mixes that, when signed, exceed the standardness rules set by dcrd mempool ([dcrd/3338](https://github.com/decred/dcrd/pull/3338)).\n\n* A change was made to how reruns are handled after blame is assigned.  Rather than incrementing the run, a new session is formed.  This reduces unexpected behavior by requiring the stricter message acceptance checks that were only performed during run-0 ([dcrd/3343](https://github.com/decred/dcrd/pull/3343)).\n\n## Other improvements\n\n* Peers who send mix messages when disablerelaytx is enabled (this includes dcrd version 2.0.0, but not 2.0.1 or 2.0.2) will be temporarily banned ([`48c59f55`](https://github.com/decred/dcrwallet/commit/48c59f55)).\n\n* Debug logging of mixing activity has been improved through changes in both the mixpool and mixclient packages ([dcrd/3326](https://github.com/decred/dcrd/pull/3326), [dcrd/3331](https://github.com/decred/dcrd/pull/3331), [dcrd/3333](https://github.com/decred/dcrd/pull/3333), [dcrd/3339](https://github.com/decred/dcrd/pull/3339), [dcrd/3340](https://github.com/decred/dcrd/pull/3340)).\n\n## Changelog\n\nThe following lists all commits since dcrwallet v2.0.1:\n\n* [`660e2f60`](https://github.com/decred/dcrwallet/commit/660e2f60): [release-v2.0] version: Update for v2.0.2\n* [`609e1b49`](https://github.com/decred/dcrwallet/commit/609e1b49): [release-v2.0] Update to latest mixing module\n* [`48c59f55`](https://github.com/decred/dcrwallet/commit/48c59f55): [release-v2.0] p2p: Ban peer with mix inv when disablerelaytx is active\n\n## Code Contributors (alphabetical order):\n\n* Matheus Degiovani (@matheusd)\n* Josh Rickmar (@jrick)",
+      "url": "https://github.com/decred/dcrwallet/releases/tag/release-v2.0.2"
+    },
+    {
+      "repo": "decred/decred-release",
+      "tag": "v2.0.3",
+      "name": "v2.0.3",
+      "prerelease": false,
+      "publishedAt": "2024-06-21T13:12:00Z",
+      "url": "https://github.com/decred/decred-release/releases/tag/v2.0.3"
+    },
+    {
+      "repo": "decred/decred-release",
+      "tag": "v2.0.2",
+      "name": "v2.0.2",
+      "prerelease": false,
+      "publishedAt": "2024-06-05T13:40:03Z",
+      "url": "https://github.com/decred/decred-release/releases/tag/v2.0.2"
+    },
+    {
+      "repo": "decred/decred-binaries",
+      "tag": "v2.0.3",
+      "name": "v2.0.3",
+      "prerelease": false,
+      "publishedAt": "2024-06-21T13:11:45Z",
+      "body": "## Install\n\nTo install Decrediton desktop wallet, download, uncompress, and run\n[Decrediton Linux AppImage](https://github.com/decred/decred-binaries/releases/download/v2.0.3/decrediton-linux-amd64-v2.0.3.AppImage) or [Decrediton Linux tar](https://github.com/decred/decred-binaries/releases/download/v2.0.3/decrediton-linux-amd64-v2.0.3.tar.gz) or [Decrediton macOS amd64](https://github.com/decred/decred-binaries/releases/download/v2.0.3/decrediton-darwin-amd64-v2.0.3.dmg) or [Decrediton macOS arm64](https://github.com/decred/decred-binaries/releases/download/v2.0.3/decrediton-darwin-arm64-v2.0.3.dmg) or [Decrediton Windows](https://github.com/decred/decred-binaries/releases/download/v2.0.3/decrediton-windows-amd64-v2.0.3.exe).\n\nTo install the command-line tools, please see [dcrinstall](https://github.com/decred/decred-release/tree/master/cmd/dcrinstall).\n\nSee decred-v2.0.3-manifest.txt and the other manifest files for SHA-256 hashes and the associated .asc signature files to confirm those hashes.\n\nSee [README.md](./README.md#verifying-binaries) for more info on verifying the files.\n\n[Skip to downloads](#downloads-v203)\n\n## Contents\n* [dcrd](#dcrd-v203)\n* [dcrwallet](#dcrwallet-v203)\n\n<a id=\"dcrd-v203\"></a>\n\n# dcrd v2.0.3\n\nThis is a patch release of dcrd which includes the following changes:\n\n- Improved sender privacy for transactions and mix messages via randomized\n  announcements\n- Nodes now prefer to maintain at least three mixing-capable outbound connections\n- Recent transactions and mix messages will now be available to serve for longer\n- Reduced memory usage during periods of lower activity\n- Mixing-related performance enhancements\n\n## Changelog\n\nThis patch release consists of 26 commits from 2 contributors which total to 37\nfiles changed, 4527 additional lines of code, and 499 deleted lines of code.\n\nAll commits since the last release may be viewed on GitHub\n[here](https://github.com/decred/dcrd/compare/release-v2.0.2...release-v2.0.3).\n\nSee [dcrd's own release notes](https://github.com/decred/dcrd/releases/tag/release-v2.0.3) for a categorized breakdown of all commits since the last release.\n\n### Code Contributors (alphabetical order):\n\n- Dave Collins\n- Josh Rickmar\n\n<a id=\"dcrwallet-v203\"></a>\n\n# dcrwallet v2.0.3\n\nThis release includes several important privacy and performance improvements for mixing users.  All 2.0.2 users are advised to upgrade.\n\n## Bug Fixes\n\n* Ending the initial wallet setup prompts before the birthday prompt has been completed...",
+      "url": "https://github.com/decred/decred-binaries/releases/tag/v2.0.3"
+    },
+    {
+      "repo": "decred/decred-binaries",
+      "tag": "v2.0.2",
+      "name": "v2.0.2",
+      "prerelease": false,
+      "publishedAt": "2024-06-05T13:39:41Z",
+      "body": "## Install\n\nTo install Decrediton desktop wallet, download, uncompress, and run [Decrediton Linux AppImage](https://github.com/decred/decred-binaries/releases/download/v2.0.2/decrediton-linux-amd64-v2.0.2.AppImage) or [Decrediton Linux tar](https://github.com/decred/decred-binaries/releases/download/v2.0.2/decrediton-linux-amd64-v2.0.2.tar.gz) or [Decrediton macOS amd64](https://github.com/decred/decred-binaries/releases/download/v2.0.2/decrediton-darwin-amd64-v2.0.2.dmg) or [Decrediton macOS arm64](https://github.com/decred/decred-binaries/releases/download/v2.0.2/decrediton-darwin-arm64-v2.0.2.dmg) or [Decrediton Windows](https://github.com/decred/decred-binaries/releases/download/v2.0.2/decrediton-windows-amd64-v2.0.2.exe).\n\nTo install the command-line tools, please see [dcrinstall](https://github.com/decred/decred-release/tree/master/cmd/dcrinstall).\n\nSee decred-v2.0.2-manifest.txt and the other manifest files for SHA-256 hashes and the associated .asc signature files to confirm those hashes.\n\nSee [README.md](./README.md#verifying-binaries) for more info on verifying the files.\n\n[Skip to downloads](#downloads-v202)\n\n## Contents\n* [dcrd](#dcrd-v202)\n* [dcrwallet](#dcrwallet-v202)\n\n<a id=\"dcrd-v202\"></a>\n\n# dcrd v2.0.2\n\nThis is a patch release of dcrd which includes the following key changes:\n\n- Nodes now prefer to maintain at least one mixing-capable outbound connection\n- Peers will no longer potentially be improperly banned due to missing mix messages\n- Mixing messages that are not available will now be obtained from elsewhere\n- Improves mixing message availability during network propagation\n\n## Changelog\n\nThis patch release consists of 26 commits from 3 contributors which total to 18 files changed, 468 additional lines of code, and 451 deleted lines of code.\n\nAll commits since the last release may be viewed on GitHub [here](https://github.com/decred/dcrd/compare/release-v2.0.1...release-v2.0.2).\n\nSee [dcrd's own release notes](https://github.com/decred/dcrd/releases/tag/release-v2.0.2) for a categorized breakdown of all commits since the last release.\n\n### Code Contributors (alphabetical order):\n\n- Dave Collins\n- David Hill\n\n<a id=\"dcrwallet-v202\"></a>\n\n# dcrwallet v2.0.2\n\nThis release includes several important bug fixes for mixing users.  All 2.0.1 users are advised to ugrade.\n\n## Bug Fixes\n\n* The mixing client will no longer attempt to create mixes that, when signed, exceed the standardness rules set by dcrd mempool ([dcrd/3338](https://github.com/...",
+      "url": "https://github.com/decred/decred-binaries/releases/tag/v2.0.2"
+    },
+    {
+      "repo": "decred/decrediton",
+      "tag": "release-v2.0.3",
+      "name": "",
+      "prerelease": false,
+      "publishedAt": "2024-06-21T13:17:49Z",
+      "url": "https://github.com/decred/decrediton/releases/tag/release-v2.0.3"
+    },
+    {
+      "repo": "decred/decrediton",
+      "tag": "release-v2.0.2",
+      "name": "",
+      "prerelease": false,
+      "publishedAt": "2024-06-05T13:41:00Z",
+      "url": "https://github.com/decred/decrediton/releases/tag/release-v2.0.2"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "tag": "v0.2.1",
+      "name": "v0.2.1",
+      "prerelease": false,
+      "publishedAt": "2024-06-06T16:40:25Z",
+      "body": "# bisonrelay-v0.2.1\n\nSee bisonrelay-v0.2.1-manifest.txt and the other manifest files for SHA-256 hashes and the associated .asc signature files to confirm those hashes.\n\nSee [README.md](./README.md#verifying-binaries) for more info on verifying the files.\n\n[Skip to downloads](#downloads-v021)\n\n## Contents\n* [Bison Relay GUI](#bruig-v021)\n* [brclient](#brclient-v021)\n\n<a id=\"bruig-v021\"></a>\n\n# Bison Relay GUI (bruig)\n\nThis release includes numerous minor bug fixes and some improved network\nconfiguration capabilities.  \n\nThe Desktop version of the settings page has received an overhaul to make it\nmore intuitive and functional.\n\nThe underlying dcrlnd software has also been updated.\n\n## Improvements\n\n* User avatars are now seen everywhere (Feed, etc).  And they are now clickable \n  to show the submenu from everywhere. \n\n* Add network configuration screen to start up to allow for various alternative\n  specialized networking setups.\n\n* Refactor models to allow for more flexibility with Chats, Feed, and menus.\n\n## Bug fixes\n\n* Fix link display colors and message margins\n\n* Make chat colors consistent across mobile and desktop versions.\n\n* Fix newline when using ctrl-enter.\n\n* Fix respecting CLI args with AppImage.\n\n* Update subscribe/unsubscribe in the menus.\n\n* Fix dropdown colors.\n\n* Prevent flicker in the LN channels screen and make channel list scrollable.\n\n* Fix chat scrolling and code block rendering.\n\n<a id=\"brclient-v021\"></a>\n\n# brclient\n\nPages are now available for viewing while the client is offline.  \n\n### Code Contributors (alphabetical order):\n\n- Alex Yocom-Piatt (ay-p)\n- David Hill (dhill)\n- miki-totefu\n\n## Changelog\n\nAll commits since the last release may be viewed on GitHub [here](https://github.com/companyzero/bisonrelay/compare/v0.2.0...v0.2.1).\n\n<a id=\"downloads-v021\"></a>",
+      "url": "https://github.com/companyzero/bisonrelay/releases/tag/v0.2.1"
+    }
+  ],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "davecgh",
+      "pullRequests": 38,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 32,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 12,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 11,
+      "commits": 0
+    },
+    {
+      "login": "matheusd",
+      "pullRequests": 9,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 8,
+      "commits": 0
+    },
+    {
+      "login": "alexlyp",
+      "pullRequests": 7,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 7,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "miki-totefu",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 0,
+      "commits": 4
+    },
+    {
+      "login": "JustinBeBoy",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "dmigwi",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "bugjt",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dev-warrior777",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dreacot",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "matthawkins90",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "peterzen",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "tongjicoder",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

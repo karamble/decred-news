@@ -1,0 +1,1230 @@
+{
+  "month": "2025-10",
+  "from": "2025-10-01",
+  "to": "2025-10-31",
+  "harvestedAt": "2026-12-26T03:13:34Z",
+  "chain": {
+    "heightStart": 1014733,
+    "heightEnd": 1023609,
+    "blocks": 8877,
+    "transactions": 156200,
+    "ticketsBought": 41369,
+    "votes": 44297,
+    "revocations": 381,
+    "issuedDcr": 53305.26,
+    "supplyEndDcr": 17162307.12478472,
+    "feesDcr": 70.44,
+    "ticketPriceStartDcr": 264.15240677,
+    "ticketPriceEndDcr": 199.89730164,
+    "ticketPriceMinDcr": 161.54860812,
+    "ticketPriceMaxDcr": 489.02291655,
+    "ticketPoolStart": 41780,
+    "ticketPoolEnd": 37930,
+    "difficultyChangePct": -21.8
+  },
+  "treasury": [],
+  "proposals": [
+    {
+      "token": "283ce066975fa265",
+      "name": "Decred Pulse - A Node Monitoring Dashboard",
+      "author": "karamble",
+      "domain": "development",
+      "amountUsd": 8500,
+      "event": "published",
+      "date": "2025-10-14",
+      "url": "https://proposals.decred.org/record/283ce066975fa265",
+      "summary": "## What\n\nFund the continued development of **Decred Pulse**, a modern self-hosted dashboard for monitoring Decred nodes, wallets, and blockchain activity. This proposal requests compensation for completed work ($4,200 USD) and funding for planned features ($4,300 USD), totaling **$8,500 USD**.\n\n## Why\n\nDecred needs user-friendly tools that empower users to run their own infrastructure without depending on third-party services. Decred Pulse fills this gap by providing:\n\n- **Self-Sovereignty**: All data comes from your local dcrd/dcrwallet via RPC\n- **Privacy**: No data leaves your node; suitable for privacy-conscious users and VPS deployments\n- **Easy Deployment**: Docker-based stack gets you running in minutes\n- **Modern UX**: Beautiful, responsive interface that makes node/wallet management accessible\n- **Governance Transparency**: Track treasury spending and DAO activity directly from your node\n\nThis tool makes running a full Decred node more appealing and accessible, strengthening the network while improving the user experience.\n\n## How\n\n### Work Completed\n\n#### Core Infrastructure\n- Complete Docker Compose stack with dcrd, dcrwallet, Go backend, and React frontend\n- Automated d..."
+    },
+    {
+      "token": "283ce066975fa265",
+      "name": "Decred Pulse - A Node Monitoring Dashboard",
+      "author": "karamble",
+      "domain": "development",
+      "amountUsd": 8500,
+      "event": "vote started",
+      "date": "2025-10-21",
+      "url": "https://proposals.decred.org/record/283ce066975fa265",
+      "summary": "## What\n\nFund the continued development of **Decred Pulse**, a modern self-hosted dashboard for monitoring Decred nodes, wallets, and blockchain activity. This proposal requests compensation for completed work ($4,200 USD) and funding for planned features ($4,300 USD), totaling **$8,500 USD**.\n\n## Why\n\nDecred needs user-friendly tools that empower users to run their own infrastructure without depending on third-party services. Decred Pulse fills this gap by providing:\n\n- **Self-Sovereignty**: All data comes from your local dcrd/dcrwallet via RPC\n- **Privacy**: No data leaves your node; suitable for privacy-conscious users and VPS deployments\n- **Easy Deployment**: Docker-based stack gets you running in minutes\n- **Modern UX**: Beautiful, responsive interface that makes node/wallet management accessible\n- **Governance Transparency**: Track treasury spending and DAO activity directly from your node\n\nThis tool makes running a full Decred node more appealing and accessible, strengthening the network while improving the user experience.\n\n## How\n\n### Work Completed\n\n#### Core Infrastructure\n- Complete Docker Compose stack with dcrd, dcrwallet, Go backend, and React frontend\n- Automated d..."
+    },
+    {
+      "token": "283ce066975fa265",
+      "name": "Decred Pulse - A Node Monitoring Dashboard",
+      "author": "karamble",
+      "domain": "development",
+      "amountUsd": 8500,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 9794,
+      "no": 631,
+      "approvalPct": 93.9,
+      "turnoutPct": 24,
+      "quorumMet": true,
+      "date": "2025-10-29",
+      "url": "https://proposals.decred.org/record/283ce066975fa265",
+      "summary": "## What\n\nFund the continued development of **Decred Pulse**, a modern self-hosted dashboard for monitoring Decred nodes, wallets, and blockchain activity. This proposal requests compensation for completed work ($4,200 USD) and funding for planned features ($4,300 USD), totaling **$8,500 USD**.\n\n## Why\n\nDecred needs user-friendly tools that empower users to run their own infrastructure without depending on third-party services. Decred Pulse fills this gap by providing:\n\n- **Self-Sovereignty**: All data comes from your local dcrd/dcrwallet via RPC\n- **Privacy**: No data leaves your node; suitable for privacy-conscious users and VPS deployments\n- **Easy Deployment**: Docker-based stack gets you running in minutes\n- **Modern UX**: Beautiful, responsive interface that makes node/wallet management accessible\n- **Governance Transparency**: Track treasury spending and DAO activity directly from your node\n\nThis tool makes running a full Decred node more appealing and accessible, strengthening the network while improving the user experience.\n\n## How\n\n### Work Completed\n\n#### Core Infrastructure\n- Complete Docker Compose stack with dcrd, dcrwallet, Go backend, and React frontend\n- Automated d..."
+    },
+    {
+      "token": "a3935ae33679d46e",
+      "name": "Decred Africa Community Activation and Growth",
+      "author": "behindtextdev",
+      "domain": "marketing",
+      "amountUsd": 28120,
+      "event": "published",
+      "date": "2025-10-14",
+      "url": "https://proposals.decred.org/record/a3935ae33679d46e",
+      "summary": "## What\n> Philemon Ukane (2022 interview with cypherpunktimes): I would like to see **Decred expand its horizon** in terms of marketing. More light needs to shine on the project. This means more effort is required to **spread the word about Decred’s uniqueness online and offline**.\nAs a follow up on my intention to expand Decred’s horizon, this proposal is a 6-month pilot to **grow Decred's presence in Africa** by driving wallet downloads, governance participation, and sustained community engagement, built on **measurable deliverables, verifiable data, and transparent monthly reporting**.\n\n### Program Summary\nThis pilot operationalizes Decred’s decentralized ethos through a lean, auditable growth model for Africa. We’ll combine **content, events, and ambassador outreach** with verified data trails to:\n\n- Drive wallet installs and increase community engagement\n- Grow Decred’s active online communities (X & TG)\n- Build a replicable framework for other regions to adopt\n- Drive adoption in the African Blockchain ecosystem\n\n## Why\n**Community expansion**, bringing new eyes and fresh ideas to how we promote Decred plays an important role in global adoption and Decred Africa is poised to ..."
+    },
+    {
+      "token": "a3935ae33679d46e",
+      "name": "Decred Africa Community Activation and Growth",
+      "author": "behindtextdev",
+      "domain": "marketing",
+      "amountUsd": 28120,
+      "event": "vote started",
+      "date": "2025-10-16",
+      "url": "https://proposals.decred.org/record/a3935ae33679d46e",
+      "summary": "## What\n> Philemon Ukane (2022 interview with cypherpunktimes): I would like to see **Decred expand its horizon** in terms of marketing. More light needs to shine on the project. This means more effort is required to **spread the word about Decred’s uniqueness online and offline**.\nAs a follow up on my intention to expand Decred’s horizon, this proposal is a 6-month pilot to **grow Decred's presence in Africa** by driving wallet downloads, governance participation, and sustained community engagement, built on **measurable deliverables, verifiable data, and transparent monthly reporting**.\n\n### Program Summary\nThis pilot operationalizes Decred’s decentralized ethos through a lean, auditable growth model for Africa. We’ll combine **content, events, and ambassador outreach** with verified data trails to:\n\n- Drive wallet installs and increase community engagement\n- Grow Decred’s active online communities (X & TG)\n- Build a replicable framework for other regions to adopt\n- Drive adoption in the African Blockchain ecosystem\n\n## Why\n**Community expansion**, bringing new eyes and fresh ideas to how we promote Decred plays an important role in global adoption and Decred Africa is poised to ..."
+    },
+    {
+      "token": "a3935ae33679d46e",
+      "name": "Decred Africa Community Activation and Growth",
+      "author": "behindtextdev",
+      "domain": "marketing",
+      "amountUsd": 28120,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 1447,
+      "no": 6603,
+      "approvalPct": 18,
+      "turnoutPct": 18.4,
+      "date": "2025-10-24",
+      "url": "https://proposals.decred.org/record/a3935ae33679d46e",
+      "summary": "## What\n> Philemon Ukane (2022 interview with cypherpunktimes): I would like to see **Decred expand its horizon** in terms of marketing. More light needs to shine on the project. This means more effort is required to **spread the word about Decred’s uniqueness online and offline**.\nAs a follow up on my intention to expand Decred’s horizon, this proposal is a 6-month pilot to **grow Decred's presence in Africa** by driving wallet downloads, governance participation, and sustained community engagement, built on **measurable deliverables, verifiable data, and transparent monthly reporting**.\n\n### Program Summary\nThis pilot operationalizes Decred’s decentralized ethos through a lean, auditable growth model for Africa. We’ll combine **content, events, and ambassador outreach** with verified data trails to:\n\n- Drive wallet installs and increase community engagement\n- Grow Decred’s active online communities (X & TG)\n- Build a replicable framework for other regions to adopt\n- Drive adoption in the African Blockchain ecosystem\n\n## Why\n**Community expansion**, bringing new eyes and fresh ideas to how we promote Decred plays an important role in global adoption and Decred Africa is poised to ..."
+    },
+    {
+      "token": "963f9fe37b858f0d",
+      "name": "Bison Wallet General Development",
+      "author": "joegruff",
+      "domain": "development",
+      "amountUsd": 103000,
+      "event": "published",
+      "date": "2025-10-07",
+      "url": "https://proposals.decred.org/record/963f9fe37b858f0d",
+      "summary": "## Development Recap\n\nSince [our last proposal](https://proposals.decred.org/record/0d23788), Bison Wallet has completed a wide range of initiatives, including...\n\n- **Market Making:**\n  - Added multi-hop arbitrage, which allows market makers to make markets that don't have an exact match on the CEX.\n  - Added the ability to update bot configuration, or add bot funds, without shutting down.\n  - Enabled access to token bridges to make DEX and CEX markets compatible regardless of network.\n  - Simplified the bot configuration UI. Fewer knobs, more control.\n  - Added Coinbase as a new exchange that can be used for bot trading.\n\n- **EVM Swaps:**\n  - Developed a new swap contract that reduces gas fees by up to 65%, both native assets and any ERC-20 token.\n  - Incorporated account abstraction to enable redemptions without requiring the asset in the wallet to cover gas fees.\n  - Added bridging support for EVM assets using Polygon, CCTP, and Across bridges.\n\n- **Private Swaps:**\n  - Completed DCR and BTC wallet support for adaptor signature atomic swaps, but it is not integrated into the DCRDEX server. This will be utilized once Mesh is released.\n\n- **Mesh:**\n  - Advanced the development of..."
+    },
+    {
+      "token": "963f9fe37b858f0d",
+      "name": "Bison Wallet General Development",
+      "author": "joegruff",
+      "domain": "development",
+      "amountUsd": 103000,
+      "event": "vote started",
+      "date": "2025-10-08",
+      "url": "https://proposals.decred.org/record/963f9fe37b858f0d",
+      "summary": "## Development Recap\n\nSince [our last proposal](https://proposals.decred.org/record/0d23788), Bison Wallet has completed a wide range of initiatives, including...\n\n- **Market Making:**\n  - Added multi-hop arbitrage, which allows market makers to make markets that don't have an exact match on the CEX.\n  - Added the ability to update bot configuration, or add bot funds, without shutting down.\n  - Enabled access to token bridges to make DEX and CEX markets compatible regardless of network.\n  - Simplified the bot configuration UI. Fewer knobs, more control.\n  - Added Coinbase as a new exchange that can be used for bot trading.\n\n- **EVM Swaps:**\n  - Developed a new swap contract that reduces gas fees by up to 65%, both native assets and any ERC-20 token.\n  - Incorporated account abstraction to enable redemptions without requiring the asset in the wallet to cover gas fees.\n  - Added bridging support for EVM assets using Polygon, CCTP, and Across bridges.\n\n- **Private Swaps:**\n  - Completed DCR and BTC wallet support for adaptor signature atomic swaps, but it is not integrated into the DCRDEX server. This will be utilized once Mesh is released.\n\n- **Mesh:**\n  - Advanced the development of..."
+    },
+    {
+      "token": "963f9fe37b858f0d",
+      "name": "Bison Wallet General Development",
+      "author": "joegruff",
+      "domain": "development",
+      "amountUsd": 103000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 21977,
+      "no": 1359,
+      "approvalPct": 94.2,
+      "turnoutPct": 58.4,
+      "quorumMet": true,
+      "date": "2025-10-16",
+      "url": "https://proposals.decred.org/record/963f9fe37b858f0d",
+      "summary": "## Development Recap\n\nSince [our last proposal](https://proposals.decred.org/record/0d23788), Bison Wallet has completed a wide range of initiatives, including...\n\n- **Market Making:**\n  - Added multi-hop arbitrage, which allows market makers to make markets that don't have an exact match on the CEX.\n  - Added the ability to update bot configuration, or add bot funds, without shutting down.\n  - Enabled access to token bridges to make DEX and CEX markets compatible regardless of network.\n  - Simplified the bot configuration UI. Fewer knobs, more control.\n  - Added Coinbase as a new exchange that can be used for bot trading.\n\n- **EVM Swaps:**\n  - Developed a new swap contract that reduces gas fees by up to 65%, both native assets and any ERC-20 token.\n  - Incorporated account abstraction to enable redemptions without requiring the asset in the wallet to cover gas fees.\n  - Added bridging support for EVM assets using Polygon, CCTP, and Across bridges.\n\n- **Private Swaps:**\n  - Completed DCR and BTC wallet support for adaptor signature atomic swaps, but it is not integrated into the DCRDEX server. This will be utilized once Mesh is released.\n\n- **Mesh:**\n  - Advanced the development of..."
+    },
+    {
+      "token": "fe1cafe63c37d967",
+      "name": "Tatanka Mesh Protocol in Production",
+      "author": "martonp",
+      "domain": "development",
+      "amountUsd": 150000,
+      "event": "vote started",
+      "date": "2025-10-08",
+      "url": "https://proposals.decred.org/record/fe1cafe63c37d967",
+      "summary": "The Tatanka Mesh network has been in development for some time, with proof-of-concept implementations already completed across the stack. The goal of this proposal is to bring the mesh protocol to production readiness through a focused effort. At the end of this proposal, there will be three key deliverables:\n\n* A formal specification\n* The Tatanka Mesh Node (*tatanka*) executable\n* The Tatanka Mesh Client (*tanka*) library\n\nThe Tatanka Mesh is an opaque messaging network that provides clients with essential services. These services enable the development of applications on top of the mesh, without the nodes being aware of the application logic. The first such application, of course, will be an atomic-swap based decentralized exchange, with others like Decred ticket splitting also planned. However, this proposal focuses solely on delivering a robust base protocol and does not address these applications. A separate proposal from Buck, detailing applications built on this protocol, will follow shortly (in 1-2 months).\n\n## Requirements of the Tatanka Node\n\nThe *tatanka* node joins a permissioned mesh of nodes that share data among themselves and provides an API for clients to access t..."
+    },
+    {
+      "token": "fe1cafe63c37d967",
+      "name": "Tatanka Mesh Protocol in Production",
+      "author": "martonp",
+      "domain": "development",
+      "amountUsd": 150000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 18838,
+      "no": 1833,
+      "approvalPct": 91.1,
+      "turnoutPct": 51.8,
+      "quorumMet": true,
+      "date": "2025-10-16",
+      "url": "https://proposals.decred.org/record/fe1cafe63c37d967",
+      "summary": "The Tatanka Mesh network has been in development for some time, with proof-of-concept implementations already completed across the stack. The goal of this proposal is to bring the mesh protocol to production readiness through a focused effort. At the end of this proposal, there will be three key deliverables:\n\n* A formal specification\n* The Tatanka Mesh Node (*tatanka*) executable\n* The Tatanka Mesh Client (*tanka*) library\n\nThe Tatanka Mesh is an opaque messaging network that provides clients with essential services. These services enable the development of applications on top of the mesh, without the nodes being aware of the application logic. The first such application, of course, will be an atomic-swap based decentralized exchange, with others like Decred ticket splitting also planned. However, this proposal focuses solely on delivering a robust base protocol and does not address these applications. A separate proposal from Buck, detailing applications built on this protocol, will follow shortly (in 1-2 months).\n\n## Requirements of the Tatanka Node\n\nThe *tatanka* node joins a permissioned mesh of nodes that share data among themselves and provides an API for clients to access t..."
+    },
+    {
+      "token": "8f9d666678cea51b",
+      "name": "Schnorr Pong: Finalization & Retroactive Billing",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 7900,
+      "event": "vote started",
+      "date": "2025-10-08",
+      "url": "https://proposals.decred.org/record/8f9d666678cea51b",
+      "summary": "## Introduction\n\nI submitted a [Pong proposal](https://proposals.decred.org/record/5895e70) last year. The game is now live on **testnet** with builds for [Windows and Linux](https://github.com/vctt94/pongbisonrelay/releases).\n\n### Home\n\n![pongui.png](22ea9e9ebb8d1f29ad058ee87dabcb88765e37c92a1004071f9b8184aec3d5dc)\n\n---\n\n### Pong Game View\n\n![ponggame.png](247f67d13482e8c88d992d95f75f8d1f3414c3e4d50a986785b5774e480359ed)\n\n---\n\n## Why am I submitting this proposal?\n\nThe [RPC settings](https://github.com/companyzero/bisonrelay/pull/664) required for Bison Relay (BR) authentication are merged but **not yet released** in BR.\n- Delays can happen and I'm sure the BR team is working hard on the next release, but this is out of my control.\n\nAs noted in my [Poker proposal](https://proposals.decred.org/record/f9d81c2), Pong ended up costing less than originally estimated.\n\nFrom the original **\\$13,500** budget, I invoiced **\\$7,100**.  \n**What I’m asking for now:**\n\nBecause the proposal period has ended, I can’t invoice under that record anymore. I’m requesting:\n- **$6,400** retroactive payment for the Schnorr-based Pong implementation (remaining amount from the original budget).\n- **$1,500..."
+    },
+    {
+      "token": "8f9d666678cea51b",
+      "name": "Schnorr Pong: Finalization & Retroactive Billing",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 7900,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 10083,
+      "no": 3405,
+      "approvalPct": 74.8,
+      "turnoutPct": 33.8,
+      "quorumMet": true,
+      "date": "2025-10-16",
+      "url": "https://proposals.decred.org/record/8f9d666678cea51b",
+      "summary": "## Introduction\n\nI submitted a [Pong proposal](https://proposals.decred.org/record/5895e70) last year. The game is now live on **testnet** with builds for [Windows and Linux](https://github.com/vctt94/pongbisonrelay/releases).\n\n### Home\n\n![pongui.png](22ea9e9ebb8d1f29ad058ee87dabcb88765e37c92a1004071f9b8184aec3d5dc)\n\n---\n\n### Pong Game View\n\n![ponggame.png](247f67d13482e8c88d992d95f75f8d1f3414c3e4d50a986785b5774e480359ed)\n\n---\n\n## Why am I submitting this proposal?\n\nThe [RPC settings](https://github.com/companyzero/bisonrelay/pull/664) required for Bison Relay (BR) authentication are merged but **not yet released** in BR.\n- Delays can happen and I'm sure the BR team is working hard on the next release, but this is out of my control.\n\nAs noted in my [Poker proposal](https://proposals.decred.org/record/f9d81c2), Pong ended up costing less than originally estimated.\n\nFrom the original **\\$13,500** budget, I invoiced **\\$7,100**.  \n**What I’m asking for now:**\n\nBecause the proposal period has ended, I can’t invoice under that record anymore. I’m requesting:\n- **$6,400** retroactive payment for the Schnorr-based Pong implementation (remaining amount from the original budget).\n- **$1,500..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 733,
+      "title": "brclient: add optional release terminal mode for viewEmbed",
+      "author": "miki-totefu",
+      "mergedAt": "2025-10-06T12:49:50Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/733"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 732,
+      "title": "seeder: add e2e test",
+      "author": "miki-totefu",
+      "mergedAt": "2025-10-06T14:24:56Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/732"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 725,
+      "title": "client: improve GC kick message",
+      "author": "miki-totefu",
+      "mergedAt": "2025-10-06T14:25:25Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/725"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 731,
+      "title": "ci: move to golangci-lint v2.5.0",
+      "author": "miki-totefu",
+      "mergedAt": "2025-10-06T15:00:57Z",
+      "body": "update Github workflows to go 1.25",
+      "url": "https://github.com/companyzero/bisonrelay/pull/731"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 736,
+      "title": "pg: replication",
+      "author": "dajohi",
+      "mergedAt": "2025-10-06T15:22:33Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/736"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 750,
+      "title": "chore: remove unused min/max func",
+      "author": "cargoedit",
+      "mergedAt": "2025-10-10T19:04:15Z",
+      "body": "Go 1.21 adds built-in functions min and max.   https://tip.golang.org/doc/go1.21\nTherefore, we can directly remove our own implementations and use the built-in function with the same names.",
+      "url": "https://github.com/crypto-power/cryptopower/pull/750"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3513,
+      "title": "blockchain: Sum treasury changes in single db tx.",
+      "author": "davecgh",
+      "mergedAt": "2025-10-09T16:38:58Z",
+      "body": "The current logic that sums up the past treasury balance changes for the purposes of validation creates a new database transaction for every block in the range to sum which is inefficient because database transactions have a fair amount of overhead associated with them.\n\nThus, this modifies the logic to use a single database transaction for the entire range of blocks and removes the `dbFetchTreasurySingle` function which is no longer used.",
+      "url": "https://github.com/decred/dcrd/pull/3513"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3514,
+      "title": "blockchain: Misc treasury cleanup.",
+      "author": "davecgh",
+      "mergedAt": "2025-10-16T08:22:36Z",
+      "body": "This performs some miscellaneous cleanup of some treasury-related code to make it more consistent with the rest of the code base and improve some error and log messages.\n\nIn particular:\n\n* Removes a couple of unnecessary deprecated checks related to the treasury subsidy\n* Removes the `isTreasuryEnabled` parameter from the `coinbasePaysTreasuryAddress` function since it is always guaranteed to be false \n* Improves some code consistency and removes an unneeded assert error\n* Corrects and improves some treasury-related error messages\n* Improves some treasury log messages to make them more useful",
+      "url": "https://github.com/decred/dcrd/pull/3514"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3515,
+      "title": "docker: Update image to golang:1.25.3-alpine3.22.",
+      "author": "davecgh",
+      "mergedAt": "2025-10-20T15:00:53Z",
+      "body": "This updates the docker image to golang:1.25.3-alpine3.22.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.25.3-alpine3.22\n1.25.3-alpine3.22: Pulling from library/golang\n...\nDigest: sha256:aee43c3ccbf24fdffb7295693b6e33b21e01baec1b2a55acc351fde345e9ec34\n...\n```\n\nAlternatively, the index digest may be confirmed directly from the [multi-platform image](https://hub.docker.com/layers/library/golang/1.25.3-alpine3.22/images/sha256-c3dc5d5e8cf34ccb2172fb8d1aa399aa13cd8b60d27bba891d18e3b436a0c5f6) for golang:1.25.3-alpine3.22 on docker hub.",
+      "url": "https://github.com/decred/dcrd/pull/3515"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3518,
+      "title": "rpcclient: Check context before performing requests",
+      "author": "jrick",
+      "mergedAt": "2025-10-27T15:35:53Z",
+      "url": "https://github.com/decred/dcrd/pull/3518"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3516,
+      "title": "blockchain: Cleanup casting in treasury tests.",
+      "author": "davecgh",
+      "mergedAt": "2025-10-27T16:52:25Z",
+      "body": "This cleans up some of the casting in the treasury tests by making use of constants and typing the amounts up front instead of casting them multiple times.",
+      "url": "https://github.com/decred/dcrd/pull/3516"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3517,
+      "title": "blockchain: Consolidate trsy balance test asserts.",
+      "author": "davecgh",
+      "mergedAt": "2025-10-28T20:37:55Z",
+      "body": "~~**This is rebased on #3516**.~~\n\nThere are several places spread throughout the treasury tests that duplicate code to assert the treasury balance and associated changes are the expected values.\n\nRather than duplicate the checks, this adds a couple of new methods to the chaingen test harness for that purpose and updates the tests to make use of them.",
+      "url": "https://github.com/decred/dcrd/pull/3517"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3520,
+      "title": "blockchain: Allow trsy spends of maturing funds.",
+      "author": "davecgh",
+      "mergedAt": "2025-10-28T20:46:19Z",
+      "body": "**This is rebased on #3517**.\n\nThe existing treasury spending rules artificially increase the maturity by one more block than expected since they do not allow spending funds that are maturing in the same block that includes a treasury spend transaction.\n\nThis behavior technically does not match the specification already voted in by the stakeholders by the original decentralized treasury proposal, however, thankfully it does not actually currently matter because the existing max expenditure policy prevents the necessary preconditions for the extra maturity case to be hit.\n\nNevertheless, the exi...",
+      "url": "https://github.com/decred/dcrd/pull/3520"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 2022,
+      "title": "build: Test against Go 1.25 and Node LTS",
+      "author": "dajohi",
+      "mergedAt": "2025-10-09T12:50:15Z",
+      "url": "https://github.com/decred/dcrdata/pull/2022"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 2023,
+      "title": "build: bump deps",
+      "author": "dajohi",
+      "mergedAt": "2025-10-27T16:53:01Z",
+      "url": "https://github.com/decred/dcrdata/pull/2023"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 2024,
+      "title": "bump node deps",
+      "author": "dajohi",
+      "mergedAt": "2025-10-28T17:05:58Z",
+      "url": "https://github.com/decred/dcrdata/pull/2024"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 2025,
+      "title": "begin using contexts",
+      "author": "dajohi",
+      "mergedAt": "2025-10-29T12:58:49Z",
+      "url": "https://github.com/decred/dcrdata/pull/2025"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 2026,
+      "title": "remove coindesk, poloniex, huobi, dragonex, bittrex",
+      "author": "dajohi",
+      "mergedAt": "2025-10-29T13:00:15Z",
+      "url": "https://github.com/decred/dcrdata/pull/2026"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3340,
+      "title": "Import Umbrel app store into monorepo",
+      "author": "peterzen",
+      "mergedAt": "2025-10-04T21:32:52Z",
+      "body": "Imported umbrel app store/manifest files from https://github.com/decred/umbrel-app-store to streamline release of Umbrel app store.",
+      "url": "https://github.com/decred/dcrdex/pull/3340"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3360,
+      "title": "fix frontend bot configuration when using multiple bots",
+      "author": "karamble",
+      "mergedAt": "2025-10-06T08:51:20Z",
+      "body": "closes #3359",
+      "url": "https://github.com/decred/dcrdex/pull/3360"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3365,
+      "title": "chore: fix some function names in comment",
+      "author": "cargoedit",
+      "mergedAt": "2025-10-07T03:14:10Z",
+      "body": "fix some function names in comment",
+      "url": "https://github.com/decred/dcrdex/pull/3365"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3355,
+      "title": "zec/testing: Fix harness daemons cannot start",
+      "author": "dev-warrior777",
+      "mergedAt": "2025-10-09T07:52:33Z",
+      "body": "Part of #3327 \n\n\tadded extra mandatory config item:\n\t\"i-am-aware-zcashd-will-be-replaced-by-zebrad-and-zallet-in-2025=1\"\n\nThis is the start of a series of small self contained zcash changes ..",
+      "url": "https://github.com/decred/dcrdex/pull/3355"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3368,
+      "title": "chore: fix some minor issues in the comments",
+      "author": "asttool",
+      "mergedAt": "2025-10-10T07:03:55Z",
+      "body": "fix some minor issues in the comments",
+      "url": "https://github.com/decred/dcrdex/pull/3368"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3372,
+      "title": "wiki: Update Zcash(d) version to v6.3.0",
+      "author": "dev-warrior777",
+      "mergedAt": "2025-10-13T04:41:25Z",
+      "body": "Related to #3327\n\n\tv5.9.1 -> v6.3.0\n\t- 5.9.1 is deprecated but can maybe work in emergency if the chain is -reindex'd and resynced (not tested)\n\t- 6.3.x versions will be the last for Zcashd Dex works with v6.3.0.",
+      "url": "https://github.com/decred/dcrdex/pull/3372"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3371,
+      "title": "webserver: Fix Zcash UI [Receive] page address copying",
+      "author": "dev-warrior777",
+      "mergedAt": "2025-10-13T05:03:09Z",
+      "body": "Fixes #3370",
+      "url": "https://github.com/decred/dcrdex/pull/3371"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3376,
+      "title": "Add Support for DigiByte v8.22+ Descriptor Wallets, Connect to Latest DGB v8.26",
+      "author": "JaredTate",
+      "mergedAt": "2025-10-14T05:41:11Z",
+      "body": "DigiByte uses a different version numbering scheme than Bitcoin Core. DigiByte v8.22+ (version 82200) is based on Bitcoin Core v0.22+ and supports descriptor wallets, but the hardcoded minDescriptorVersion check was comparing against Bitcoin's version scheme (220000), causing descriptor wallet connections to fail.\n\nThis commit adds a configurable MinDescriptorVersion field to BTCCloneCFG, allowing Bitcoin forks and related codebases with different versioning schemes to specify their own minimum descriptor wallet version. The field defaults to Bitcoin's minDescriptorVersion (220000) if not set,...",
+      "url": "https://github.com/decred/dcrdex/pull/3376"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3374,
+      "title": "webserver/api: Download logs - Make zip filename the same as zipped log file name",
+      "author": "dev-warrior777",
+      "mergedAt": "2025-10-14T06:42:06Z",
+      "body": "```\nbwlog_2025-10-13T16_19_39.zip\n       |\n       bwlog_2025-10-13T16_19_39.log\n```",
+      "url": "https://github.com/decred/dcrdex/pull/3374"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3379,
+      "title": "digibyte: Fix formatting.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-10-14T08:38:06Z",
+      "url": "https://github.com/decred/dcrdex/pull/3379"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3366,
+      "title": "bisonw-darwin: Fix seg fault on window close",
+      "author": "martonp",
+      "mergedAt": "2025-10-15T01:39:19Z",
+      "body": "Fixes a segmentation fault that occurs when web views are destroyed. Apperantly some memory is corrupted causing the seg fault. Web views are no longer destroyed, just hidden and reopened.",
+      "url": "https://github.com/decred/dcrdex/pull/3366"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3295,
+      "title": "multi: Add Monero wallet - Phase I",
+      "author": "dev-warrior777",
+      "mergedAt": "2025-10-20T02:09:39Z",
+      "body": "Fix Task: #3231\n\n- Add an XMR wallet that can:\n        - Configure a monerod\n        - configure and run monero rpc server\n        - Send, Receive & Withdraw funds\n        - Live reconfigure fee priority\n       - Tx Fee estimation\n       - New sub-addresses\n\n- later phases will add trading capability",
+      "url": "https://github.com/decred/dcrdex/pull/3295"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3381,
+      "title": "client: update docker image for Go and Node.js",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-10-20T03:30:09Z",
+      "body": "This updates the docker image for go to golang:1.25.3-alpine3.22 and node to current-alpine3.22.\n\nTo verify the new digest for go:\n\n```\n$ docker pull golang:1.25.3-alpine3.22\n1.25.3-alpine3.22: Pulling from library/golang\n...\nDigest: sha256:aee43c3ccbf24fdffb7295693b6e33b21e01baec1b2a55acc351fde345e9ec34\n...\n```\n\nTo verify for node:\n\n```\n$ docker pull node:current-alpine3.22\ncurrent-alpine3.22: Pulling from library/node\n...\nDigest: sha256:809972647175c30a4c7763d3e6cc064dec588972af57e540e5a6f27442bb0845\n...\n```\n\nThe previous images had critical security issues, see: https://hub.docker.com/layer...",
+      "url": "https://github.com/decred/dcrdex/pull/3381"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3382,
+      "title": "multi: update list of RPC providers",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-10-20T03:41:25Z",
+      "body": "This PR closes #3350 \n\nFollowing the update from Blast API about their service shutting down, this\nPR does the following.\n\n- Remove Blast API RPC endpoints and replace them with\ntested dRPC endpoints.\n- Add dRPC endpoint for Polygon testnet.\n- Add dRPC endpoint for ETH mainnet.\n\nI also tested chainstack.com but they only allow to create just one node at a time for the free plan and I couldn't find any free and public node offered by them.",
+      "url": "https://github.com/decred/dcrdex/pull/3382"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3385,
+      "title": "Revert \"dcr: Enable mixing for v5 wallet. (#3242)\"",
+      "author": "martonp",
+      "mergedAt": "2025-10-21T01:14:33Z",
+      "body": "This reverts commit 0ee6b7ec6a85052466598226a2f949c1567ab8a2.",
+      "url": "https://github.com/decred/dcrdex/pull/3385"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3339,
+      "title": "tatanka,core: add simnet harness and connect to mesh in core on simnet",
+      "author": "buck54321",
+      "mergedAt": "2025-10-21T13:34:01Z",
+      "body": "Adds a single-node tatanka simnet harness and connects to mesh in core when on simnet and when the temporary `--mesh` flag is set. Fixes a number of other tangential issues with mesh.\n\nTo test, build the web assets, then run *dex/testing/tatanka/harness.sh*. This will create a tmux session with a running **tatanka** node. Then start bisonw with the new flag, `./bisonw --simnet --mesh`. In your browser's javascript console, run `user()`, and ensure that there is a non-null entry in the user object for the `mesh` property.",
+      "url": "https://github.com/decred/dcrdex/pull/3339"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3386,
+      "title": "darwin-app: Open wallet logs in finder",
+      "author": "martonp",
+      "mergedAt": "2025-10-22T02:23:57Z",
+      "body": "Also fixes the export app logs from the settings page. Please test on linux and windows.",
+      "url": "https://github.com/decred/dcrdex/pull/3386"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3391,
+      "title": "Fix digibyte simnet harness",
+      "author": "JustinBeBoy",
+      "mergedAt": "2025-10-23T08:32:12Z",
+      "body": "Close #3377 \nThis PR:\n- Fix invalid syntax -disabledandelion=1\n- Gamma wallet has no balance\n- NOMINER Flag Not Working\n\nTested with DigiByte Core v8.26.0 - all functionality working. Wallets created and funded successfully",
+      "url": "https://github.com/decred/dcrdex/pull/3391"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3387,
+      "title": "deps: Update dcrwallet to 4.3.1.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-10-27T00:45:54Z",
+      "url": "https://github.com/decred/dcrdex/pull/3387"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3390,
+      "title": "bisonw-desktop: Fix debian script.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-10-27T00:46:17Z",
+      "url": "https://github.com/decred/dcrdex/pull/3390"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3393,
+      "title": "multi: update list of RPC providers (#3382)",
+      "author": "martonp",
+      "mergedAt": "2025-10-27T00:46:47Z",
+      "url": "https://github.com/decred/dcrdex/pull/3393"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3395,
+      "title": "refactor: use maps.Copy to simplify the code",
+      "author": "rocksload",
+      "mergedAt": "2025-10-27T02:50:05Z",
+      "body": "There is a [new function](https://pkg.go.dev/maps@go1.21.1#Copy) added in the go1.21 standard library, which can make the code more concise and easy to read.",
+      "url": "https://github.com/decred/dcrdex/pull/3395"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3380,
+      "title": "docs/wiki: update and improve development and contribution guide",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-10-28T03:39:47Z",
+      "body": "- Add link build from source guide for Bison Wallet in required docs.\n- Improve Wiki Contribution guide\n- Fix broken ETH doc link in affected places",
+      "url": "https://github.com/decred/dcrdex/pull/3380"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3397,
+      "title": "server/dex: stash old fee rate momentarily after rate increase to avoid races",
+      "author": "buck54321",
+      "mergedAt": "2025-10-29T14:42:35Z",
+      "body": "[This error](https://github.com/decred/dcrdex/blob/7bb3ff30bac92be0c7423b9c73b09b8732adb14b/server/market/orderrouter.go#L779-L780) has been seen in the wild a number of times, and causes the client to be delayed until their split txs are confirmed.",
+      "url": "https://github.com/decred/dcrdex/pull/3397"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3399,
+      "title": "testing: Add livetest comment.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-10-30T01:30:44Z",
+      "body": "closes #3392 as an alternative to #3394\n\nI think that dgb and btc are fine. The live tests depend on mining themselves, so random mining from the harness script will cause them to fail. Just adds a comment so we remember this from now on.",
+      "url": "https://github.com/decred/dcrdex/pull/3399"
+    },
+    {
+      "repo": "decred/dcrdocs",
+      "number": 1247,
+      "title": "ci: Update build tools etc.",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-07T14:32:05Z",
+      "body": "python 3.13\nmkdocs 9.6.11\nnginx 1.26",
+      "url": "https://github.com/decred/dcrdocs/pull/1247"
+    },
+    {
+      "repo": "decred/dcrdocs",
+      "number": 1246,
+      "title": "Fix/Remove Broken links",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-07T14:35:10Z",
+      "body": "Closes #1239",
+      "url": "https://github.com/decred/dcrdocs/pull/1246"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2546,
+      "title": "refactor: remove redundant variable declarations in for loops",
+      "author": "yajianggroup",
+      "mergedAt": "2025-10-10T13:30:40Z",
+      "body": "The new version of Go has been optimized, and variables do not need to be reassigned.\n\nFor more info: https://tip.golang.org/wiki/LoopvarExperiment#does-this-mean-i-dont-have-to-write-x--x-in-my-loops-anymore",
+      "url": "https://github.com/decred/dcrwallet/pull/2546"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2548,
+      "title": "Remove config reference to CoinShuffle++ server",
+      "author": "jrick",
+      "mergedAt": "2025-10-14T15:02:53Z",
+      "body": "This fixes the description of the mixsplitlimit config option as there is no centralized mixing server anymore, and is clearer that it will increase or decrease the mixing throughput of change, rather than only affecting the client connection limit.",
+      "url": "https://github.com/decred/dcrwallet/pull/2548"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2550,
+      "title": "Don't log mixing until mix actually beings.",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-20T14:03:47Z",
+      "body": "With the log in its previous position it was possible for the \"Mixing output\" log to written and then the mix to immediately fail on addCoinJoinInput, eg. if the account is locked.",
+      "url": "https://github.com/decred/dcrwallet/pull/2550"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2549,
+      "title": "chore: remove repetitive word in  wallet/udb/vsp.go",
+      "author": "withtimezone",
+      "mergedAt": "2025-10-20T14:56:19Z",
+      "body": "remove repetitive word in  wallet/udb/vsp.go",
+      "url": "https://github.com/decred/dcrwallet/pull/2549"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2552,
+      "title": "chore: fix a large number of spelling issues",
+      "author": "spuradage",
+      "mergedAt": "2025-10-22T16:48:54Z",
+      "body": "fix a large number of spelling issues",
+      "url": "https://github.com/decred/dcrwallet/pull/2552"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2556,
+      "title": "spv: Remove unused handleMixMessage func.",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-28T13:36:52Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2556"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2558,
+      "title": "Use modern errors.",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-28T13:49:09Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2558"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2559,
+      "title": "Remove unused rand.go",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-28T13:49:38Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2559"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2554,
+      "title": "chore: fix wrong function name in comment",
+      "author": "kindknow",
+      "mergedAt": "2025-10-28T13:58:44Z",
+      "body": "fix wrong function name in comment",
+      "url": "https://github.com/decred/dcrwallet/pull/2554"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2436,
+      "title": "jsonrpc: Fix some grammar in api.md.",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-29T12:49:58Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2436"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2555,
+      "title": "ticketbuyer: Dont run checks more than necessary",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-29T13:44:33Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2555"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2557,
+      "title": "Simplify wrapping network backend context.",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-29T13:47:05Z",
+      "body": "After discussing on Matrix and hearing @davecgh's philosophy of not including extra details in `context.Err`, I decided to play with implementing it in dcrwallet. This PR removes `networkContext` which was being used to store additional error details and instead makes use of the base `context.Canceled` error instead.\n\nIMO it results in cleaner and less error-prone code, especially the change to the `NetworkBackend` interface.",
+      "url": "https://github.com/decred/dcrwallet/pull/2557"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2560,
+      "title": "Move DB update out of addressBuffersMu critical section",
+      "author": "jrick",
+      "mergedAt": "2025-10-29T19:45:28Z",
+      "body": "This avoids a lock ordering issue with how these mutuxes are obtained by nextAddress().",
+      "url": "https://github.com/decred/dcrwallet/pull/2560"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1213,
+      "title": "Remove SECURITY.md.",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-04T13:42:38Z",
+      "body": "dcrweb no longer part of the bounty program.",
+      "url": "https://github.com/decred/dcrweb/pull/1213"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1212,
+      "title": "Add guarda.com to exchanges",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-07T13:48:13Z",
+      "body": "Closes #1209\n\nI haven't vetted this exchange, just opening on request of @exitus.",
+      "url": "https://github.com/decred/dcrweb/pull/1212"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1219,
+      "title": "Remove exchanges without DCR.",
+      "author": "jholdstock",
+      "mergedAt": "2025-10-07T13:48:41Z",
+      "body": "Closes #1218",
+      "url": "https://github.com/decred/dcrweb/pull/1219"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 28,
+      "title": "multi: Add apis for ledger transactions.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-10-15T02:23:49Z",
+      "body": "Adding several apis used with ledger to sign transactions.",
+      "url": "https://github.com/decred/libwallet/pull/28"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 33,
+      "title": "multi: Add 12 and 24 word seed restoration.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-10-24T08:32:03Z",
+      "body": "closes #32",
+      "url": "https://github.com/decred/libwallet/pull/33"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 1,
+      "title": "Restructure: merge backend/frontend into dashboard, rename to dcrpulse",
+      "author": "karamble",
+      "mergedAt": "2025-10-12T10:32:56Z",
+      "body": "- Merge backend and frontend into single dashboard directory\n- Rename application from decred-pulse to dcrpulse\n- Embed frontend files into Go binary\n- Serve frontend and API from single port (8080)\n- Update all container names to use dcrpulse prefix\n- Remove nginx dependency\n- Update documentation and build instructions",
+      "url": "https://github.com/karamble/dcrpulse/pull/1"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 2,
+      "title": "add wallet related staking and ticket info to wallet dashboard",
+      "author": "karamble",
+      "mergedAt": "2025-10-13T10:27:31Z",
+      "url": "https://github.com/karamble/dcrpulse/pull/2"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 3,
+      "title": "add staking history info to wallet dashboard",
+      "author": "karamble",
+      "mergedAt": "2025-10-13T10:52:16Z",
+      "url": "https://github.com/karamble/dcrpulse/pull/3"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 4,
+      "title": "update golang1.23-alpine to golang1.24-alpine",
+      "author": "karamble",
+      "mergedAt": "2025-10-13T11:01:09Z",
+      "url": "https://github.com/karamble/dcrpulse/pull/4"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 5,
+      "title": "fix rescan websocket and improve channel handling",
+      "author": "karamble",
+      "mergedAt": "2025-10-13T11:40:59Z",
+      "url": "https://github.com/karamble/dcrpulse/pull/5"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 6,
+      "title": "add granular tx history",
+      "author": "karamble",
+      "mergedAt": "2025-10-13T22:53:25Z",
+      "url": "https://github.com/karamble/dcrpulse/pull/6"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "karamble/dcrpulse",
+      "count": 29,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "25ecefe5037a",
+          "message": "add granular tx history",
+          "author": "karamble",
+          "date": "2025-10-13T22:53:24Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/25ecefe5037afd9fa79ff4ff23d7cddd401febcf"
+        },
+        {
+          "sha": "87c4365a6839",
+          "message": "fix rescan websocket and improve channel handling",
+          "author": "karamble",
+          "date": "2025-10-13T11:40:59Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/87c4365a683964e32a6ac080b974f9a66bda5bd7"
+        },
+        {
+          "sha": "792744cf9713",
+          "message": "update golang1.23-alpine to golang1.24-alpine",
+          "author": "karamble",
+          "date": "2025-10-13T11:01:09Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/792744cf97132498c47d79aa2f169c9c1d859b02"
+        },
+        {
+          "sha": "04d8bdfa8e8c",
+          "message": "add staking history info to wallet dashboard",
+          "author": "karamble",
+          "date": "2025-10-13T10:52:16Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/04d8bdfa8e8cf35a0d6816603aadb83c432c6f9e"
+        },
+        {
+          "sha": "a40dd7f929a4",
+          "message": "Restructure: Merge backend and frontend into unified dashboard",
+          "author": "karamble",
+          "date": "2025-10-12T10:38:57Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/a40dd7f929a493a85ec1e1fd70a34ee974cbc6e9"
+        },
+        {
+          "sha": "a70116b23bc5",
+          "message": "add governance dashboard",
+          "author": "karamble",
+          "date": "2025-10-10T12:34:34Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/a70116b23bc5f849320fdb422694952eccd34318"
+        },
+        {
+          "sha": "25db3de64b4d",
+          "message": "add address bookmark function with local browser storage",
+          "author": "karamble",
+          "date": "2025-10-09T19:41:53Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/25db3de64b4d2417fd15630ace23fcb224328678"
+        },
+        {
+          "sha": "956a3c966af4",
+          "message": "add block explorer pagination",
+          "author": "karamble",
+          "date": "2025-10-09T16:15:53Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/956a3c966af4437f40eac5829dad9e16f8e63692"
+        },
+        {
+          "sha": "b4b33cb5d6bf",
+          "message": "add grpc rescan initialization with address discovery and frontend orchestration",
+          "author": "karamble",
+          "date": "2025-10-09T14:09:37Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/b4b33cb5d6bfd91c01869d3256c3eee7f0534e45"
+        },
+        {
+          "sha": "611e1c39f13c",
+          "message": "add grpc for wallet rescan progress",
+          "author": "karamble",
+          "date": "2025-10-08T22:00:05Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/611e1c39f13c790ddea2456739f76034aa1e49ce"
+        },
+        {
+          "sha": "32b7926ad10f",
+          "message": "fix env.example file with build v2.0.6",
+          "author": "karamble",
+          "date": "2025-10-07T17:39:16Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/32b7926ad10f1d05a071142ef1a2964472906829"
+        },
+        {
+          "sha": "ace2ea8b61be",
+          "message": "tidy up dashboard layouts and shown data",
+          "author": "karamble",
+          "date": "2025-10-07T13:04:11Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/ace2ea8b61be0e63621c8252cf1f5b7e09b93824"
+        },
+        {
+          "sha": "ba7ce0466c58",
+          "message": "update readme",
+          "author": "karamble",
+          "date": "2025-10-07T11:29:23Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/ba7ce0466c58f54dd39158a79a6aa6de0b6f8027"
+        },
+        {
+          "sha": "35458aad9763",
+          "message": "add address view in block explorer and provide link to the official block explorer",
+          "author": "karamble",
+          "date": "2025-10-07T10:51:17Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/35458aad97638fa6e4b5a140a7b236a907e5a670"
+        },
+        {
+          "sha": "51776a79765c",
+          "message": "introduce block explorer and refine transaction history",
+          "author": "karamble",
+          "date": "2025-10-07T10:23:11Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/51776a79765c2103045837e57df0370642815b74"
+        },
+        {
+          "sha": "cce9eec5e2fd",
+          "message": "add documentation",
+          "author": "karamble",
+          "date": "2025-10-06T21:47:55Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/cce9eec5e2fd275cb3a31409e4d867164b2baa53"
+        },
+        {
+          "sha": "6d13613e0599",
+          "message": "add transaction history for wallet and arrange dashboard cards (#17)",
+          "author": "karamble",
+          "date": "2025-10-06T19:39:43Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/6d13613e05999a014636a7d6816a803496e9caee"
+        },
+        {
+          "sha": "89af51c46578",
+          "message": "display wallet balances with total, locked and spendable (#15)",
+          "author": "karamble",
+          "date": "2025-10-06T16:28:47Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/89af51c46578e5b8de4a29490c90797e58ba5b47"
+        },
+        {
+          "sha": "2c4c44325df3",
+          "message": "add mempool card to node dashboard",
+          "author": "karamble",
+          "date": "2025-10-06T13:51:00Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/2c4c44325df34b653de2e15ba7aa2c570d53c2cd"
+        },
+        {
+          "sha": "215e20052094",
+          "message": "add staking cards to wallet dashboard",
+          "author": "karamble",
+          "date": "2025-10-06T13:05:24Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/215e20052094a04c58a2f9bce489b57b3ee273c7"
+        },
+        {
+          "sha": "60614a6d4d94",
+          "message": "raise default gap limit and fix rescan progress (#10)",
+          "author": "karamble",
+          "date": "2025-10-06T12:27:53Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/60614a6d4d945d15303731cc853c3787545c7ea8"
+        },
+        {
+          "sha": "49ebeeaac605",
+          "message": "fix wallet dashboard during rescan progress (#8)",
+          "author": "karamble",
+          "date": "2025-10-06T11:34:57Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/49ebeeaac6055bf776bcd5ca82e3a60b1afc2fa3"
+        },
+        {
+          "sha": "223a0037304c",
+          "message": "introduce wallet with watch-only functionality and x-pub import (#6)",
+          "author": "karamble",
+          "date": "2025-10-05T16:57:55Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/223a0037304c272ae4e00790230e1ed5db8a263e"
+        },
+        {
+          "sha": "985d23a08ec2",
+          "message": "add detailed peerinfo to dashboard",
+          "author": "karamble",
+          "date": "2025-10-05T10:25:53Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/985d23a08ec2522d2db1206277d271598774e77c"
+        },
+        {
+          "sha": "6a8d924eb13c",
+          "message": "add detailed peerinfo to dashboard",
+          "author": "karamble",
+          "date": "2025-10-05T10:23:59Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/6a8d924eb13cdfda29ab67ff560ea327cd6276b2"
+        },
+        {
+          "sha": "527ba5d3c29c",
+          "message": "add coinsupply, difficulty and treasury card data",
+          "author": "karamble",
+          "date": "2025-10-05T09:54:30Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/527ba5d3c29c5f0955c3d3f0b79f6dd9259f1ba4"
+        },
+        {
+          "sha": "946562e98f45",
+          "message": "add coinsupply, difficulty and treasury card data",
+          "author": "karamble",
+          "date": "2025-10-05T09:52:12Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/946562e98f45f2324dd50395b2061d31001253e0"
+        },
+        {
+          "sha": "ff25e3a26967",
+          "message": "Add staking statistics, mempool activity, and sync progress tracking",
+          "author": "karamble",
+          "date": "2025-10-05T00:22:43Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/ff25e3a26967919d71a0b719ef4f5541b091dee9"
+        },
+        {
+          "sha": "f395d79b0e5a",
+          "message": "initial release: decred pulse full node dashboard",
+          "author": "karamble",
+          "date": "2025-10-04T20:29:57Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/f395d79b0e5a687a44f90e12e3ba467f7ac62bcd"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/node.dcr.pw",
+      "count": 10,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "988a112e386a",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-29T04:00:42Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/988a112e386a171965871fab67774f5d0e99cc1a"
+        },
+        {
+          "sha": "7b002e74fb73",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-28T19:53:36Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/7b002e74fb73f5193d7ef928a80599af09432320"
+        },
+        {
+          "sha": "3300847c1a3b",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-25T07:48:43Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/3300847c1a3be8418bd32a1e12f9bdeeabd8fdfe"
+        },
+        {
+          "sha": "1f10348cd42e",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-17T20:39:05Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/1f10348cd42ecf43df1d2b54b5137ad8f06641d8"
+        },
+        {
+          "sha": "cd0eca7baf33",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-17T20:31:48Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/cd0eca7baf33832bad04753729b4b9cb720004d3"
+        },
+        {
+          "sha": "71a6c3ee90e1",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-15T04:04:01Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/71a6c3ee90e1cff7f7fb8a5313598699a980f7a3"
+        },
+        {
+          "sha": "89e3e5705b28",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-14T23:31:43Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/89e3e5705b28bcc9b60d9a8446bc430280572aad"
+        },
+        {
+          "sha": "7046c0f1ce9a",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-10T03:10:41Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/7046c0f1ce9a10518657c633180393f729269d88"
+        },
+        {
+          "sha": "322a43fb1235",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-10T03:08:15Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/322a43fb1235537b8a486068cdee5f485e658fa2"
+        },
+        {
+          "sha": "a428377945ae",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-10-10T03:04:08Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/a428377945ae8481b4cdf0e8cedf7fffa9050aa8"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr.pw",
+      "count": 1,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "a32999c3ed98",
+          "message": "Add files via upload",
+          "author": "jzbz",
+          "date": "2025-10-20T17:15:41Z",
+          "url": "https://github.com/jzbz/dcr.pw/commit/a32999c3ed9887c91b225ca37e4e9561cc3b37c6"
+        }
+      ]
+    }
+  ],
+  "releases": [],
+  "newRepos": [
+    {
+      "name": "karamble/dcrpulse",
+      "description": "Self-hosted dashboard for the full Decred stack: node, wallets, staking, mixing, Lightning, DCRDEX and Bison Relay.",
+      "createdAt": "2025-10-12T10:28:23Z",
+      "url": "https://github.com/karamble/dcrpulse"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "karamble",
+      "pullRequests": 7,
+      "commits": 29
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 12,
+      "commits": 0
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 0,
+      "commits": 11
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "dev-warrior777",
+      "pullRequests": 5,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "miki-totefu",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "cargoedit",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "JaredTate",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "JustinBeBoy",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "asttool",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "kindknow",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "peterzen",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "rocksload",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "spuradage",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "withtimezone",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "yajianggroup",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

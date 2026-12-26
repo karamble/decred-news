@@ -1,0 +1,906 @@
+{
+  "month": "2024-02",
+  "from": "2024-02-01",
+  "to": "2024-02-29",
+  "harvestedAt": "2026-12-26T03:12:04Z",
+  "chain": {
+    "heightStart": 839546,
+    "heightEnd": 847932,
+    "blocks": 8387,
+    "transactions": 155685,
+    "ticketsBought": 42528,
+    "votes": 41811,
+    "revocations": 391,
+    "issuedDcr": 66930.17,
+    "supplyEndDcr": 15954086.87649445,
+    "feesDcr": 75.79,
+    "ticketPriceStartDcr": 229.11371684,
+    "ticketPriceEndDcr": 238.08879465,
+    "ticketPriceMinDcr": 201.68178168,
+    "ticketPriceMaxDcr": 335.38621977,
+    "ticketPoolStart": 40624,
+    "ticketPoolEnd": 41140,
+    "difficultyChangePct": 21.3
+  },
+  "treasury": [],
+  "proposals": [
+    {
+      "token": "a225e3875d2ba223",
+      "name": "Decred Content and Asset Translations 2024",
+      "author": "kozel",
+      "domain": "marketing",
+      "amountUsd": 37000,
+      "event": "published",
+      "date": "2024-02-04",
+      "url": "https://proposals.decred.org/record/a225e3875d2ba223",
+      "summary": "## What\n\nThis proposal is a summary of the fourth [Decred Content and Asset Translations 2023](https://proposals.decred.org/record/31c4b5f) that was submitted in late January 2023 and expired at the end of the same year. It is also a formal submission to continue the translation initiative for Decred-related content and assets. If you are unfamiliar with the problems the abovementioned proposal aimed to propose solutions for, we encourage giving the [original proposal](https://proposals-archive.decred.org/proposals/c093b8a), as well as [its summary and resubmission](https://proposals.decred.org/record/af9942a) a read, because as a continuation of this initiative the core goals remain the same even if our application of work effort changes slightly from phase to phase and continues to evolve in order to respond to feedback and react to new challenges better.\n\n### Summary for 2023\n\nWe are happy to inform that of the **$33,000** requested for the budget of phase 3 of the proposal the contractors who took part in bringing it to fruition made use of **$18,955.00**.\n\nOur invaluable *project chronicler*, **bee**, has been keeping his finger on the pulse and a meticulous record of the tran..."
+    },
+    {
+      "token": "a225e3875d2ba223",
+      "name": "Decred Content and Asset Translations 2024",
+      "author": "kozel",
+      "domain": "marketing",
+      "amountUsd": 37000,
+      "event": "vote started",
+      "date": "2024-02-19",
+      "url": "https://proposals.decred.org/record/a225e3875d2ba223",
+      "summary": "## What\n\nThis proposal is a summary of the fourth [Decred Content and Asset Translations 2023](https://proposals.decred.org/record/31c4b5f) that was submitted in late January 2023 and expired at the end of the same year. It is also a formal submission to continue the translation initiative for Decred-related content and assets. If you are unfamiliar with the problems the abovementioned proposal aimed to propose solutions for, we encourage giving the [original proposal](https://proposals-archive.decred.org/proposals/c093b8a), as well as [its summary and resubmission](https://proposals.decred.org/record/af9942a) a read, because as a continuation of this initiative the core goals remain the same even if our application of work effort changes slightly from phase to phase and continues to evolve in order to respond to feedback and react to new challenges better.\n\n### Summary for 2023\n\nWe are happy to inform that of the **$33,000** requested for the budget of phase 3 of the proposal the contractors who took part in bringing it to fruition made use of **$18,955.00**.\n\nOur invaluable *project chronicler*, **bee**, has been keeping his finger on the pulse and a meticulous record of the tran..."
+    },
+    {
+      "token": "a225e3875d2ba223",
+      "name": "Decred Content and Asset Translations 2024",
+      "author": "kozel",
+      "domain": "marketing",
+      "amountUsd": 37000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 16634,
+      "no": 4353,
+      "approvalPct": 79.3,
+      "turnoutPct": 51.7,
+      "quorumMet": true,
+      "date": "2024-02-26",
+      "url": "https://proposals.decred.org/record/a225e3875d2ba223",
+      "summary": "## What\n\nThis proposal is a summary of the fourth [Decred Content and Asset Translations 2023](https://proposals.decred.org/record/31c4b5f) that was submitted in late January 2023 and expired at the end of the same year. It is also a formal submission to continue the translation initiative for Decred-related content and assets. If you are unfamiliar with the problems the abovementioned proposal aimed to propose solutions for, we encourage giving the [original proposal](https://proposals-archive.decred.org/proposals/c093b8a), as well as [its summary and resubmission](https://proposals.decred.org/record/af9942a) a read, because as a continuation of this initiative the core goals remain the same even if our application of work effort changes slightly from phase to phase and continues to evolve in order to respond to feedback and react to new challenges better.\n\n### Summary for 2023\n\nWe are happy to inform that of the **$33,000** requested for the budget of phase 3 of the proposal the contractors who took part in bringing it to fruition made use of **$18,955.00**.\n\nOur invaluable *project chronicler*, **bee**, has been keeping his finger on the pulse and a meticulous record of the tran..."
+    },
+    {
+      "token": "d658f9a4d2a12c10",
+      "name": "Decred Vanguard 2024",
+      "author": "exitus",
+      "domain": "marketing",
+      "amountUsd": 78640,
+      "event": "published",
+      "date": "2024-02-04",
+      "url": "https://proposals.decred.org/record/d658f9a4d2a12c10",
+      "summary": "## Summary\nThis proposal requests funding for the Decred Vanguard outreach initiative. Vanguard is a community-based program tasked with promoting Decred across social media. Contributors are incentivized to organize, form strategies, and ultimately be as loud about Decred as possible. Anyone committed to helping DCR grow has the possibility to join.\n\nFor this phase, we plan on expanding our scope by running promoted posts on X (Twitter), creating contributor tiers, and organizing giveaways to help promote Decred software.\n\n[Last year's proposal](https://proposals.decred.org/record/0a1b782) expenditures totaled $20,953 against a budget of $46,784 (44.8%). \n\n## How\n\nWe learned what works and what doesn't. We now have more experience, and we are well-positioned to act when DEX v1 is released, when Bison Relay stores release, or when the market makes significant moves. We’ve received lots of positive feedback regarding the uptick in social media presence at different epochs of time.\n\n## Promoted posts on X (Ads)\nWe intend to experiment more with promoted posts on X (ex-Twitter). The primary goal is to get new eyes on Decred, with ads being the most conventional/direct way of accomplis..."
+    },
+    {
+      "token": "d658f9a4d2a12c10",
+      "name": "Decred Vanguard 2024",
+      "author": "exitus",
+      "domain": "marketing",
+      "amountUsd": 78640,
+      "event": "vote started",
+      "date": "2024-02-19",
+      "url": "https://proposals.decred.org/record/d658f9a4d2a12c10",
+      "summary": "## Summary\nThis proposal requests funding for the Decred Vanguard outreach initiative. Vanguard is a community-based program tasked with promoting Decred across social media. Contributors are incentivized to organize, form strategies, and ultimately be as loud about Decred as possible. Anyone committed to helping DCR grow has the possibility to join.\n\nFor this phase, we plan on expanding our scope by running promoted posts on X (Twitter), creating contributor tiers, and organizing giveaways to help promote Decred software.\n\n[Last year's proposal](https://proposals.decred.org/record/0a1b782) expenditures totaled $20,953 against a budget of $46,784 (44.8%). \n\n## How\n\nWe learned what works and what doesn't. We now have more experience, and we are well-positioned to act when DEX v1 is released, when Bison Relay stores release, or when the market makes significant moves. We’ve received lots of positive feedback regarding the uptick in social media presence at different epochs of time.\n\n## Promoted posts on X (Ads)\nWe intend to experiment more with promoted posts on X (ex-Twitter). The primary goal is to get new eyes on Decred, with ads being the most conventional/direct way of accomplis..."
+    },
+    {
+      "token": "d658f9a4d2a12c10",
+      "name": "Decred Vanguard 2024",
+      "author": "exitus",
+      "domain": "marketing",
+      "amountUsd": 78640,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 19493,
+      "no": 5166,
+      "approvalPct": 79.1,
+      "turnoutPct": 60.8,
+      "quorumMet": true,
+      "date": "2024-02-26",
+      "url": "https://proposals.decred.org/record/d658f9a4d2a12c10",
+      "summary": "## Summary\nThis proposal requests funding for the Decred Vanguard outreach initiative. Vanguard is a community-based program tasked with promoting Decred across social media. Contributors are incentivized to organize, form strategies, and ultimately be as loud about Decred as possible. Anyone committed to helping DCR grow has the possibility to join.\n\nFor this phase, we plan on expanding our scope by running promoted posts on X (Twitter), creating contributor tiers, and organizing giveaways to help promote Decred software.\n\n[Last year's proposal](https://proposals.decred.org/record/0a1b782) expenditures totaled $20,953 against a budget of $46,784 (44.8%). \n\n## How\n\nWe learned what works and what doesn't. We now have more experience, and we are well-positioned to act when DEX v1 is released, when Bison Relay stores release, or when the market makes significant moves. We’ve received lots of positive feedback regarding the uptick in social media presence at different epochs of time.\n\n## Promoted posts on X (Ads)\nWe intend to experiment more with promoted posts on X (ex-Twitter). The primary goal is to get new eyes on Decred, with ads being the most conventional/direct way of accomplis..."
+    },
+    {
+      "token": "38a972630966bb4e",
+      "name": "Decred Website Refresh 2024",
+      "author": "exitus",
+      "domain": "marketing",
+      "amountUsd": 3250,
+      "event": "published",
+      "date": "2024-02-04",
+      "url": "https://proposals.decred.org/record/38a972630966bb4e",
+      "summary": "## Summary\n\nThis proposal requests approval from Decred Stakeholders to deploy a website refresh to [decred.org](https://decred.org/). It also seeks compensation for the design and implementation work. \n\nThe nearly complete website refresh can be viewed here: https://dcrweb.jholdstock.uk/\n\n## Motivation\n\nThe primary motivation for a website refresh is to make it more outreach friendly, or more specifically, make it more informative for new users in case we ever decide to pursue marketing strategies like ads. The current website looks great, but we felt it was slightly too vague and abstract for people new to Decred.\n\nDecred does a lot, and it's difficult to capture it all on a website landing page without burdening the user with an overabundance of text and numbers. We believe we've found a good tradeoff.\n\n## Changes\n\n- Intro text with some core info about DCR (Layer 1, No ICO, etc)\n- Features section highlighting 8 core features.\n- Stats section with important stats pulled from dcrdata\n- A short \"Why Decred\" section\n- Relevant quotes from Placeholder and Ark\n- Updated copyrighting in explore more section\n- New background image.\n\n## Who\n\n- Copywriting & Organization: [Exitus](https..."
+    },
+    {
+      "token": "38a972630966bb4e",
+      "name": "Decred Website Refresh 2024",
+      "author": "exitus",
+      "domain": "marketing",
+      "amountUsd": 3250,
+      "event": "vote started",
+      "date": "2024-02-19",
+      "url": "https://proposals.decred.org/record/38a972630966bb4e",
+      "summary": "## Summary\n\nThis proposal requests approval from Decred Stakeholders to deploy a website refresh to [decred.org](https://decred.org/). It also seeks compensation for the design and implementation work. \n\nThe nearly complete website refresh can be viewed here: https://dcrweb.jholdstock.uk/\n\n## Motivation\n\nThe primary motivation for a website refresh is to make it more outreach friendly, or more specifically, make it more informative for new users in case we ever decide to pursue marketing strategies like ads. The current website looks great, but we felt it was slightly too vague and abstract for people new to Decred.\n\nDecred does a lot, and it's difficult to capture it all on a website landing page without burdening the user with an overabundance of text and numbers. We believe we've found a good tradeoff.\n\n## Changes\n\n- Intro text with some core info about DCR (Layer 1, No ICO, etc)\n- Features section highlighting 8 core features.\n- Stats section with important stats pulled from dcrdata\n- A short \"Why Decred\" section\n- Relevant quotes from Placeholder and Ark\n- Updated copyrighting in explore more section\n- New background image.\n\n## Who\n\n- Copywriting & Organization: [Exitus](https..."
+    },
+    {
+      "token": "38a972630966bb4e",
+      "name": "Decred Website Refresh 2024",
+      "author": "exitus",
+      "domain": "marketing",
+      "amountUsd": 3250,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 20316,
+      "no": 591,
+      "approvalPct": 97.2,
+      "turnoutPct": 51.5,
+      "quorumMet": true,
+      "date": "2024-02-26",
+      "url": "https://proposals.decred.org/record/38a972630966bb4e",
+      "summary": "## Summary\n\nThis proposal requests approval from Decred Stakeholders to deploy a website refresh to [decred.org](https://decred.org/). It also seeks compensation for the design and implementation work. \n\nThe nearly complete website refresh can be viewed here: https://dcrweb.jholdstock.uk/\n\n## Motivation\n\nThe primary motivation for a website refresh is to make it more outreach friendly, or more specifically, make it more informative for new users in case we ever decide to pursue marketing strategies like ads. The current website looks great, but we felt it was slightly too vague and abstract for people new to Decred.\n\nDecred does a lot, and it's difficult to capture it all on a website landing page without burdening the user with an overabundance of text and numbers. We believe we've found a good tradeoff.\n\n## Changes\n\n- Intro text with some core info about DCR (Layer 1, No ICO, etc)\n- Features section highlighting 8 core features.\n- Stats section with important stats pulled from dcrdata\n- A short \"Why Decred\" section\n- Relevant quotes from Placeholder and Ark\n- Updated copyrighting in explore more section\n- New background image.\n\n## Who\n\n- Copywriting & Organization: [Exitus](https..."
+    },
+    {
+      "token": "eada8880bf09a828",
+      "name": "Cryptopower Phase 2: Golang Native Desktop & Mobile Wallet - Long Term Support",
+      "author": "dreacot",
+      "domain": "development",
+      "amountUsd": 70000,
+      "event": "published",
+      "date": "2024-02-06",
+      "url": "https://proposals.decred.org/record/eada8880bf09a828",
+      "summary": "## Summary\n\nCryptopower, a multi-coin wallet for DCR, BTC, and LTC, has successfully integrated DCRDEX support and released \nmobile versions as outlined in the [last proposal](https://proposals.decred.org/record/256efee). The [latest version](https://github.com/crypto-power/cryptopower/releases/tag/v1.1.0), introduces enhanced features like DCRDEX support, multi-recipient transactions, and an improved UI. \nIt's available on desktop and mobile platforms, with the latter accessible on the [Google Play Store](https://play.google.com/store/apps/details?id=com.dreacotdigital.cryptopower.mainnet) and [Apple App Store](https://apps.apple.com/ca/app/cryptopower-wallet/id6472668308). \n\nAt present, our focus is on offering Long Term Support (LTS) for a duration of one year. This period will be dedicated primarily to enhancing the overall stability of the app, addressing bug fixes, and integrating feedback from users to improve their experience.\n\nThe projected timeline for the forthcoming phase is **12 months**, with an upper limit set for the budget at **USD 70,000**. We estimate that a sum of **USD 34,500** will suffice to rectify known bugs across the Desktop wallet, mobile wallet, and to ..."
+    },
+    {
+      "token": "eada8880bf09a828",
+      "name": "Cryptopower Phase 2: Golang Native Desktop & Mobile Wallet - Long Term Support",
+      "author": "dreacot",
+      "domain": "development",
+      "amountUsd": 70000,
+      "event": "vote started",
+      "date": "2024-02-19",
+      "url": "https://proposals.decred.org/record/eada8880bf09a828",
+      "summary": "## Summary\n\nCryptopower, a multi-coin wallet for DCR, BTC, and LTC, has successfully integrated DCRDEX support and released \nmobile versions as outlined in the [last proposal](https://proposals.decred.org/record/256efee). The [latest version](https://github.com/crypto-power/cryptopower/releases/tag/v1.1.0), introduces enhanced features like DCRDEX support, multi-recipient transactions, and an improved UI. \nIt's available on desktop and mobile platforms, with the latter accessible on the [Google Play Store](https://play.google.com/store/apps/details?id=com.dreacotdigital.cryptopower.mainnet) and [Apple App Store](https://apps.apple.com/ca/app/cryptopower-wallet/id6472668308). \n\nAt present, our focus is on offering Long Term Support (LTS) for a duration of one year. This period will be dedicated primarily to enhancing the overall stability of the app, addressing bug fixes, and integrating feedback from users to improve their experience.\n\nThe projected timeline for the forthcoming phase is **12 months**, with an upper limit set for the budget at **USD 70,000**. We estimate that a sum of **USD 34,500** will suffice to rectify known bugs across the Desktop wallet, mobile wallet, and to ..."
+    },
+    {
+      "token": "eada8880bf09a828",
+      "name": "Cryptopower Phase 2: Golang Native Desktop & Mobile Wallet - Long Term Support",
+      "author": "dreacot",
+      "domain": "development",
+      "amountUsd": 70000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 18244,
+      "no": 5415,
+      "approvalPct": 77.1,
+      "turnoutPct": 58.3,
+      "quorumMet": true,
+      "date": "2024-02-26",
+      "url": "https://proposals.decred.org/record/eada8880bf09a828",
+      "summary": "## Summary\n\nCryptopower, a multi-coin wallet for DCR, BTC, and LTC, has successfully integrated DCRDEX support and released \nmobile versions as outlined in the [last proposal](https://proposals.decred.org/record/256efee). The [latest version](https://github.com/crypto-power/cryptopower/releases/tag/v1.1.0), introduces enhanced features like DCRDEX support, multi-recipient transactions, and an improved UI. \nIt's available on desktop and mobile platforms, with the latter accessible on the [Google Play Store](https://play.google.com/store/apps/details?id=com.dreacotdigital.cryptopower.mainnet) and [Apple App Store](https://apps.apple.com/ca/app/cryptopower-wallet/id6472668308). \n\nAt present, our focus is on offering Long Term Support (LTS) for a duration of one year. This period will be dedicated primarily to enhancing the overall stability of the app, addressing bug fixes, and integrating feedback from users to improve their experience.\n\nThe projected timeline for the forthcoming phase is **12 months**, with an upper limit set for the budget at **USD 70,000**. We estimate that a sum of **USD 34,500** will suffice to rectify known bugs across the Desktop wallet, mobile wallet, and to ..."
+    },
+    {
+      "token": "2fc8466313c2ff47",
+      "name": "Decred Status platform",
+      "author": "peter_zen",
+      "domain": "development",
+      "amountUsd": 3320,
+      "event": "published",
+      "date": "2024-02-05",
+      "url": "https://proposals.decred.org/record/2fc8466313c2ff47",
+      "summary": "## What \n\nThe status page is a platform that monitors the availability of key network services, applications and APIs on the Decred network and displays this information on a simple page.  It also serves as a simple comms platform which users can turn to for information when experiencing outages, and where planned or unplanned maintenance work can be announced.  Examples of CEX status pages:\n\nhttps://status.kraken.com/\n\nhttps://status.coinbase.com/\n\nThis proposal seeks funding for the creation and continous operation of such a platform.\n\n## Why\n\nThere have been a couple of instances recently when parts of the infrastructure/services suffered outages: DCRDEX was down for maintenance for a few days.  In a separate incident soon after, most services were down due to expired TLS certificates affecting all of the public facing comms channels (decred.org website, Matrix) making it impossible for users to get a handle on what's happening.  An active status page gives visitors confidence that they are not the only one experiencing a problem affecting the whole network, and that the community is aware of and working on fixing the issue thanks to a built-in notification system.\n\n## Scope of ..."
+    },
+    {
+      "token": "2fc8466313c2ff47",
+      "name": "Decred Status platform",
+      "author": "peter_zen",
+      "domain": "development",
+      "amountUsd": 3320,
+      "event": "vote started",
+      "date": "2024-02-19",
+      "url": "https://proposals.decred.org/record/2fc8466313c2ff47",
+      "summary": "## What \n\nThe status page is a platform that monitors the availability of key network services, applications and APIs on the Decred network and displays this information on a simple page.  It also serves as a simple comms platform which users can turn to for information when experiencing outages, and where planned or unplanned maintenance work can be announced.  Examples of CEX status pages:\n\nhttps://status.kraken.com/\n\nhttps://status.coinbase.com/\n\nThis proposal seeks funding for the creation and continous operation of such a platform.\n\n## Why\n\nThere have been a couple of instances recently when parts of the infrastructure/services suffered outages: DCRDEX was down for maintenance for a few days.  In a separate incident soon after, most services were down due to expired TLS certificates affecting all of the public facing comms channels (decred.org website, Matrix) making it impossible for users to get a handle on what's happening.  An active status page gives visitors confidence that they are not the only one experiencing a problem affecting the whole network, and that the community is aware of and working on fixing the issue thanks to a built-in notification system.\n\n## Scope of ..."
+    },
+    {
+      "token": "2fc8466313c2ff47",
+      "name": "Decred Status platform",
+      "author": "peter_zen",
+      "domain": "development",
+      "amountUsd": 3320,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 18783,
+      "no": 1680,
+      "approvalPct": 91.8,
+      "turnoutPct": 50.4,
+      "quorumMet": true,
+      "date": "2024-02-26",
+      "url": "https://proposals.decred.org/record/2fc8466313c2ff47",
+      "summary": "## What \n\nThe status page is a platform that monitors the availability of key network services, applications and APIs on the Decred network and displays this information on a simple page.  It also serves as a simple comms platform which users can turn to for information when experiencing outages, and where planned or unplanned maintenance work can be announced.  Examples of CEX status pages:\n\nhttps://status.kraken.com/\n\nhttps://status.coinbase.com/\n\nThis proposal seeks funding for the creation and continous operation of such a platform.\n\n## Why\n\nThere have been a couple of instances recently when parts of the infrastructure/services suffered outages: DCRDEX was down for maintenance for a few days.  In a separate incident soon after, most services were down due to expired TLS certificates affecting all of the public facing comms channels (decred.org website, Matrix) making it impossible for users to get a handle on what's happening.  An active status page gives visitors confidence that they are not the only one experiencing a problem affecting the whole network, and that the community is aware of and working on fixing the issue thanks to a built-in notification system.\n\n## Scope of ..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 416,
+      "title": "multi: add avatar support",
+      "author": "miki-totefu",
+      "mergedAt": "2024-02-02T12:46:22Z",
+      "body": "nick is made atomic across the client lib",
+      "url": "https://github.com/companyzero/bisonrelay/pull/416"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 439,
+      "title": "clients: autosubscribe to posts",
+      "author": "miki-totefu",
+      "mergedAt": "2024-02-02T12:52:12Z",
+      "body": "close #423",
+      "url": "https://github.com/companyzero/bisonrelay/pull/439"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 440,
+      "title": "brgui: recognize and accept additional image types (avif, jxl, webp)",
+      "author": "dajohi",
+      "mergedAt": "2024-02-06T14:11:54Z",
+      "body": "Closes #337",
+      "url": "https://github.com/companyzero/bisonrelay/pull/440"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 441,
+      "title": "bruig: Combine rooms and users lists.",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-06T14:16:22Z",
+      "body": "Close #424\n\nFirst step in Chat/UX clean up.\n\nAlso remove old references to user/gcChats.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/441"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 442,
+      "title": "bruig: New message/Create group chat functionality",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-06T18:19:07Z",
+      "body": "~Requires: #441~\n\nThis PR refines the way in which 'new messages' or group chats are created.  It basically renames the address book into a more functional page that lets the user create a \"new message\" to an existing person in their (backend) address book, or they can create a group chat from the users in their (backend) address book.  This UX/UI is very similar to a few different other chat applications with roughly the same functionality.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/442"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 445,
+      "title": "brclient: combine duplicate code into a function",
+      "author": "dajohi",
+      "mergedAt": "2024-02-08T18:15:56Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/445"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 446,
+      "title": "bruig: Redesign navigation and update settings page",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-12T12:58:53Z",
+      "body": "Close #425 \n\nThis marks a major redesign of the way in which we navigate the mobile app.  This is now more closely aligned to most mobile apps in the marketplace.  \n\nSettings and more 'advanced' screens are now located in the upper left corner 'avatar' button.\n\nNext we will put contextual menus in the upper right.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/446"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 447,
+      "title": "multi: rate fixes",
+      "author": "dajohi",
+      "mergedAt": "2024-02-13T12:56:57Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/447"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 449,
+      "title": "bruig: Spruce up dropdowns",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-14T16:12:19Z",
+      "body": "Close #448 \n\nThis should be a good first pass at fixing up the dropdowns throughout the app on mobile and desktop.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/449"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 450,
+      "title": "bruig: Save scroll position when clicking away and scrolled up",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-14T16:29:43Z",
+      "body": "This PR is expected to do the following:\n\n1) Hold scroll position when scrolled up (whether the chat is active or not).\n2) Auto scroll when a new message is received and the previous scroll position was at the bottom.\n3) Auto scroll to bottom if sending a new message.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/450"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 453,
+      "title": "config: verify autoremoveinterval is greater than autohandshakeinterval",
+      "author": "dajohi",
+      "mergedAt": "2024-02-16T14:54:49Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/453"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 454,
+      "title": "bruig: Replace SelectableText event widgets",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-16T15:05:54Z",
+      "body": "This fixes a crash that would occur when one of these events, in this case was unsub/sub, would attempt to use SelectableText within the SelectionArea that now has a PageStorageKey set.  These SelectableText widgets are no longer necessary and everything works as expected without them.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/454"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 452,
+      "title": "bruig: Various nits from review",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-16T15:10:32Z",
+      "body": "This fixes some minor wording of various buttons and titles.  Also cleans up the Pay Stats display and changes the functionality of the back button while in the Settings submenus (goes back to Main page).\n\nAlso, fix the autoFocus of the input.  \n\nClose #451",
+      "url": "https://github.com/companyzero/bisonrelay/pull/452"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 455,
+      "title": "bruig: Introduce customizable confirmation dialog",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-16T15:50:44Z",
+      "body": "Requires #452 \nClose #402 \n\nThis adds a new dialog that confirms or cancels a particular action.  This new function will show a dialog box with any VoidCallback confirm function and various fields for customizable text.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/455"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 456,
+      "title": "bruig: Fix layout and design elements on Chats List",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-16T15:51:18Z",
+      "body": "Also add an indicator for whether it is a gc or not.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/456"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 461,
+      "title": "bruig: Introduce light theme and consolidate various colors",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-23T14:33:12Z",
+      "body": "This PR adds the ability to select a 'light' theme as well as let the system default be used.  \n\nI've also removed any extraneous colors that were hard coded in and use the theme manager for all colors.  \n\nThis also introduces a reused widget for Startup Screen to make sure the startup funnel is consistently styled.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/461"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 462,
+      "title": "brclient: allow color hex codes",
+      "author": "dajohi",
+      "mergedAt": "2024-02-23T14:35:27Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/462"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 464,
+      "title": "bruig: Add new message and group chat to mobile chats lists",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-23T15:53:56Z",
+      "body": "~Requires #461~\n\nClose #426",
+      "url": "https://github.com/companyzero/bisonrelay/pull/464"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 460,
+      "title": "save embeds to disk",
+      "author": "dajohi",
+      "mergedAt": "2024-02-28T13:40:26Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/460"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 465,
+      "title": "brclient: move away from deprecated bubbletea api",
+      "author": "dajohi",
+      "mergedAt": "2024-02-28T13:46:32Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/465"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 466,
+      "title": "bruig: Fix keyboard working message",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-28T14:38:31Z",
+      "body": "Close #417 \nClose #66 \n\nI believe this should fix most of the issues we've seen with strange clearing of the input area on mobile and various times on desktop.  The 'working message' is now stored in the Chat model, and is only updated when the TextField is changed, the message is sent or something is attached.  Previously there were other ways that the update was occurring which may have led to these weird outcomes (especially on mobile since the KeyUpEvent is not triggered from the on screen keyboard.)\n\nWe'll keep monitoring keyboard issues that are reported and may come back to this if othe...",
+      "url": "https://github.com/companyzero/bisonrelay/pull/466"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 469,
+      "title": "client: log idle actions only if there are any",
+      "author": "miki-totefu",
+      "mergedAt": "2024-02-28T15:32:48Z",
+      "body": "Reduces log clutter.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/469"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 467,
+      "title": "bruig: Fix startup screen scaffold and remove nick field",
+      "author": "alexlyp",
+      "mergedAt": "2024-02-29T17:51:46Z",
+      "body": "The recent addition of the startup screen led to a few issues that were discovered in the onboarding funnel.  These issues were derived from not having any proper Scaffold to contain those screens.  Now, startup screen itself is a Scaffold and uses the provided child as its main contents.\n\nThis PR also removes the nick field from the onboarding screen and only asks for the username.  \n\nAnd also a minor change to update from the deprecated RawKeyboardListener to KeyboardListener",
+      "url": "https://github.com/companyzero/bisonrelay/pull/467"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 470,
+      "title": "brclient: bump charmbracelet deps",
+      "author": "dajohi",
+      "mergedAt": "2024-02-29T17:54:13Z",
+      "body": "Brings in faster text processing.\n\nhttps://github.com/charmbracelet/bubbles/releases\nhttps://github.com/charmbracelet/bubbletea/releases",
+      "url": "https://github.com/companyzero/bisonrelay/pull/470"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 420,
+      "title": "multi: Add dextest network.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-02-01T05:39:22Z",
+      "body": "closes #408\n\nIt looked like creating separate params was the easiest and least code. The dex simnet uses a combination of simnet and regnets. This pr also allows setting the port for persistant peers.",
+      "url": "https://github.com/crypto-power/cryptopower/pull/420"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 438,
+      "title": "dcr: Limit methods accessible on dcr.Asset using WalletHelper interface for dcr dex wallet",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-02-02T14:53:20Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/438"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 444,
+      "title": "hotfix: Fix LTC `*neutrino.ChainService.Peers()` issue",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-02-05T19:14:05Z",
+      "body": "This PR fixes an issue with LTC `*neutrino.ChainService.Peers()`. The `.Peers()` method may stall, especially if the wallet hasn't started syncing yet. We had a similar fix for BTC but the issue was not noticed earlier for LTC wallets.\n\nEDIT: Other hotfix commits have been moved to https://github.com/crypto-power/cryptopower/pull/449 so this PR can progress quickly.",
+      "url": "https://github.com/crypto-power/cryptopower/pull/444"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 443,
+      "title": "check latest released version from Github",
+      "author": "dreacot",
+      "mergedAt": "2024-02-07T20:17:04Z",
+      "body": "closes #91 \n\n<img width=\"798\" alt=\"Screenshot 2024-01-31 at 5 16 43 PM\" src=\"https://github.com/crypto-power/cryptopower/assets/25265396/4e239c40-9f61-4eda-a13a-767eacfeb9d9\">\n\n<img width=\"800\" alt=\"Screenshot 2024-01-31 at 5 17 10 PM\" src=\"https://github.com/crypto-power/cryptopower/assets/25265396/968e0950-d3be-4835-909c-270fb4811c01\">",
+      "url": "https://github.com/crypto-power/cryptopower/pull/443"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3216,
+      "title": "build: Update to latest actions and linter.",
+      "author": "davecgh",
+      "mergedAt": "2024-02-07T16:50:00Z",
+      "body": "This consists of a couple of commits to update the CI to the latest linter and action versions.\n\nIn particular:\n\n- build: Update to latest action versions:\n  - https://github.com/actions/checkout/commit/b4ffde65f46336ab88eb53be808477a3936bae11 #v4.1.1\n  - https://github.com/actions/setup-go/commit/0c52d547c9bc32b1aa3301fd7a9cb496313a4491 #v5.0.0\n  - https://github.com/actions/cache/commit/704facf57e6136b1bc63b828d79edcd491f0ee84 # v3.3.2\n- build: Update golangci-lint to v1.55.2",
+      "url": "https://github.com/decred/dcrd/pull/3216"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3217,
+      "title": "main: Update license to 2024.",
+      "author": "davecgh",
+      "mergedAt": "2024-02-07T16:53:24Z",
+      "url": "https://github.com/decred/dcrd/pull/3217"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3219,
+      "title": "docker: Update image to golang:1.22.0-alpine3.19.",
+      "author": "davecgh",
+      "mergedAt": "2024-02-09T19:37:58Z",
+      "body": "This updates the docker image to golang:1.22.0-alpine3.19.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.22.0-alpine3.19\n1.22.0-alpine3.19: Pulling from library/golang\n...\nDigest: sha256:8e96e6cff6a388c2f70f5f662b64120941fcd7d4b89d62fec87520323a316bd9\n...\n```",
+      "url": "https://github.com/decred/dcrd/pull/3219"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3220,
+      "title": "multi: Build and doco updates for Go 1.22. ",
+      "author": "davecgh",
+      "mergedAt": "2024-02-09T19:45:08Z",
+      "body": "This consists of several commits to update the CI and documentation for Go 1.21. It also takes the opportunity to bump to the latest linter and action versions.\n\nIn particular:\n\n- build: Update golangci-lint to v1.56.0.\n- build: Test against Go 1.22 and remove Go 1.20 accordingly.\n- docs: Update README.md to required Go 1.21/1.22.",
+      "url": "https://github.com/decred/dcrd/pull/3220"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3221,
+      "title": "server: Update required minimum protocol version.",
+      "author": "dajohi",
+      "mergedAt": "2024-02-19T23:38:20Z",
+      "labels": [
+        "wire protocol change"
+      ],
+      "body": "Any node that has a protocol version before RemoveRejectVersion is definitely forked off.",
+      "url": "https://github.com/decred/dcrd/pull/3221"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2680,
+      "title": "core: add `ActiveOrders` method to `Core`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-02-02T13:29:56Z",
+      "body": "This PR adds a method `ActiveOrders` that returns the user's active orders across all dex servers.",
+      "url": "https://github.com/decred/dcrdex/pull/2680"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2655,
+      "title": "client/asset/{btc,dcr}: DCR native wallet TxHistory",
+      "author": "martonp",
+      "mergedAt": "2024-02-02T15:00:40Z",
+      "body": "This diff implements TxHistory for the DCR native wallet. The BadgerTxDB used for BTC is exported and reused in DCR.",
+      "url": "https://github.com/decred/dcrdex/pull/2655"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2677,
+      "title": "ui: Show full tx ID/bond ID/address in hover popups",
+      "author": "peterzen",
+      "mergedAt": "2024-02-02T15:08:24Z",
+      "body": "This adds `title` attributes to the elements containing identifiers that are shortened, so that they can be quickly viewed in full without copying to the clipboard.",
+      "url": "https://github.com/decred/dcrdex/pull/2677"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2684,
+      "title": "localization: Fixed missed strings in TxHistory UI",
+      "author": "peterzen",
+      "mergedAt": "2024-02-02T16:51:14Z",
+      "url": "https://github.com/decred/dcrdex/pull/2684"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2689,
+      "title": "ui: fix app.user bug",
+      "author": "buck54321",
+      "mergedAt": "2024-02-03T01:14:41Z",
+      "body": "Closes #2688",
+      "url": "https://github.com/decred/dcrdex/pull/2689"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2686,
+      "title": "testing: regenerate simnet harness markets configuration on restarts",
+      "author": "buck54321",
+      "mergedAt": "2024-02-03T02:39:12Z",
+      "body": "When using the `./run` script, the markets file will be regenerated. This enables adding assets and markets without borking the client's accounts or deleting the market history.",
+      "url": "https://github.com/decred/dcrdex/pull/2686"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2615,
+      "title": "ui: arb + market maker ui",
+      "author": "buck54321",
+      "mergedAt": "2024-02-05T22:07:34Z",
+      "body": "Implement arb + mm ui. This required a fair amount refactoring on both the front and back ends. For the back end, the primary changes are about when and how cexes are loaded. Since we need to know what markets are available before the bot it started, we need to call `(CEX).Markets()` during initialization, before the `CEX` is running. This occurs either during startup (`MarketMaker` is now a `dex.Connector`), or when the cex is added (through the new `UpdateCEXConfig` method).\n\nIn order to facilitate ui testing, I've made the `MarketMaker` an interface for use by `WebServer` (like `clientCore`...",
+      "url": "https://github.com/decred/dcrdex/pull/2615"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2683,
+      "title": "localization: Fixed missed localized strings",
+      "author": "peterzen",
+      "mergedAt": "2024-02-07T23:40:43Z",
+      "url": "https://github.com/decred/dcrdex/pull/2683"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2691,
+      "title": "core: fix unmonitored bond warning",
+      "author": "buck54321",
+      "mergedAt": "2024-02-07T23:41:44Z",
+      "body": "In `makeAndPostBond`, `exchangeAuth -> bondStateOfDEX` was being called (for logging) before `monitorBondConfs`, resulting in a warning.\n```\n[WRN] CORE: Found a pending bond that is not waiting for confirmations. Re-posting: ...\n```",
+      "url": "https://github.com/decred/dcrdex/pull/2691"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2696,
+      "title": "core: Fix deadlock in `c.connectWalletResumeTrades`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-02-07T23:42:59Z",
+      "body": "This PR resolves a deadlock when `c.connectWalletResumeTrades` defers a `RUnlock`, and another goroutine (`c.handleWalletNotification` or `c.peerChange`) tries to hold a write lock (blocks as expected) and code path in `updateBondReserves` tries to hold another `RLock` (this will block waiting for the write lock in `c.handleWalletNotification` or `c.peerChange`, which in turn is waiting for the deferred `RUnlock`).",
+      "url": "https://github.com/decred/dcrdex/pull/2696"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2699,
+      "title": "dexc-desktop: remove unused variable from `app_darwin.go`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-02-16T13:06:24Z",
+      "url": "https://github.com/decred/dcrdex/pull/2699"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2701,
+      "title": "client/asset/dcr: Fix load pending transactions",
+      "author": "martonp",
+      "mergedAt": "2024-02-16T13:07:19Z",
+      "body": "This fixes a bug happening when the DCR wallet tried to load unconfirmed transactions from the transaction history db.",
+      "url": "https://github.com/decred/dcrdex/pull/2701"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2613,
+      "title": "multi: Add FindBond to Bonder.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-02-19T18:46:08Z",
+      "body": "When the server tells us of an unknown v0 bond attempt to find and recreate it so that it can be refunded later. Useful when restoring from seed.\n\ncloses #2371",
+      "url": "https://github.com/decred/dcrdex/pull/2613"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2641,
+      "title": "client/multi: Refactor MM Balance Handling",
+      "author": "martonp",
+      "mergedAt": "2024-02-19T18:55:22Z",
+      "body": "This PR makes market making dependent on the `WalletHistorian` interface, which will need to be implemented for all wallets. Currently only BTC/clone SPV wallets and ETH/Polygon wallets can be used.\n\n```\nclient/{asset,core,rpcserver}: Add WalletTransaction\n\n- This adds a WalletTransaction function to the WalletHistorian interface.\nIt returns information about a transaction which the wallet made, or one\nin which the wallet received funds. The TransactionConfirmations function\nis removed, as it will no longer be needed once all wallets support\nWalletTransaction.\n\n- A `PartOfActiveBalance` field ...",
+      "url": "https://github.com/decred/dcrdex/pull/2641"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2620,
+      "title": "core: add getter for network fee rate",
+      "author": "buck54321",
+      "mergedAt": "2024-02-19T19:16:03Z",
+      "url": "https://github.com/decred/dcrdex/pull/2620"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2669,
+      "title": "server: add markets + assets file validation",
+      "author": "buck54321",
+      "mergedAt": "2024-02-19T19:44:37Z",
+      "body": "Perform basic validation and validate the lot and bond sizes specified in the market configuration file. The server `Backend` drivers that have variable dust limits implement new methods for calculating minimum lot and bond sizes for a given fee rate. The methods are used for validating the lot sizes and bond sizes specified in the *markets.json* file. This process requires converting lot sizes to quote asset units, so requires conversion rates. Rates are calculated based on fiat exchange rates fetched from coinpaprika. Validation can be performed in 1 of 2 ways. \n1) With the helper program at...",
+      "url": "https://github.com/decred/dcrdex/pull/2669"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2653,
+      "title": "loadbot: Adjust doge values.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-02-21T12:17:38Z",
+      "body": "The doge loadbot does not run on master for one because the amount of dcr needed for registration is not sent to the dcr wallet. The lot size makes one lot trades impossible due to it being dust. And for some reason the default feerate for doge is not used so setting explicitly. I would think it should use the client default so can look into why it does not if needed.\n\nLoadbot works on the default dcr_doge after these changes.",
+      "url": "https://github.com/decred/dcrdex/pull/2653"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2673,
+      "title": "refactor wallets ui",
+      "author": "buck54321",
+      "mergedAt": "2024-02-24T13:57:08Z",
+      "body": "Normalize styling. Make responsive.\n\nPurge most sans-light. Will do entire front end in a followup.\n\nhttps://github.com/decred/dcrdex/assets/6109680/56441495-73ee-4bee-bf0e-529b9279d2f3",
+      "url": "https://github.com/decred/dcrdex/pull/2673"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2682,
+      "title": "Cache pokes in core",
+      "author": "peterzen",
+      "mergedAt": "2024-02-26T12:51:55Z",
+      "body": "Depends on #2624\nSupersedes #2660",
+      "url": "https://github.com/decred/dcrdex/pull/2682"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 198,
+      "title": "dcrlncli: Add RescanWallet command",
+      "author": "matheusd",
+      "mergedAt": "2024-02-01T12:04:12Z",
+      "url": "https://github.com/decred/dcrlnd/pull/198"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 200,
+      "title": "multi: Add CalcPaymentStats to DB and RPC server",
+      "author": "matheusd",
+      "mergedAt": "2024-02-05T18:17:49Z",
+      "body": "This adds a CalcPaymentStats call to the db, RPC server and dcrlncli. This allows querying the database for a report on the total number of payments tracked.\n\nAn upstream lnd PR (number 5635) will include a migration that goes through every payment. While the PR has been tested upstream to not be a problem even for nodes with large numbers of payments, there is no actual way to know whether a node _would_ be a problem (due to no existing way to query the total number of payments in the DB).\n\nThis PR prepares for an upstream port of an lnd version that includes the aforementioned PR by exposing...",
+      "url": "https://github.com/decred/dcrlnd/pull/200"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 203,
+      "title": "channeldb: Fix migration 20 incorrect outpoint serialization",
+      "author": "matheusd",
+      "mergedAt": "2024-02-13T11:37:07Z",
+      "body": "This migration fixes the prior migration 20, introduced when porting the upstream code.\n\nThat migration erroneously encoded outpoints without the Tree field that exists in decred code, thus rendering the index incorrect.\n\nThe new migration corrects the issue by assuming the tree of every entry is zero, which is true because the channels can only reside in regular (as opposed to stake) transactions.\n\nOne way this could cause problems was when closing or detecting closed channels that were created before the migration took place. Closing them could fail with \"missing outpoint from index\".\n\nWhile...",
+      "url": "https://github.com/decred/dcrlnd/pull/203"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 204,
+      "title": "build: Test against Go 1.22",
+      "author": "dajohi",
+      "mergedAt": "2024-02-14T10:23:20Z",
+      "url": "https://github.com/decred/dcrlnd/pull/204"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 206,
+      "title": "build: Bump dcrwallet dep.",
+      "author": "dajohi",
+      "mergedAt": "2024-02-20T14:50:29Z",
+      "body": "This brings in a fix to disconnect from old dcrd nodes.  It also\nsets its own wire protocol version to the latest.\n\nSee https://github.com/decred/dcrwallet/commit/89327b1f292ffe692a5cb00efe35a0960b47e468",
+      "url": "https://github.com/decred/dcrlnd/pull/206"
+    },
+    {
+      "repo": "decred/dcrlnlpd",
+      "number": 16,
+      "title": "build: Bump dcrlnd dep",
+      "author": "dajohi",
+      "mergedAt": "2024-02-20T15:48:21Z",
+      "url": "https://github.com/decred/dcrlnlpd/pull/16"
+    },
+    {
+      "repo": "decred/dcrseeder",
+      "number": 64,
+      "title": "Do not add old nodes.",
+      "author": "dajohi",
+      "mergedAt": "2024-02-16T14:50:08Z",
+      "url": "https://github.com/decred/dcrseeder/pull/64"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2327,
+      "title": "wallet: Remove mainchain tip check on NeedsAccountsSync",
+      "author": "matheusd",
+      "mergedAt": "2024-02-06T13:58:13Z",
+      "body": "This check could prevent a wallet from going through address discovery if it had not completed the initial chain sync prior to being restarted.\n\nOne instance this could happen is when restoring SPV wallets under an instable network connection or having a power loss during the initial sync of a restored wallet.\n\nDetected while debugging issues with #2318.",
+      "url": "https://github.com/decred/dcrwallet/pull/2327"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2328,
+      "title": "wallet: Allow coin type upgrades on simnet ",
+      "author": "matheusd",
+      "mergedAt": "2024-02-07T20:38:00Z",
+      "body": "This removes the enforced coin type upgrade for simnet wallets, in order to allow testing the upgrade code path under simnet.\n\nPrior to this commit, the coin type of a restored simnet wallet was always upgraded to the corresponding SLIP0044 coin type, in order to ensure that the address meant to be used as the mining address for the dcrd node was never made invalid. However, despite this enforced upgrade, there is still a bug with account and address discovery if the wallet was started before at least blocks 1 and 2 were mined in the underlying full node.\n\nTo alert simnet users about this bug ...",
+      "url": "https://github.com/decred/dcrwallet/pull/2328"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2329,
+      "title": "Drop Go 1.20 support",
+      "author": "jrick",
+      "mergedAt": "2024-02-15T15:01:04Z",
+      "body": "Suggest using and test against Go 1.21 and 1.22.",
+      "url": "https://github.com/decred/dcrwallet/pull/2329"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2330,
+      "title": "p2p: update the required minimum protocol version",
+      "author": "dajohi",
+      "mergedAt": "2024-02-19T23:38:35Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2330"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2331,
+      "title": "[release-v1.8] p2p: update the required minimum protocol version",
+      "author": "jrick",
+      "mergedAt": "2024-02-20T00:53:52Z",
+      "body": "This is a backport of 92b6b88ab6f858eccd2627263c475e54b68d7f21.",
+      "url": "https://github.com/decred/dcrwallet/pull/2331"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2332,
+      "title": "p2p: do not retry failed outbound connections",
+      "author": "dajohi",
+      "mergedAt": "2024-02-22T19:27:02Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2332"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2334,
+      "title": "[release-v1.8] p2p: do not retry failed outbound connections",
+      "author": "jrick",
+      "mergedAt": "2024-02-23T16:14:40Z",
+      "body": "Backport of b6295695062320f960bedc89c3f4a399ed6ceb03.",
+      "url": "https://github.com/decred/dcrwallet/pull/2334"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2333,
+      "title": "p2p: avoid strange context timeout wrapping",
+      "author": "jrick",
+      "mergedAt": "2024-02-26T16:01:12Z",
+      "body": "It reads better to have a dial timeout of 10s followed by a handshake with a 5s timeout, instead of relying on the outer context wrapping in a 30s overall timeout to connectOutbound.\n\nThe previous code could allow a handshake up to 20s but this was only to deal with the potential of there being reconnect attempts, which are now gone.",
+      "url": "https://github.com/decred/dcrwallet/pull/2333"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1166,
+      "title": "Update publications.yml",
+      "author": "jzbz",
+      "mergedAt": "2024-02-16T00:46:14Z",
+      "body": "Add Decred Instagram account.",
+      "url": "https://github.com/decred/dcrweb/pull/1166"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 462,
+      "title": "Update to go 1.22",
+      "author": "jholdstock",
+      "mergedAt": "2024-02-16T00:47:03Z",
+      "url": "https://github.com/decred/vspd/pull/462"
+    }
+  ],
+  "commits": [],
+  "releases": [],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "dajohi",
+      "pullRequests": 15,
+      "commits": 0
+    },
+    {
+      "login": "alexlyp",
+      "pullRequests": 13,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 7,
+      "commits": 0
+    },
+    {
+      "login": "matheusd",
+      "pullRequests": 5,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 5,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "peterzen",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "miki-totefu",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "dreacot",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

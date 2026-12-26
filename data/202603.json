@@ -1,0 +1,585 @@
+{
+  "month": "2026-03",
+  "from": "2026-03-01",
+  "to": "2026-03-31",
+  "harvestedAt": "2026-12-26T03:13:56Z",
+  "chain": {
+    "heightStart": 1058375,
+    "heightEnd": 1067288,
+    "blocks": 8914,
+    "transactions": 157847,
+    "ticketsBought": 44293,
+    "votes": 44511,
+    "revocations": 373,
+    "issuedDcr": 49919.38,
+    "supplyEndDcr": 17413627.88916763,
+    "feesDcr": 73.2,
+    "ticketPriceStartDcr": 264.22167422,
+    "ticketPriceEndDcr": 275.96573745,
+    "ticketPriceMinDcr": 254.76276855,
+    "ticketPriceMaxDcr": 297.84106185,
+    "ticketPoolStart": 41293,
+    "ticketPoolEnd": 40826,
+    "difficultyChangePct": -5
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 1061280,
+      "date": "2026-03-11",
+      "amountDcr": 12723.57,
+      "txid": "d77c7ba958bd8cd5eda58019a1b2a9dd36a886964e1ae60c44f23e4a6a198d43",
+      "url": "https://data.dcr.pw/tx/d77c7ba958bd8cd5eda58019a1b2a9dd36a886964e1ae60c44f23e4a6a198d43"
+    }
+  ],
+  "proposals": [],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "decred/dcrbounty",
+      "number": 108,
+      "title": "HoF: Add Blockian.",
+      "author": "jholdstock",
+      "mergedAt": "2026-03-03T14:10:13Z",
+      "url": "https://github.com/decred/dcrbounty/pull/108"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3625,
+      "title": "server: Create peer netaddr during construction.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-03T15:51:03Z",
+      "body": "The recent code that added v2 address support modified the way the net address that represents the remote peer address is handled to override the one returned from the base peer.  As the author explained in the commit that made the change, it was the least intrusive way to integrate the new addresses.  Unfortunately, the approach is rather inefficient because it involves creating the same object every time it's invoked.\n\nThis takes an entirely different approach to greatly simplify the handling by decoupling it from the peer package altogether.  This will ultimately allow the NA method to be r...",
+      "url": "https://github.com/decred/dcrd/pull/3625"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3626,
+      "title": "staging: Remove unused internal banmanager.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-03T15:53:40Z",
+      "body": "With the introduction of version 2 addresses, upcoming work will be overhauling a lot of networking code.  Those changes will necessarily conflict heavily with the vast majority of code that deals with addresses in any way.\n\nThat includes the internal banmanager staging code which is, unfortunately, based heavily around string addresses.  Due to that, and a variety of other design issues, it has never been integrated.\n\nIn light of the aforementioned, rather than writing a bunch of temporary shim code that ultimately would just end up being removed anyway, this opts to remove the unused code no...",
+      "url": "https://github.com/decred/dcrd/pull/3626"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3627,
+      "title": "peer: Remove deprecated message listener.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-03T16:05:45Z",
+      "body": "This removes the deprecated `OnReject` message listener now that a new major module version has been introduced.",
+      "url": "https://github.com/decred/dcrd/pull/3627"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3628,
+      "title": "peer: Correct listener tests pver change.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-03T16:12:17Z",
+      "body": "The code that introduced version 2 address messages added a protocol version to the listener tests since version 1 address messages are no longer valid under the latest protocol version.\n\nUnfortunately, it was not done correctly which leads to intermittent test failures.\n\nThis updates the logic to use the appropriate locks and ensure the async reader is actually reading with the expected changed protocol version accordingly.",
+      "url": "https://github.com/decred/dcrd/pull/3628"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3629,
+      "title": "server: Don't consider services before handshake.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-03T17:53:24Z",
+      "body": "~~**This requires #3625**.~~\n\nThe peer code currently improperly assumes the remote services before they're known.  However, correcting that alone would lead to incorrect behavior in the sync manager because it considers the services when the initial peer is created, but the remote services are not known until the handshake completes.\n\nThis adds a channel that is closed when a verack is received in order to wait for the handshake to complete prior to creating the sync manager peer to ensure the remote services are known and populated.\n\nIt also moves the code that adds the peer to the server to...",
+      "url": "https://github.com/decred/dcrd/pull/3629"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3630,
+      "title": "peer: Convert address strings to net.Addr.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-03T20:28:28Z",
+      "body": "~~**This requires #3626 and #3629.**~~\n\nThis modifies `NewOutboundPeer` to accept a `net.Addr` instead of a string so it is consistent with the inbound constructor and more flexible.\n\nSince both constructors now accept a `net.Addr`, it also updates the internal field the tracks the remote address to store the `net.Addr` instead of a string.",
+      "url": "https://github.com/decred/dcrd/pull/3630"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3631,
+      "title": "peer: Remove wire net address references.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-03T20:31:58Z",
+      "body": "~~**This requires #3626, #3629, and #3630**.~~\n\nNow that the rest of the code has been converted to no longer make use of the net address associated with the peer, the only remaining use is for the initial handshake.\n\nGiven that the handshake is only a one time event that happens during the initialization phase, there is no longer a reason to keep a reference around.\n\nWith that in mind, this moves the logic that creates the version 1 network address required during the handshake to the handshake path itself and removes all other references.",
+      "url": "https://github.com/decred/dcrd/pull/3631"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3634,
+      "title": "addrmgr: Add TorLookupIP method.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-04T18:42:48Z",
+      "body": "This adds the `TorLookupIP` method to the address manager.  It is the same code that is currently available in the separate connection manager.\n\nIt makes more sense to be exposed from the address manager since it's related to addresses.\n\nAlso, the connection manager module is going to be removed in the future, so it ultimately will not be in two places.",
+      "url": "https://github.com/decred/dcrd/pull/3634"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3635,
+      "title": "addrmgr: Add HTTPs seeding method.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-04T18:47:25Z",
+      "body": "This adds the code related to HTTPS seeders to the address manager.  It is the same code that is currently available in the separate connection manager.\n\nIt makes more sense to be exposed from the address manager since it's related to addresses.\n\nAlso, the connection manager module is going to be removed in the future, so it ultimately will not be in two places.",
+      "url": "https://github.com/decred/dcrd/pull/3635"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3636,
+      "title": "connmgr: Deprecate module.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-04T18:59:32Z",
+      "body": "**This requires #3634 and #3635**.\n\nThis deprecates the `github.com/decred/dcrd/connmgr/v3` module and serves a base for the final release.\n\nThe core functionality it provides really is not useful for anything outside of dcrd and this is backed up by the fact that there are no (public at least) consumers of it.  Considering that, it's really not worth the maintenance burden it takes to keep it public.\n\nThe only things from it that are actually used by consumers are:\n\n- https://pkg.go.dev/github.com/decred/dcrd/connmgr/v3#SeedAddrs\n- https://pkg.go.dev/github.com/decred/dcrd/connmgr/v3#TorLooku...",
+      "url": "https://github.com/decred/dcrd/pull/3636"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3637,
+      "title": "connmgr: Move to internal.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-04T19:08:21Z",
+      "body": "**This requires #3634, #3635, and #3636**.\n\nThis makes the `connmgr` package an internal package such that it will no longer be an exported module.  The only place its functionality is really needed is for the internal implementation of `dcrd` itself and thus having an unnecessary exported module significantly increases the maintenance burden.\n\nIt is worth noting that there are a few things, which will be listed below, that were exported from this module that callers might have previously relied upon.  These things have been moved to the address manager module.\n\nThe aforementioned methods and ...",
+      "url": "https://github.com/decred/dcrd/pull/3637"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3643,
+      "title": "connmgr: Use atomic types.",
+      "author": "jholdstock",
+      "mergedAt": "2026-03-09T11:35:32Z",
+      "body": "go 1.19 introduced [new atomic types](https://go.dev/doc/go1.19#atomic_types) which hide the underlying primitive types so that all accesses are forced to use the atomic APIs. This makes the code less prone to human error and a bit less verbose.\n\nExtracted from https://github.com/decred/dcrd/pull/3054",
+      "url": "https://github.com/decred/dcrd/pull/3643"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3639,
+      "title": "server: Respect option to allow old forks.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-10T13:00:00Z",
+      "body": "The option to allow old forks is currently not being set in the blockchain config as it should be, so the behavior is only being activated when the assume valid hash is 0 as opposed to when either case is true.\n\nThis corrects that by setting the flag in the blockchain config as intended.",
+      "url": "https://github.com/decred/dcrd/pull/3639"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3644,
+      "title": "rpcserver: Ensure limited user is always limited.",
+      "author": "jholdstock",
+      "mergedAt": "2026-03-10T21:55:04Z",
+      "labels": [
+        "bug"
+      ],
+      "body": "This fixes an issue where the server treated an unset admin auth hash as unconditional success under the assumption that this state corresponds to the server running certificate auth. However, the server can also reach this state under basic auth by configuring limited credentials without admin credentials. In this case the limited user would have unrestricted access to all admin functions.",
+      "url": "https://github.com/decred/dcrd/pull/3644"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3645,
+      "title": "wire: Reject messages with trailing bytes.",
+      "author": "davecgh",
+      "mergedAt": "2026-03-16T14:54:19Z",
+      "body": "Currently, message decoding correctly reads exactly the amount of bytes that are needed and silently ignores any remaining bytes.  This is correct and expected behavior, however, the entire raw buffer is also passed through to rest of the application code unaltered (aka with the extra trailing bytes) for use in some very specific cases.\n\nWhile there are no serious consequences to this behavior currently, it is not ideal and could potentially lead to unexpected consequences in the future.\n\nWith that in mind, this adds an additional safety check to reject any messages that are not fully consumed...",
+      "url": "https://github.com/decred/dcrd/pull/3645"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3525,
+      "title": "eth: Update gasses and debug bundler failures.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-02T02:59:02Z",
+      "body": "The contracts here are pointing at the current v1 contract on chain. However, there are problems:\n\n```\n2026-02-20 22:06:21.008 [ERR] CORE[polygon]: bundler gas estimation failed, using precalculated values: User operation must include a paymaster for sponsorship. For more information, see: https://www.alchemy.com/docs/wallets/resources/chain-reference/polygon-pos#transactions. Contact support@alchemy.com with any questions.\n2026-02-20 22:06:28.096 [ERR] CORE[base]: bundler gas estimation failed, using precalculated values: Invalid user operation for entry point: 0x0000000071727de22e5e9d8baf0ed...",
+      "url": "https://github.com/decred/dcrdex/pull/3525"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3527,
+      "title": "server: Harden comms rate limiting.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-02T03:21:24Z",
+      "url": "https://github.com/decred/dcrdex/pull/3527"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3542,
+      "title": "multi: Route outgoing connections through Tor.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-02T06:20:02Z",
+      "body": "When --torproxy is set, configure the global dexnet HTTP client with a SOCKS5 transport so that fee rate APIs, fiat rate fetchers, CEX APIs, bridge protocol calls, GitHub version checks, and other HTTP requests are routed through Tor. Thread the proxy address into ETH RPC provider connections (both HTTP and WebSocket via rpc.DialOptions), the ERC-4337 bundler, and Electrum server connections. Add TODO comments for BTC and DCR SPV peer connections which require upstream library support.\n\ncloses #3528",
+      "url": "https://github.com/decred/dcrdex/pull/3542"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3538,
+      "title": "ui: Add slippage warnings for market orders.",
+      "author": "JustinBeBoy",
+      "mergedAt": "2026-03-02T06:31:13Z",
+      "body": "Closed #3510 \n\nThis PR:\n- Add `estimateMarketOrder()` to `OrderBook` that walks the book to calculate VWAP, worst fill rate, slippage %, and partial fill detection\n- Display avg/worst fill rate and estimated slippage on the market order verification dialog with color-coded indicators (green < 2%, yellow 2-5%, red > 5%)\n- Show warning banner when slippage exceeds 2%\n- Require checkbox acknowledgment when slippage >= 5% or order exceeds book depth (partial fill), disabling the submit button until confirmed\n- Update \"Receiving Approximately\" with VWAP-based estimate instead of simple mid-gap calc...",
+      "url": "https://github.com/decred/dcrdex/pull/3538"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3534,
+      "title": "bisonw-desktop: Remove old darwinkit Mac build system.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-02T06:38:24Z",
+      "body": "closes #3349",
+      "url": "https://github.com/decred/dcrdex/pull/3534"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3544,
+      "title": "ui: Fix slippage estimation overflow.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-02T08:45:44Z",
+      "body": "Restructure arithmetic in estimateMarketOrder to divide msgRate by RateEncodingFactor before multiplying by qtyAtomic, preventing intermediate products from exceeding Number.MAX_SAFE_INTEGER. Remove unused receivedEstimate field and the receivedEstimate-based override of the \"Receiving Approximately\" display which could conflict with the server-side calculation. Remove dead-code intl.prep fallback strings that duplicate registered translations.",
+      "url": "https://github.com/decred/dcrdex/pull/3544"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3545,
+      "title": "ui: Move per-network row actions into modal.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-02T08:46:12Z",
+      "body": "closes #3490\ncloses #3476",
+      "url": "https://github.com/decred/dcrdex/pull/3545"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3546,
+      "title": "server: Fix market buy funding validation.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-05T08:04:13Z",
+      "body": "For market buy orders, swapVal was set to the market buy buffer minimum rather than the actual order quantity. This caused ValidateOrderFunding to combine a small swapVal with the full lot count, producing an inflated fee estimate that exceeded the provided coin value.",
+      "url": "https://github.com/decred/dcrdex/pull/3546"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3543,
+      "title": "server: update btc rate providers",
+      "author": "JustinBeBoy",
+      "mergedAt": "2026-03-06T06:10:22Z",
+      "body": "Closed #3489\n\nThis PR removes two discontinued BTC free fee rate providers, btc.com and bitcoinfees.net, and replaces them with the new provider, bitgo.com.",
+      "url": "https://github.com/decred/dcrdex/pull/3543"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3551,
+      "title": "harness/eth: Replace entrypoint.bin with official v0.7.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-06T06:10:46Z",
+      "body": "The previous entrypoint.bin was 51KB, exceeding the EIP-3860 initcode size limit of 49152 bytes and preventing deployment on simnet. Replace with the official v0.7 EntryPoint bytecode from the npm package @account-abstraction/contracts@0.7.0, which is 16650 bytes. The ABI is identical.\n\ncloses #3550",
+      "url": "https://github.com/decred/dcrdex/pull/3551"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3541,
+      "title": "client/webserver: require auth for companion app QR endpoint.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-06T06:55:00Z",
+      "body": "Harden the companion app pairing flow:\n\n- Enforce Tor: the QR handler returns HTTP 400 when no onion address is available, removing the insecure http:// fallback.\n- Single-token rotation: each QR generation revokes the previous companion token so only one is valid at a time.\n- Unclaimed expiry: tokens that are not scanned within 10 minutes are automatically revoked.\n- Claim tracking: the first use of a companion token marks it as claimed, preventing expiry of active pairings.\n- DB persistence: companion tokens are stored in BoltDB so they survive server restarts. Claimed tokens also survive lo...",
+      "url": "https://github.com/decred/dcrdex/pull/3541"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3549,
+      "title": "site: Fix npm audit in dev dependencies.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-09T02:28:36Z",
+      "body": "Update webpack to ^5.105.0, stylelint to ^17.0.0, and clean-webpack-plugin to webpack 5's built-in output.clean.\n\nMigrate from eslint 8 + eslint-config-standard to eslint 9 + neostandard, which bundles typescript-eslint v8, eslint-plugin-n, eslint-plugin-promise, and @stylistic/eslint-plugin. This removes 6 direct devDependencies and eliminates transitive minimatch 3.x paths through the old plugin chain, reducing npm audit findings from 56 to 17.\n\nThe remaining minimatch and ajv vulnerabilities are transitive deps of eslint 9 that require eslint 10 ecosystem support to resolve.",
+      "url": "https://github.com/decred/dcrdex/pull/3549"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3553,
+      "title": "ui: Fix reconfigure from UI",
+      "author": "martonp",
+      "mergedAt": "2026-03-09T04:42:43Z",
+      "body": "The incorrect asset ID was being sent to the backend when reconfiguring base. This changes fixes this.",
+      "url": "https://github.com/decred/dcrdex/pull/3553"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3555,
+      "title": "multi: Replace Account Abstraction with EIP-712 relayed transactions for gasless redeem",
+      "author": "martonp",
+      "mergedAt": "2026-03-09T06:35:55Z",
+      "body": "This PR replaces the old `ERC-4337` / account abstraction gasless redeem flow with an `EIP-712` signed redeem flow, and adds a self-hosted `evmrelay` service to submit those redeems.\n\nThis PR is huge, but half the LOC are for `evmrelay`. This is not urgent for the upcoming release, so please focus the review on the swap contract and ETH client wallet changes. `evmrelay` is already functional and reliable, but some additional work will still be done to make it more reliable.\n\nThe reason for the change is that `ERC-4337` was the wrong model for this use case. It is designed for smart-account sys...",
+      "url": "https://github.com/decred/dcrdex/pull/3555"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3552,
+      "title": "ui: Add user warnings and new user banner.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-10T03:24:45Z",
+      "body": "Add a same-seed reuse warning in the new wallet form for native wallets. Add a dismissible banner for new users linking to wiki tips. Create Market Making wiki page. Fix grammar, typos, and outdated information across all wiki pages. Replace hardcoded version numbers with generic placeholders. Add missing assets and token info to the supported assets table. Add New Users section to Home with beginner tips. Fix TOC and sidebar structure.\n\ncloses #3540",
+      "url": "https://github.com/decred/dcrdex/pull/3552"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3556,
+      "title": "server/swap: Add secret hash dedup.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-10T03:40:08Z",
+      "url": "https://github.com/decred/dcrdex/pull/3556"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3557,
+      "title": "multi: Fix review issues in relay gasless redeem",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-10T08:33:49Z",
+      "body": "- Fix TOCTOU race in gaslessRedeemMatchSet by looking up all matches under a single trade lock hold.\n- Fix logHandler body-read error leaving consumed body for downstream handlers.\n- Fix pre-existing ParseRefundDataV1 expecting 1 arg instead of 2 (token address + vector).\n- Add contractVer validation to relayBaseCoin for consistency with txBaseCoin path.\n- Add ethclient Close on relay server shutdown to prevent connection leaks.\n- Add fsync before atomic rename in task store save for crash durability.\n- Change ProfitPerGas config from float64 to *float64 so zero profit can be explicitly config...",
+      "url": "https://github.com/decred/dcrdex/pull/3557"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3559,
+      "title": "multi: Update go deps.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-11T01:45:02Z",
+      "url": "https://github.com/decred/dcrdex/pull/3559"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3562,
+      "title": "simnet: Add per-match address tests and README.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-13T09:45:14Z",
+      "body": "Add four new simnet trade tests exercising the per-match swap address protocol:\n\n- notakeraddr: taker omits address, server faults taker\n- nomakeraddr: maker omits address, server faults maker\n- notakerredeem: taker fails to redeem after maker, taker penalized\n- missedcpaddr: taker disconnects before counterparty_address notification, reconnects, address re-delivered, trade completes\n\nEnhance monitorOrderMatchingAndTradeNeg to verify every match receives a unique per-match SwapAddr, and monitorTrackedTrade to verify CounterPartyAddr is populated for matches that reach MakerSwapCast.\n\nAdd sendF...",
+      "url": "https://github.com/decred/dcrdex/pull/3562"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3561,
+      "title": "docs: Bump version to 1.1.0-rc1. ",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-13T11:03:03Z",
+      "body": "Update all version files for the v1.1.0 release candidate. Add release notes documenting all new features, fixes, and infrastructure changes since v1.0.6.",
+      "url": "https://github.com/decred/dcrdex/pull/3561"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3567,
+      "title": "xmr: Add Linux ARM64 (aarch64) library support.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-17T02:42:10Z",
+      "url": "https://github.com/decred/dcrdex/pull/3567"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3568,
+      "title": "multi: Improve trade page UX when DEX server is unreachable.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-17T06:08:06Z",
+      "body": "Add a visible overlay to the trade page when the DEX server is disconnected or running an incompatible protocol version. Previously, a version mismatch only produced a generic \"DEX auth error\" with no explanation. Now the client sends a clear \"Server version incompatible\" notification and marks the connection as unusable so the overlay displays correctly and the misleading auth error is suppressed.",
+      "url": "https://github.com/decred/dcrdex/pull/3568"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3566,
+      "title": "refactor: use reflect.TypeFor",
+      "author": "tsinglua",
+      "mergedAt": "2026-03-17T06:21:41Z",
+      "body": "Try to use better api reflect.TypeFor instead of reflect.TypeOf when we have known the type.\nMore info https://github.com/golang/go/issues/60088",
+      "url": "https://github.com/decred/dcrdex/pull/3566"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3564,
+      "title": "multi: Disable electrum wallets.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-17T06:26:17Z",
+      "body": "Disable electrum wallet definitions for BTC, LTC, and FIRO. Simnet trade testing revealed that electrum wallets fail to track swap outputs and confirm redemptions reliably across all three assets.\n\nAdd ltcelectrumeth and firoelectrumdoge test pairs to the run script so electrum tests can run in parallel on non-overlapping markets once the issues are fixed. Add a 20s timeout to the funding tx mining loop to prevent tests from hanging indefinitely.",
+      "url": "https://github.com/decred/dcrdex/pull/3564"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3569,
+      "title": "client: Add missing translations.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-18T02:31:03Z",
+      "body": "Add 52 missing notification translations across all locales (pt-BR, zh-CN, pl-PL, de-DE, ar) to bring all 6 locales to full 88-topic coverage. Fix ~15 pre-existing bugs including format string mismatches, argument order swaps, duplicated text, and stale Version: 0 entries that were showing outdated wording at runtime.\n\ncloses #3271",
+      "url": "https://github.com/decred/dcrdex/pull/3569"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3570,
+      "title": "libxc: Coinbase API fixes",
+      "author": "martonp",
+      "mergedAt": "2026-03-18T02:40:50Z",
+      "url": "https://github.com/decred/dcrdex/pull/3570"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3571,
+      "title": "client: Fix login redirect loop.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-19T02:55:16Z",
+      "url": "https://github.com/decred/dcrdex/pull/3571"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3573,
+      "title": "ui: fix tx popup explorer links",
+      "author": "martonp",
+      "mergedAt": "2026-03-19T02:55:40Z",
+      "body": "If multiple popups were being opened in succession, the subsequent popups would show the initial popup's explorer link.",
+      "url": "https://github.com/decred/dcrdex/pull/3573"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3575,
+      "title": "client/eth: Use total fee comparison for relay fee validation.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-20T07:16:53Z",
+      "body": "Sorry some unrelated commits in here just in a hurry. This also makes it so client can recover if a redeem is done manually.",
+      "url": "https://github.com/decred/dcrdex/pull/3575"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3577,
+      "title": "mm: Bug fixes and UI polish",
+      "author": "martonp",
+      "mergedAt": "2026-03-23T03:41:45Z",
+      "url": "https://github.com/decred/dcrdex/pull/3577"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3576,
+      "title": "multi: Fix EVM relay redeem path and l1 fees.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-23T03:56:35Z",
+      "body": "Several issues with gasless relay redeems are fixed, particularly on OP Stack chains (Base) where L1 data fees dominate tx costs.\n\nclient/eth: Include L1 data fees in redeem reserve calculations so lockFunds correctly detects insufficient gas and routes to the relay instead of attempting an on-chain tx that will fail.\n\nclient/eth: Fall back to relay when an on-chain redeem fails with insufficient funds, covering cases where the L1 fee estimate is slightly low.\n\nclient/eth: Check contract state first in confirmTransaction rather than relying on the tx receipt. The contract state is the source o...",
+      "url": "https://github.com/decred/dcrdex/pull/3576"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3578,
+      "title": "eth: Warn instead of fail on audit txHash mismatch.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-24T03:05:00Z",
+      "body": "Some RPC providers return unsigned transaction data, causing the deserialized tx hash to differ from the on-chain tx hash (coinID). The contract state is validated against the locator from the contract data, not the tx hash, so the mismatch is not a security concern.",
+      "url": "https://github.com/decred/dcrdex/pull/3578"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3579,
+      "title": "multi: Fix MM cancel loop and bot status matching.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-24T04:58:26Z",
+      "body": "client/mm: When a cancel order fails with \"target order not known\", remove the order from pendingDEXOrders so the bot stops retrying every epoch. Previously the order stayed in the pending map indefinitely, causing a cancel spam loop that led to preimage penalties.\n\nui: Add missing host check in BotMarket.status() so the correct bot is matched when the same market pair exists on multiple DEX servers. Fixes missing bot stats on the trade screen and missing update/stop controls in the bot configuration modal.",
+      "url": "https://github.com/decred/dcrdex/pull/3579"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3581,
+      "title": "client/asset/eth: Remove USDT support on polygon bridge",
+      "author": "martonp",
+      "mergedAt": "2026-03-25T02:00:14Z",
+      "body": "The polygon bridge does not support USDT anymore. USDT has migrated to their own custom bridge implementation.",
+      "url": "https://github.com/decred/dcrdex/pull/3581"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3580,
+      "title": "client: Allow force-disable of DEX account.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-25T02:00:53Z",
+      "body": "If a DEX server goes offline permanently, users are stuck unable to disable the account because active orders can't be cancelled. Add a force option to ToggleAccountStatus that revokes unfilled orders to allow disabling. Matches with on-chain swaps in progress continue to settle independently.\n\nThe UI automatically retries with force when the initial disable fails due to active orders.",
+      "url": "https://github.com/decred/dcrdex/pull/3580"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3582,
+      "title": "desktop: Add Windows Docker cross-compilation.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-26T07:38:35Z",
+      "body": "Add a Dockerfile for cross-compiling bisonw-desktop.exe from Linux, add a Windows section to the main README pointing to Build-Windows.md, clarify that the native Windows setup requires CMD (not PowerShell).",
+      "url": "https://github.com/decred/dcrdex/pull/3582"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3584,
+      "title": "docs: Bump version to 1.1.0-rc2.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-27T01:17:59Z",
+      "body": "Update all version files for the v1.1.0-rc2 release candidate. Add release notes documenting fixes and changes since rc1.",
+      "url": "https://github.com/decred/dcrdex/pull/3584"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3585,
+      "title": "tatanka: Add missing err return.",
+      "author": "jholdstock",
+      "mergedAt": "2026-03-30T02:28:41Z",
+      "url": "https://github.com/decred/dcrdex/pull/3585"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3586,
+      "title": "ui: Fix wallet disable/enable targeting wrong wallet.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-03-31T05:41:38Z",
+      "body": "When ETH and Base are grouped under the same ticker, selectedWalletID was set once to ETH by setSelectedTicker and never updated when operating on Base via network actions or settings. This caused toggleWalletStatus to target the wrong wallet - e.g. enabling ETH instead of disabling Base.\n\nSet selectedWalletID in showReconfig so the disable/enable buttons in settings target the wallet being configured. Also always set selectedWalletID in showNetworkActions when showing the Enable action, not just for the token-disabled case.",
+      "url": "https://github.com/decred/dcrdex/pull/3586"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "jzbz/node.dcr.pw",
+      "count": 1,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "bac0133a1077",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2026-03-30T22:15:00Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/bac0133a10776d03c96b415aca8ed54e1b366b62"
+        }
+      ]
+    }
+  ],
+  "releases": [],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 29,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 13,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "JustinBeBoy",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 0,
+      "commits": 1
+    },
+    {
+      "login": "tsinglua",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

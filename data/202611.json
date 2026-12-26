@@ -1,0 +1,1227 @@
+{
+  "month": "2026-11",
+  "from": "2026-11-01",
+  "to": "2026-11-30",
+  "harvestedAt": "2026-12-26T03:14:28Z",
+  "chain": {
+    "heightStart": 1128554,
+    "heightEnd": 1137200,
+    "blocks": 8647,
+    "transactions": 146450,
+    "ticketsBought": 43886,
+    "votes": 43149,
+    "revocations": 389,
+    "issuedDcr": 43227.46,
+    "supplyEndDcr": 17779634.12946015,
+    "feesDcr": 69.59,
+    "ticketPriceStartDcr": 281.47937927,
+    "ticketPriceEndDcr": 293.64283748,
+    "ticketPriceMinDcr": 268.35764875,
+    "ticketPriceMaxDcr": 293.64283748,
+    "ticketPoolStart": 41048,
+    "ticketPoolEnd": 41188,
+    "difficultyChangePct": 2.6
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 1130112,
+      "date": "2026-11-06",
+      "amountDcr": 13556.15,
+      "txid": "2996f597632ee9634baf61c23dfc6eb449c2bc75f95fc4a3d7077a2c92cbfa35",
+      "url": "https://data.dcr.pw/tx/2996f597632ee9634baf61c23dfc6eb449c2bc75f95fc4a3d7077a2c92cbfa35"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "760424537d5ba91d",
+      "name": "Decred Status platform 2027",
+      "author": "peter_zen",
+      "domain": "development",
+      "amountUsd": 2370,
+      "event": "published",
+      "date": "2026-11-25",
+      "url": "https://proposals.decred.org/record/760424537d5ba91d",
+      "summary": "## What\n \nThis prop covers the operation of the dcrstatus platform, originally approved in https://proposals.decred.org/record/2fc8466.\n \nhttps://is.decred.online/\n \nMatrix notification group: https://matrix.to/#/!ZuAXrjFkzwbTLGPits:decred.org?via=decred.org\n \n## Scope of work\n \nThe status platform  has been running for 3 years, this proposal seeks funding for its operation and maintenance (monitoring endpoint updates, Uptime Kuma upgrades) for the year 2027.\n \n## Who\n \n * [peterzen](https://github.com/peterzen) (@peter_zen:decred.org)  Development/configuration, maintenance/ops\n\n## Cost breakdown\n \n| Item           | Period       |   |   |\n|----------------|--------------|-------|---|\n| 1. VPS cost (provider account paid in full upfront for the entire period)           | Jan 2027-Jan 2028| $20 / month  | $240 |\n| 2. Domain maintenance     | Jan 2027-Jan 2028 | $50 / year (EUR 45)   | $50  |\n| 3. Maintenance/ops          | Jan 2027-Jan 2028 | 1 hr/week @ $40   | $2,080 |\n| __Total__      |                   |              | __$2,370__ |\n \nCosts are down slightly from last year's due to moving to  a cheaper domain registrar, and no TLS cert issuance fee as this is now reliably serve..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "decred/dcrbounty",
+      "number": 131,
+      "title": "Close bounty program submissions.",
+      "author": "jholdstock",
+      "mergedAt": "2026-11-23T17:42:38Z",
+      "url": "https://github.com/decred/dcrbounty/pull/131"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3841,
+      "title": "blockchain: Correct trsy agenda boundary handling.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-06T17:50:41Z",
+      "body": "The logic for reorganizing across the treasury activation boundary with a disapproved block is currently incorrect because it uses the treasury agenda status of the disapproving block instead of the block being disapproved.\n\nAs a result, even though there is no realistic way to encounter the condition on mainnet since the treasury activation is buried extremely deep in chain history, it is theoretically possible for a reorg across the treasury activation boundary to trigger an assertion due to missing utxo inputs when one of the blocks involved disapproves its parent.\n\nEven though it is not re...",
+      "url": "https://github.com/decred/dcrd/pull/3841"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3842,
+      "title": "docker: Update image to golang:1.27.3-alpine3.24.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-06T17:54:32Z",
+      "body": "This updates the docker image to `golang:1.27.3-alpine3.24`.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.27.3-alpine3.24\n1.27.3-alpine3.24: Pulling from library/golang\n...\nDigest: sha256:fa3d596898d9f126af7c01d14ee7597bab3f39cccf392ef36b69fe77cd681f18\n...\n```\n\nAlternatively, the index digest may be confirmed directly from the [multi-platform image](https://hub.docker.com/layers/library/golang/1.27.3-alpine3.24/images/sha256-0fd028db9bdd4f01657bc8047c209b04d8ce19b853d776bd6f1e76a41729b936) for `golang:1.27.3-alpine3.24` on docker hub.",
+      "url": "https://github.com/decred/dcrd/pull/3842"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3845,
+      "title": "blockchain: Skip treasury outs on view disconnect.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-17T23:10:51Z",
+      "body": "The current view disconnection code adds utxo entries marked spent for treasury adds and treasurybase outputs.  This doesn't cause any real issue because, as the comments in the relevant function note, there is no practical difference between a utxo that does not exist and one that has been spent with a pruned utxo set.  Nevertheless, the aforementioned outputs should never be represented as utxos, so it is strictly incorrect to add them as spent.\n\nThis updates the utxo view transaction disconnect code accordingly to avoid adding the aforementioned outputs.\n\nNo additional tests are included he...",
+      "url": "https://github.com/decred/dcrd/pull/3845"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3851,
+      "title": "stdaddr: Fix crypto package README links",
+      "author": "woniush",
+      "mergedAt": "2026-11-19T07:33:42Z",
+      "url": "https://github.com/decred/dcrd/pull/3851"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3850,
+      "title": "wire: Reject MsgMixDCNet with no mixed messages",
+      "author": "alvin-ramsammy",
+      "mergedAt": "2026-11-19T18:28:59Z",
+      "body": "### Summary\n\n`MsgMixDCNet.BtcDecode` accepts a DC-net message whose outer DC-mix\ndimension is zero, leaving `DCNet` empty. However, `BtcEncode` rejects\nthat same message with \"too few mixed messages\", and the sibling\n`MsgMixSlotReserve.BtcDecode` already rejects the analogous empty case at\ndecode time.\n\nAs a result, the decoder can produce a message that it cannot re-encode,\nwhich is inconsistent with both its own encoder and the slot reservation\ndecoder.\n\n### Change\n\nReject an empty DC-mix during `MsgMixDCNet.BtcDecode`, mirroring the\nexisting check in `MsgMixSlotReserve.BtcDecode`, and add a...",
+      "url": "https://github.com/decred/dcrd/pull/3850"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3846,
+      "title": "secp256k1/ecdsa: Add Wycheproof ECDSA verification tests",
+      "author": "DicksonWu654",
+      "mergedAt": "2026-11-20T02:54:01Z",
+      "body": "This adds the Project Wycheproof secp256k1 ECDSA verification vectors for SHA-256 (C2SP/wycheproof at `65ca494`) as a table-driven test in `dcrec/secp256k1/ecdsa`. That's 476 cases in 109 groups (168 valid, 308 invalid), and they all pass.\n\n`genwycheproof.go` is run by `go generate`, the same way `genprecomps.go` is. It downloads the pinned upstream file, checks its SHA-256 and writes `wycheproof_vectors_test.go`. Each case parses the signature with `ParseDERSignature` and checks `Verify` against the group's public key.\n\n`go vet ./...` and `go test ./...` pass in `dcrec/secp256k1` on Go 1.17 a...",
+      "url": "https://github.com/decred/dcrd/pull/3846"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3731,
+      "title": "secp256k1: Implement 4x64 ModNScalar.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-20T07:04:53Z",
+      "body": "~~**This is rebased on #3742**.~~\n\nsecp256k1: Implement 4x64 ModNScalar.\n\nThis significantly optimizes the `ModNScalar` implementation by rewriting it to use saturated 4x64 arithmetic similar to the new 4x64 field arithmetic.\n\nThe new implementation retains all of the important properties such as being constant time and only using temporary buffers on the stack that are cleared.\n\nOf particular interest is the new modular reduction implementation.  It moves away from the 96-bit accumulate design and instead manually track and discard carries inline which provides a major speed advantage.\n\nDue t...",
+      "url": "https://github.com/decred/dcrd/pull/3731"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3740,
+      "title": "secp256k1: Faster scalar mult via width-5 wNAF.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-20T07:09:23Z",
+      "body": "**This requires #3731**.\n\nThis improves the performance of the non-constant-time scalar multiplication implementation via width-5 windowed non-adjacent form (wNAF) recoding.\n\nIt introduces an optimized width-5 recoder together with precomputed odd-multiple tables for both P and φ(P) which allows the existing endomorphism-based simultaneous multiplication to replace the previous width-2 NAF representation with the sparser width-5 wNAF representation.\n\nOn average, width-5 wNAF reduces the density of non-zero digits from approximately one in three to one in six which significantly reduces the num...",
+      "url": "https://github.com/decred/dcrd/pull/3740"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3752,
+      "title": "secp256k1: Introduce internal arith package.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-20T07:13:37Z",
+      "body": "**This is rebased on #3731**.\n\nThe package currently defines several generic constant time helpers and modulus-agnostic 512-bit multiplication and squaring in the main package and are shared by the scalar implementation and both field implementations.\n\nThe field implementations will eventually be split into separate packages in the future to prepare for architecture-specific backend selection.\n\nIn order to smooth that transition, this moves the aforementioned helpers and modulus-agnostic code into an internal `arith` package and updates all call sites to use them.\n\nWhile the helpers and arithm...",
+      "url": "https://github.com/decred/dcrd/pull/3752"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3753,
+      "title": "secp256k1: Add internal cpufeat package.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-20T07:27:11Z",
+      "body": "**This is rebased on #3752**.\n\nThe current CPU feature detection for the recently added MULX/ADX optimizations is done directly in the field64 code.  There is nothing wrong with this from a purely functional standpoint, but it is difficult to extend and can't be reused across other packages in the module.\n\nWith that in mind, this adds an internal package to detect support for CPU and operating system features that are relevant to architecture-specific optimizations throughout the `secp256k1` package.\n\nThe package intentionally provides a minimal abstraction consisting only of the feature detec...",
+      "url": "https://github.com/decred/dcrd/pull/3753"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3754,
+      "title": "secp256k1: Separate generic field64 impls.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-20T07:35:04Z",
+      "body": "**This requires #3753**.\n\nThe recent additions for dispatching the architecture-dependent field64 implementation in #3734 conflates three distinct concerns:\n\n- The reduction algorithm (`field64Reduce512`)\n- Generic multiply/square + reduction implementations\n- ISA dispatch\n\nNotably, the generic implementations of the fused field multiplication and squaring operations are currently duplicated in the amd64-specific code and the generic fallback code.\n\nRather than duplicate that code, this moves the shared reduction implementation and generic fused multiply/square helpers into `field64_generic.go...",
+      "url": "https://github.com/decred/dcrd/pull/3754"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3757,
+      "title": "secp256k1: Separate packages for field implementations.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-20T07:39:42Z",
+      "body": "**This requires #3754**.\n\n---\n\nHistorically, there has only ever been a single field implementation and the current release of the module reflects that fact with a single exported `FieldVal` for that implementation.  However, recent work has introduced a new `FieldVal64` implementation which is significantly more efficient on 64-bit hardware.\n\nUltimately, the main package will need to select the implementation based on the target architecture, but having two different types with different semantics exposed from the main package would be confusing. At the same time, consumers should retain the ...",
+      "url": "https://github.com/decred/dcrd/pull/3757"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3758,
+      "title": "secp256k1: Select arch-specific field backend.",
+      "author": "davecgh",
+      "mergedAt": "2026-11-20T07:44:59Z",
+      "body": "This modifies the field wrapper to choose an architecture-specific backend at compile time.\n\nThis is distinct from the additional architecture-specific optimizations the backend implementations choose at run time.\n\nAs expected, the 32-bit results do not change because it continues to use the same backend.  However, as shown below, 64-bit benefits from significant performance enhancements.\n\nComparison of relevant operations for 32-bit platforms:\n```\n$ {before,after}_x86.txt\nname                           old time/op   new time/op   delta\n---------------------------------------------------------...",
+      "url": "https://github.com/decred/dcrd/pull/3758"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2663,
+      "title": "wallet: Validate header heights against parents.",
+      "author": "jholdstock",
+      "mergedAt": "2026-11-03T13:51:32Z",
+      "body": "validateHeaderChainDifficulties skipped the parent lookup for any header claiming height 0, assuming it to be the genesis block.  A header claiming height 0 while building on a main chain block would therefore be validated with a nil parent, causing a nil pointer dereference and panic in the difficulty checks. This enabled a malicious SPV peer to deliberately send a header with height 0 and crash the wallet.\n\nThe real genesis block can never be validated here since it has no parent in the main chain, thus it would never pass the BlockInMainChain check above. This means the height!=0 check can ...",
+      "url": "https://github.com/decred/dcrwallet/pull/2663"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2664,
+      "title": "Disallow negative txn idx for createsignature RPC.",
+      "author": "jholdstock",
+      "mergedAt": "2026-11-05T14:20:09Z",
+      "body": "This prevents a panic in downstream code.",
+      "url": "https://github.com/decred/dcrwallet/pull/2664"
+    },
+    {
+      "repo": "jzbz/dcroxide",
+      "number": 2,
+      "title": "Time ECDSA signing up to r and s, not the DER encoding",
+      "author": "jzbz",
+      "mergedAt": "2026-11-09T22:20:27Z",
+      "body": "The nightly constant-time job has failed `ecdsa_p256_signing_by_nonce` on every scheduled run since the dependency update in 0c4154d, on one or two of its four legs each time. No other target has failed.\n\nThe failure looks like an artifact of what the hooks timed rather than a leak of the nonce. Both ECDSA hooks returned the signature in DER, and the encoder (with the parse-back `to_der` does) takes a different path depending on r's and s's leading bytes. With the key and message fixed, each fixed nonce class repeats one r and s, and so one path, while the random class mixes them. In the faili...",
+      "url": "https://github.com/jzbz/dcroxide/pull/2"
+    },
+    {
+      "repo": "jzbz/dcroxide",
+      "number": 1,
+      "title": "Move secp256k1 ECDSA from libsecp256k1 to k256",
+      "author": "jzbz",
+      "mergedAt": "2026-11-10T17:35:31Z",
+      "body": "**Status (2026-11-10): the merge-bar run passed and the remaining soak work is done; the merge is the project owner's decision.**\n\nThe first gate soak passed on 43beedc: 427,002,940 cases with zero disagreements against dcrd, every canary caught, and digests equal to the libsecp256k1 baseline soak in all 82 classes. The timing gates did not pass there. On an x86_64 Linux desktop, ECDSA verify through dcrec was about 1.96x slower than libsecp256k1; a fully validating sync (`--assumevalid=0`) took about 50% longer and a default sync about 12% longer. Both stage-2 triggers fired: full validation ...",
+      "url": "https://github.com/jzbz/dcroxide/pull/1"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "jzbz/dcroxide",
+      "count": 98,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "757ca2faa99e",
+          "message": "Split the nightly fuzz job into a matrix of shards",
+          "author": "jzbz",
+          "date": "2026-11-24T05:03:47Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/757ca2faa99e3ee6908d900be7c107eacb48c048"
+        },
+        {
+          "sha": "1587ca1917c1",
+          "message": "Port MsgTx.PkScriptLocs to dcroxide-wire",
+          "author": "jzbz",
+          "date": "2026-11-22T20:35:39Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/1587ca1917c120f18e9be40917b1ebc6f3b197fa"
+        },
+        {
+          "sha": "48f5b5ec1f12",
+          "message": "Convert base58 in limbs of several digits",
+          "author": "jzbz",
+          "date": "2026-11-20T23:06:53Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/48f5b5ec1f122ee89170e939ead53e32cd0ac8d9"
+        },
+        {
+          "sha": "2c4af4627b22",
+          "message": "Add a base58 micro benchmark against decred/base58",
+          "author": "jzbz",
+          "date": "2026-11-20T23:06:07Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/2c4af4627b22ab117bc1117cd335952917e6fa1a"
+        },
+        {
+          "sha": "f00809d45e68",
+          "message": "Say what kept the machine busy in the dcrec bench entry",
+          "author": "jzbz",
+          "date": "2026-11-20T19:41:51Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/f00809d45e688e427a47b12f26b07233eb15d30e"
+        },
+        {
+          "sha": "0cc0caa409f4",
+          "message": "Hold SHA-512 ECDSA verification to Wycheproof's vectors",
+          "author": "jzbz",
+          "date": "2026-11-20T19:41:25Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/0cc0caa409f4a5bff2b342fc548b835e45d365ce"
+        },
+        {
+          "sha": "7ca088263109",
+          "message": "Check dcroxide-stake, dcroxide-gcs and dcroxide-fees without std",
+          "author": "jzbz",
+          "date": "2026-11-20T19:40:53Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/7ca088263109c6968f2d8dab5345d6bab2b39682"
+        },
+        {
+          "sha": "00da86cc20ef",
+          "message": "Keep Ed25519's derived key in the secret key",
+          "author": "jzbz",
+          "date": "2026-11-20T19:38:21Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/00da86cc20ef66380362c046bdf51a784907a9b6"
+        },
+        {
+          "sha": "9e0a05cdf637",
+          "message": "Negate EC-Schnorr-DCRv0's nonce by a constant-time select",
+          "author": "jzbz",
+          "date": "2026-11-20T19:37:50Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/9e0a05cdf63774c227c5d437f83843b452540d5d"
+        },
+        {
+          "sha": "55e8c2e4ef6a",
+          "message": "Time dcroxide-tlscrypto's secrets on the shared dudect harness",
+          "author": "jzbz",
+          "date": "2026-11-20T19:36:05Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/55e8c2e4ef6a66b9cfafdeb8afbd22a6a1640c40"
+        },
+        {
+          "sha": "2074168ddda3",
+          "message": "Accept Windows' exit text in the sign precondition tests",
+          "author": "jzbz",
+          "date": "2026-11-20T08:02:23Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/2074168ddda31bf49da34e8d20688359931b7a77"
+        },
+        {
+          "sha": "627235709a75",
+          "message": "Verify P-521 and SHA-512 client certificates as Go does",
+          "author": "jzbz",
+          "date": "2026-11-20T07:05:47Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/627235709a755d1f31f16c4f8b416178f48b7e5b"
+        },
+        {
+          "sha": "8f2b2467e169",
+          "message": "Time dcroxide-dcrec's secrets with dudect and benchmark them in tree",
+          "author": "jzbz",
+          "date": "2026-11-20T07:05:02Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/8f2b2467e1692a781b2602e8526fbd1dbfaf38c2"
+        },
+        {
+          "sha": "80423a022dc9",
+          "message": "Put dcroxide-stake's ticket database behind a storage feature",
+          "author": "jzbz",
+          "date": "2026-11-20T07:04:28Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/80423a022dc97307320f2fab8d63e12689385f9f"
+        },
+        {
+          "sha": "69dfe8dd98c1",
+          "message": "Add the wallet's five small additions to crypto/rand, txscript and CI",
+          "author": "jzbz",
+          "date": "2026-11-20T07:03:10Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/69dfe8dd98c165d83cd68c22fe6860e184f5df57"
+        },
+        {
+          "sha": "9a8e437a54cf",
+          "message": "Let a reset stand for the alert off Linux in the wallet interop tests",
+          "author": "jzbz",
+          "date": "2026-11-20T04:17:45Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/9a8e437a54cfb104e3f445ea008800d82db166a2"
+        },
+        {
+          "sha": "1bd4850f312a",
+          "message": "Take Windows' reset texts in the certificate size test",
+          "author": "jzbz",
+          "date": "2026-11-19T21:25:15Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/1bd4850f312adb2888784f43f32d68042928bbb3"
+        },
+        {
+          "sha": "8797e39b5ed3",
+          "message": "Use a documentation address in the netlink address test",
+          "author": "jzbz",
+          "date": "2026-11-19T20:40:22Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/8797e39b5ed3f04cff9eb84fbed7edff9add62e2"
+        },
+        {
+          "sha": "7f2f7b1f0acd",
+          "message": "Move the node's Go TLS server code into dcroxide-gotls",
+          "author": "jzbz",
+          "date": "2026-11-19T20:37:39Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/7f2f7b1f0acd5369479b76dad4d2f25890578b36"
+        },
+        {
+          "sha": "79d9436b6235",
+          "message": "Teach the oracle's TLS commands dcrwallet's servers",
+          "author": "jzbz",
+          "date": "2026-11-19T20:37:09Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/79d9436b62358bc48249246ca1c7b2f408cf5bfd"
+        },
+        {
+          "sha": "5ace7a2ac831",
+          "message": "Multiply secret scalars by the generator through k256's table",
+          "author": "jzbz",
+          "date": "2026-11-19T20:00:25Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/5ace7a2ac831b9a49c34a48714cf516d76dddc9a"
+        },
+        {
+          "sha": "f4b3d2e8f66a",
+          "message": "Move the metadata store to redb 5.0.0",
+          "author": "jzbz",
+          "date": "2026-11-19T07:56:00Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/f4b3d2e8f66a8394d1835c69a66fe2d968d9d8e1"
+        },
+        {
+          "sha": "5ce3046009c6",
+          "message": "Move the toolchain to Rust 1.100.0",
+          "author": "jzbz",
+          "date": "2026-11-19T06:18:28Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/5ce3046009c625b0ab78095a9ba3d4c3124de0bd"
+        },
+        {
+          "sha": "5c6742f76aa3",
+          "message": "Add HD derivation's secp256k1 entry points to dcroxide-dcrec",
+          "author": "jzbz",
+          "date": "2026-11-19T00:58:48Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/5c6742f76aa3aed70e5b31e1ab3ced2cbc34a0c1"
+        },
+        {
+          "sha": "4a7b3fcbb026",
+          "message": "Read the local time zone as Go does",
+          "author": "jzbz",
+          "date": "2026-11-18T02:04:27Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/4a7b3fcbb0269cb8722dc1135962d403b39cc300"
+        },
+        {
+          "sha": "16b40e6c9d54",
+          "message": "Format UTC times in tree",
+          "author": "jzbz",
+          "date": "2026-11-18T00:51:52Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/16b40e6c9d540e7b60bb593e65f4012346dee39b"
+        },
+        {
+          "sha": "4267dd2ccf8d",
+          "message": "Ignore chrono's unmaintained advisory until it is replaced",
+          "author": "jzbz",
+          "date": "2026-11-17T20:51:43Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/4267dd2ccf8d6cd3a0921806296e0cd6a6ef9ab2"
+        },
+        {
+          "sha": "b2bf381c3728",
+          "message": "Record the unprofiled syncs of the kept buffers and the six after them",
+          "author": "jzbz",
+          "date": "2026-11-16T19:43:14Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/b2bf381c37280ac1342a86eeb8c6b83ca9a862bd"
+        },
+        {
+          "sha": "a4c036a202b6",
+          "message": "Take Windows' aborted connection as a reset in the TLS matrix",
+          "author": "jzbz",
+          "date": "2026-11-16T08:28:48Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/a4c036a202b6425d64b43a8fa3567cbbb62e31f7"
+        },
+        {
+          "sha": "efd94852a3f8",
+          "message": "Record the profiled pairs of the kept attach buffers",
+          "author": "jzbz",
+          "date": "2026-11-16T05:37:12Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/efd94852a3f8cf0cdffa5035f3baacd4948b4acc"
+        },
+        {
+          "sha": "3984cbc1b166",
+          "message": "Record the profiled pairs of the seven changes on 8053abe",
+          "author": "jzbz",
+          "date": "2026-11-16T05:05:50Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/3984cbc1b166e68196661cd4a7dc7404fd18483e"
+        },
+        {
+          "sha": "d0c8e90d1553",
+          "message": "Let a dispatch time the arm64 targets with DIT on",
+          "author": "jzbz",
+          "date": "2026-11-15T17:24:41Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/d0c8e90d15536c091aefd8b83a80d18960469164"
+        },
+        {
+          "sha": "7630a1376c78",
+          "message": "Pass P-256 signing by the nonce on x86_64 as a known report",
+          "author": "jzbz",
+          "date": "2026-11-15T17:23:57Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/7630a1376c784ca8222ba6976e0e4e6a33aac11d"
+        },
+        {
+          "sha": "9ac40af2a3db",
+          "message": "Satisfy clippy on Rust 1.100",
+          "author": "jzbz",
+          "date": "2026-11-15T16:46:16Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/9ac40af2a3dbeafcc267dc3e6193609af6086b89"
+        },
+        {
+          "sha": "67dbb3a4d0aa",
+          "message": "Point the ADRs' drifted citations at the lines they name",
+          "author": "jzbz",
+          "date": "2026-11-15T16:17:07Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/67dbb3a4d0aa54ea80c8337a826271971c3ada91"
+        },
+        {
+          "sha": "75e7c91b9dff",
+          "message": "Re-point the citations the last six commits moved",
+          "author": "jzbz",
+          "date": "2026-11-15T15:50:25Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/75e7c91b9dff4a4bb79154302e484a9761358a7e"
+        },
+        {
+          "sha": "dea35ab4aee4",
+          "message": "Size four lists a block fills before their first entry",
+          "author": "jzbz",
+          "date": "2026-11-15T15:39:58Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/dea35ab4aee41ad033951f642e6fd44baf1971bd"
+        },
+        {
+          "sha": "99dc097c0d29",
+          "message": "Skip the ticket, vote and revocation predicates' error text",
+          "author": "jzbz",
+          "date": "2026-11-15T15:30:48Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/99dc097c0d29c80ac2518cc8ba62386bc37dcd19"
+        },
+        {
+          "sha": "4d23ee5114ec",
+          "message": "Answer whether a bucket holds a key without copying its value",
+          "author": "jzbz",
+          "date": "2026-11-15T15:29:34Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/4d23ee5114ec345798a84a8756925d71590fb61c"
+        },
+        {
+          "sha": "ee693f48253d",
+          "message": "Hold a database row's key of up to 46 bytes in place",
+          "author": "jzbz",
+          "date": "2026-11-15T15:27:53Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/ee693f48253df0a5f8ab2e3ff5fdeb9925e1681f"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr-purse",
+      "count": 88,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "1f9d8872b38f",
+          "message": "Add purse-wallet address buffers and align draws",
+          "author": "jzbz",
+          "date": "2026-11-30T22:07:51Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/1f9d8872b38fd2c7a78acd456c84376566da32fb"
+        },
+        {
+          "sha": "d78f5746a6f6",
+          "message": "Add the wallet's input selection with its oracle ops",
+          "author": "jzbz",
+          "date": "2026-11-30T22:06:34Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/d78f5746a6f6c0345dbecf69e3e1b07d19f26682"
+        },
+        {
+          "sha": "be6c91a2b757",
+          "message": "Add transaction and message signing to purse-wallet",
+          "author": "jzbz",
+          "date": "2026-11-30T22:05:27Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/be6c91a2b757654a72812e8523f90e6a16e6a70a"
+        },
+        {
+          "sha": "725ab5a0f9c8",
+          "message": "Add purse-wallet with its lock state and session ops",
+          "author": "jzbz",
+          "date": "2026-11-30T05:05:07Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/725ab5a0f9c83915c540c1e3da5ad19e72288cb7"
+        },
+        {
+          "sha": "5cda5ea704f6",
+          "message": "Record the Phase 4 dispositions and close Phase 3",
+          "author": "jzbz",
+          "date": "2026-11-29T20:55:11Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/5cda5ea704f6db6a9c6a38bbc1c10259006bd1df"
+        },
+        {
+          "sha": "21ff9308c7a9",
+          "message": "Move curve25519-dalek to 5.1.0 for RUSTSEC-2026-0620",
+          "author": "jzbz",
+          "date": "2026-11-29T19:53:17Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/21ff9308c7a9c6332211c875c2bcb2c79dde5c4a"
+        },
+        {
+          "sha": "d1700ffda279",
+          "message": "Run the wallet session on a copy of the wallet package",
+          "author": "jzbz",
+          "date": "2026-11-29T19:18:45Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/d1700ffda279cc28bd573d5c4e7cc33a4a1399cc"
+        },
+        {
+          "sha": "3a227a84bbe1",
+          "message": "Add the dcrd mempool harness and its first verdicts",
+          "author": "jzbz",
+          "date": "2026-11-29T19:16:41Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/3a227a84bbe1cf38d8ecf8179110179b74af562b"
+        },
+        {
+          "sha": "efc412f313cb",
+          "message": "Record the Phase 4 triage and its open questions",
+          "author": "jzbz",
+          "date": "2026-11-29T19:16:05Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/efc412f313cbb7bec77dd02274443759e0254268"
+        },
+        {
+          "sha": "8f708cae8638",
+          "message": "Write the Phase 3 exit record and pin the udb rows",
+          "author": "jzbz",
+          "date": "2026-11-29T19:15:34Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/8f708cae8638aa232d5696d4a7e1cb91a509933c"
+        },
+        {
+          "sha": "98ee36135b8d",
+          "message": "Record M3's run of record on the dedicated machine",
+          "author": "jzbz",
+          "date": "2026-11-29T07:17:50Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/98ee36135b8db716028cbde332ea2288a19a00a2"
+        },
+        {
+          "sha": "4f0a39229f92",
+          "message": "Record the Phase 3 dispositions and fix stale records",
+          "author": "jzbz",
+          "date": "2026-11-29T05:09:08Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/4f0a39229f924f8c770b061857bdf59ce2989a69"
+        },
+        {
+          "sha": "19aa267d9dc9",
+          "message": "Run the Phase 0 Go corpus through the Rust runner",
+          "author": "jzbz",
+          "date": "2026-11-29T05:08:22Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/19aa267d9dc92ca85a8abd3d5cc5c98fe849b0e7"
+        },
+        {
+          "sha": "3d517d9a3dc7",
+          "message": "Drop every account key on every Manager::lock",
+          "author": "jzbz",
+          "date": "2026-11-29T05:07:48Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/3d517d9a3dc7f9ccef9228b93f20440b34f4c3ca"
+        },
+        {
+          "sha": "a6a153ba96ce",
+          "message": "Add the wallet shape corpus and its udb-level sweep",
+          "author": "jzbz",
+          "date": "2026-11-29T05:07:04Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/a6a153ba96ceba495ad38be878229a03c407d77c"
+        },
+        {
+          "sha": "f5749664a66d",
+          "message": "Run update groups as one store transaction, with manager members",
+          "author": "jzbz",
+          "date": "2026-11-28T06:39:15Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/f5749664a66dac9b15bddbb1cb5a9cce837a4eac"
+        },
+        {
+          "sha": "a410b64b497e",
+          "message": "Add the creation entry point and a creation differential",
+          "author": "jzbz",
+          "date": "2026-11-28T06:38:16Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/a410b64b497e8f48e2d45d4498d29883e279e44e"
+        },
+        {
+          "sha": "10bb9d1d1e38",
+          "message": "Check the transaction tables' consistency in verify",
+          "author": "jzbz",
+          "date": "2026-11-28T06:37:25Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/10bb9d1d1e38998ad47b1dce5a7f43025b9e2e20"
+        },
+        {
+          "sha": "1c1bc4be387b",
+          "message": "Record why the chars timing targets keep copying their input",
+          "author": "jzbz",
+          "date": "2026-11-28T06:35:24Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/1c1bc4be387bd590ca7d68b043fcb0965c8ec007"
+        },
+        {
+          "sha": "8ca485113ba6",
+          "message": "Port the auxiliary records: VSP tickets, treasury policies, agendas",
+          "author": "jzbz",
+          "date": "2026-11-28T06:34:36Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/8ca485113ba65030729ed28c98e292933cabe738"
+        },
+        {
+          "sha": "570d592f6b66",
+          "message": "Measure purse-udb's transaction store on a staking workload",
+          "author": "jzbz",
+          "date": "2026-11-28T06:33:35Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/570d592f6b6642e4fa8d0b08a311c3e8465fb532"
+        },
+        {
+          "sha": "b73fe0da65ba",
+          "message": "Harden the differential: group counts, coverage, checkpoints, upstream",
+          "author": "jzbz",
+          "date": "2026-11-27T05:46:18Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/b73fe0da65ba5751ab983a68d3293e014a7e5735"
+        },
+        {
+          "sha": "07d9669b7246",
+          "message": "Record the store's run of record and selection's first figures",
+          "author": "jzbz",
+          "date": "2026-11-27T05:02:38Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/07d9669b7246cece24a495028ef580d973d80cf5"
+        },
+        {
+          "sha": "d61c5d41c806",
+          "message": "Record the decisions on QK-0734's merge, QK-0781 and the timing loss",
+          "author": "jzbz",
+          "date": "2026-11-26T05:00:48Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/d61c5d41c806d3ef1513ea094c6aad7fe98d52eb"
+        },
+        {
+          "sha": "4c8a1348b26c",
+          "message": "Finish the transaction store: commitments, multisig and selection",
+          "author": "jzbz",
+          "date": "2026-11-25T05:21:22Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/4c8a1348b26cc28b03575b1eca9b455d1146cac9"
+        },
+        {
+          "sha": "2caa973f1a92",
+          "message": "Add a trace and a diagnostic pass to the constant-time check",
+          "author": "jzbz",
+          "date": "2026-11-25T05:03:42Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/2caa973f1a92411497eb31a4dfa3d2cbed4d4c9b"
+        },
+        {
+          "sha": "8904a09ac187",
+          "message": "Record the settled credit slice choices and QK-0761's open point",
+          "author": "jzbz",
+          "date": "2026-11-24T18:47:02Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/8904a09ac18766c7ec5c97fff10449e101c76525"
+        },
+        {
+          "sha": "05f7862f9d90",
+          "message": "Port the credit slice of the transaction store",
+          "author": "jzbz",
+          "date": "2026-11-24T05:04:10Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/05f7862f9d90f722a2e7dfcb86220111497e52e7"
+        },
+        {
+          "sha": "f925cc212669",
+          "message": "Move the dcroxide pin to 1587ca1",
+          "author": "jzbz",
+          "date": "2026-11-23T06:53:20Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/f925cc2126696fb2a7bf68fb686615922a44968f"
+        },
+        {
+          "sha": "4f15ac2c5a27",
+          "message": "Let the conversion test's diagnostic read fail on a locked store file",
+          "author": "jzbz",
+          "date": "2026-11-23T05:52:09Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/4f15ac2c5a270b8e5492f61313fa2d59e0cc81b6"
+        },
+        {
+          "sha": "f1efb01cb3f7",
+          "message": "Settle the open address manager quirks and split the timing checks",
+          "author": "jzbz",
+          "date": "2026-11-23T05:24:35Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/f1efb01cb3f774c90e69f0820616fcaafe562a52"
+        },
+        {
+          "sha": "09a39d068af3",
+          "message": "Optimise dependencies in test builds to bring CI's test jobs back down",
+          "author": "jzbz",
+          "date": "2026-11-23T05:21:56Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/09a39d068af348c9724c42eaaa968bbb4def4969"
+        },
+        {
+          "sha": "e5df76b5dcf9",
+          "message": "Port the first slice of purse-udb's transaction store",
+          "author": "jzbz",
+          "date": "2026-11-22T21:04:45Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/e5df76b5dcf93346024252677cde483b57405e07"
+        },
+        {
+          "sha": "2ae7baa910d6",
+          "message": "Port the rest of purse-udb's address manager",
+          "author": "jzbz",
+          "date": "2026-11-22T20:42:19Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/2ae7baa910d65fff8e6be7af5460cc7a26b3e732"
+        },
+        {
+          "sha": "6ff5fac8ce6b",
+          "message": "Look up base58 digits in constant time in the wiped codecs",
+          "author": "jzbz",
+          "date": "2026-11-22T20:41:45Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/6ff5fac8ce6b00edca8bae438e64e70a88a2710d"
+        },
+        {
+          "sha": "b3e6c4c52491",
+          "message": "Run Phase 1's seed differential through purse-udb's address manager",
+          "author": "jzbz",
+          "date": "2026-11-22T20:40:40Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/b3e6c4c52491febd7ee5b188d3c82931eb81a0d7"
+        },
+        {
+          "sha": "264f232cb028",
+          "message": "Close Phase 0 on the owner's decisions of 2026-11-22",
+          "author": "jzbz",
+          "date": "2026-11-22T20:36:26Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/264f232cb028d54f76b70bf54bf5db767a417899"
+        },
+        {
+          "sha": "ff59d842a388",
+          "message": "Record the owner's answers to ADR-0019's FB1 to FB10",
+          "author": "jzbz",
+          "date": "2026-11-22T07:14:26Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/ff59d842a3881374cb06bac29638fc60ee2be54a"
+        },
+        {
+          "sha": "6fa38517fdc7",
+          "message": "Record the decision to drop filters below the wallet's birthday",
+          "author": "jzbz",
+          "date": "2026-11-22T05:29:25Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/6fa38517fdc7a4ef123702836dba8bf0535adc5c"
+        },
+        {
+          "sha": "69a6f6dfc419",
+          "message": "Record Phase 1's run of record and close Phase 1",
+          "author": "jzbz",
+          "date": "2026-11-21T10:07:50Z",
+          "url": "https://github.com/jzbz/dcr-purse/commit/69a6f6dfc4191b9b06e564611ce69aa4e8583371"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr-docs",
+      "count": 10,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "e631729f4078",
+          "message": "Restyle the site after map.dcr.pw and data.dcr.pw",
+          "author": "jzbz",
+          "date": "2026-11-18T21:36:09Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/e631729f40787b9a8f40548de9b82e1ad523d8ae"
+        },
+        {
+          "sha": "fbf6a8204686",
+          "message": "Replace the theme footer with a site colophon",
+          "author": "jzbz",
+          "date": "2026-11-18T21:05:06Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/fbf6a8204686068855b841a357df8494c6f80b4d"
+        },
+        {
+          "sha": "c24036db26d6",
+          "message": "Capitalize the word after a colon in headings",
+          "author": "jzbz",
+          "date": "2026-11-18T08:31:38Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/c24036db26d66082fb905f323b628856ee5da19d"
+        },
+        {
+          "sha": "9eb50f217c5f",
+          "message": "Add the user docs and developer docs",
+          "author": "jzbz",
+          "date": "2026-11-18T08:15:03Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/9eb50f217c5f9ec04b3374f97635d94b99ec0b4e"
+        },
+        {
+          "sha": "8e6b47a6662e",
+          "message": "Set chapter numbers off from whitepaper chapter titles",
+          "author": "jzbz",
+          "date": "2026-11-18T04:55:42Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/8e6b47a6662ed7cc34098899cd9126104c67a65a"
+        },
+        {
+          "sha": "3053d305e307",
+          "message": "Name the whitepaper in the titles of its chapters",
+          "author": "jzbz",
+          "date": "2026-11-18T04:52:26Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/3053d305e3070a88657779510465634c30775d54"
+        },
+        {
+          "sha": "259cc93a89d2",
+          "message": "Put the site name first in page titles",
+          "author": "jzbz",
+          "date": "2026-11-18T04:47:33Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/259cc93a89d2a970ea71354286de9f005024e295"
+        },
+        {
+          "sha": "7ad87bf022ff",
+          "message": "Drop \"Home\" from the home page title",
+          "author": "jzbz",
+          "date": "2026-11-18T04:43:26Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/7ad87bf022ffb16ed57bf3c41ec3c98e85a3cd83"
+        },
+        {
+          "sha": "2cb1e99652e9",
+          "message": "Fix whitepaper pages not loading after the first with a diagram link",
+          "author": "jzbz",
+          "date": "2026-11-18T04:21:50Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/2cb1e99652e9d1c8c99e63ec58329d3db09704eb"
+        },
+        {
+          "sha": "5c4b1951fa3f",
+          "message": "Add the docs.dcr.pw site scaffold",
+          "author": "jzbz",
+          "date": "2026-11-18T03:48:37Z",
+          "url": "https://github.com/jzbz/dcr-docs/commit/5c4b1951fa3f3a05ad80b40ed947512d095d495a"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/node.dcr.pw",
+      "count": 10,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "ae51d914b15f",
+          "message": "Clarify install_sudo_if_missing comments and log messages",
+          "author": "jzbz",
+          "date": "2026-11-29T22:40:54Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/ae51d914b15fc3f04e5d2ad743e5231d7739d452"
+        },
+        {
+          "sha": "fb86d7fffc18",
+          "message": "Validate VERSION format and shell-quote DCRD_VERSION in decred.sh",
+          "author": "jzbz",
+          "date": "2026-11-29T22:39:46Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/fb86d7fffc186d234f98b1515259d1c329899940"
+        },
+        {
+          "sha": "840716c1d6e1",
+          "message": "Enforce gpg exit status and GOODSIG in verify_manifest_signature",
+          "author": "jzbz",
+          "date": "2026-11-29T22:38:10Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/840716c1d6e1b04e2ddf9c64981ee55d6a33328b"
+        },
+        {
+          "sha": "a81745e0cad9",
+          "message": "Isolate tarball extraction and strip archive permissions in stage_binaries",
+          "author": "jzbz",
+          "date": "2026-11-29T22:31:36Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/a81745e0cad9ba0a10cb8233deb2a86f8eb5ab9e"
+        },
+        {
+          "sha": "41f286a58f90",
+          "message": "Stage and atomically replace decred.sh in write_status_script",
+          "author": "jzbz",
+          "date": "2026-11-29T22:29:42Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/41f286a58f905378187264c2c31fe4fd520f427c"
+        },
+        {
+          "sha": "245b0951ce12",
+          "message": "Ensure decred group exists and pass -g to useradd",
+          "author": "jzbz",
+          "date": "2026-11-29T22:28:56Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/245b0951ce125cc9970ddf90c923766bb9d21b7d"
+        },
+        {
+          "sha": "9ce79d209d3f",
+          "message": "Preserve pre-release suffixes in already_installed version check",
+          "author": "jzbz",
+          "date": "2026-11-29T22:28:17Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/9ce79d209d3f2ad1f427393fbfa6f7f2c93c9a0e"
+        },
+        {
+          "sha": "459a77d2950b",
+          "message": "Keep cleanup running if logging fails during exit",
+          "author": "jzbz",
+          "date": "2026-11-29T22:27:28Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/459a77d2950becc96437e2143d469946a9e1897e"
+        },
+        {
+          "sha": "e2593e236165",
+          "message": "Leave a running node alone when a rerun finds identical binaries",
+          "author": "jzbz",
+          "date": "2026-11-11T02:02:30Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/e2593e236165590e04881159e0bafc490b1d6bfe"
+        },
+        {
+          "sha": "d6682dff8f23",
+          "message": "Keep a failed upgrade from leaving the node stopped, hide the API token",
+          "author": "jzbz",
+          "date": "2026-11-11T01:58:15Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/d6682dff8f234e5345f5e74d09c95f66dbfb7245"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr-ts",
+      "count": 7,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "fd4ccf0db60d",
+          "message": "Release 0.5.0",
+          "author": "jzbz",
+          "date": "2026-11-11T03:16:34Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/fd4ccf0db60d377f9dbb6ab3a2748084a7c01a9c"
+        },
+        {
+          "sha": "7b812645f49c",
+          "message": "Refuse a toSign that is not an array of entries",
+          "author": "jzbz",
+          "date": "2026-11-11T03:15:38Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/7b812645f49c20be9dcd8848d0770b1ee0557eed"
+        },
+        {
+          "sha": "150e96df3089",
+          "message": "Pin the workflow actions, npm and Go to exact versions",
+          "author": "jzbz",
+          "date": "2026-11-11T03:06:36Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/150e96df308990af2a6b6c94f0d0b1e4392291c7"
+        },
+        {
+          "sha": "0ae5a8d31375",
+          "message": "Tighten two aliasing tests and drop the withdrawn batching figures",
+          "author": "jzbz",
+          "date": "2026-11-11T02:58:45Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/0ae5a8d313756470b4efde1bbb005b60188df8b3"
+        },
+        {
+          "sha": "304a1223de8e",
+          "message": "Give the SigHashSingle vectors outputs with non-zero versions",
+          "author": "jzbz",
+          "date": "2026-11-11T02:57:57Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/304a1223de8e616e8e12453fd01f66350d287049"
+        },
+        {
+          "sha": "76c17044c814",
+          "message": "Make signP2PKHInputs all or nothing",
+          "author": "jzbz",
+          "date": "2026-11-11T02:56:29Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/76c17044c8140bfcdabd8dae7ab38eb6d9cde965"
+        },
+        {
+          "sha": "b4cf7cdc6cf8",
+          "message": "Refuse the wrong shapes that still answered or threw untyped",
+          "author": "jzbz",
+          "date": "2026-11-11T02:55:33Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/b4cf7cdc6cf8f5a68aeec26d920ec727d85b8052"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "count": 7,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "228b5f12c496",
+          "message": "docs: list the dex price-source and lightning peer routes",
+          "author": "karamble",
+          "date": "2026-11-26T13:46:13Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/228b5f12c49603d9317bf87d1091bc80c7da98cd"
+        },
+        {
+          "sha": "a673196dc831",
+          "message": "lightning: show peers and reconnect channel peers",
+          "author": "karamble",
+          "date": "2026-11-26T13:44:42Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/a673196dc831b148760636edca5418f06a225759"
+        },
+        {
+          "sha": "7be248fc7d18",
+          "message": "dex: choose the price sources per wallet and keep messari off",
+          "author": "karamble",
+          "date": "2026-11-25T23:10:43Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/7be248fc7d18277ea685c9c6bf15e6b633d90840"
+        },
+        {
+          "sha": "9cd852bf0ba4",
+          "message": "dex: confirm a verified seed backup",
+          "author": "karamble",
+          "date": "2026-11-24T13:24:23Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/9cd852bf0ba40f6da325681d052d37b0240bb9c8"
+        },
+        {
+          "sha": "f91e814bc336",
+          "message": "wallet: show dex swaps compactly",
+          "author": "karamble",
+          "date": "2026-11-24T12:57:06Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/f91e814bc336ca769f4c09d6db853b02288fe526"
+        },
+        {
+          "sha": "d9701a57ec40",
+          "message": "dex: label atomic swaps in the wallet history",
+          "author": "karamble",
+          "date": "2026-11-24T12:49:56Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/d9701a57ec4083a6f49608090528d0c2952a52d2"
+        },
+        {
+          "sha": "b9de77b92b2c",
+          "message": "wallet: show the fee on multi-output sends",
+          "author": "karamble",
+          "date": "2026-11-24T12:38:42Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/b9de77b92b2cdbfa83b84a6fbc69312194bc6554"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr-whitepaper",
+      "count": 2,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "eac33cb68e6b",
+          "message": "Link the online and PDF versions in the README",
+          "author": "jzbz",
+          "date": "2026-11-19T20:44:52Z",
+          "url": "https://github.com/jzbz/dcr-whitepaper/commit/eac33cb68e6baae43cdbfba77ee89d97fe919c1a"
+        },
+        {
+          "sha": "be597963f509",
+          "message": "Add the Decred technical whitepaper",
+          "author": "jzbz",
+          "date": "2026-11-17T06:37:12Z",
+          "url": "https://github.com/jzbz/dcr-whitepaper/commit/be597963f5097c2345b38a35a5cbd9bc949bbe9c"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr-rs",
+      "count": 2,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "683d9a7f9eda",
+          "message": "Release 0.6.3",
+          "author": "jzbz",
+          "date": "2026-11-11T02:51:06Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/683d9a7f9edad0915dfdf758e2bdf9782f1b833b"
+        },
+        {
+          "sha": "5231055451ba",
+          "message": "Refuse hardened account numbers and wipe base58check decodes",
+          "author": "jzbz",
+          "date": "2026-11-11T02:46:49Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/5231055451bafe68d73bb5a7ac908fc244973f30"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr.pw",
+      "count": 1,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "944201a6898f",
+          "message": "Link docs.dcr.pw and restyle the footer after it",
+          "author": "jzbz",
+          "date": "2026-11-18T22:28:57Z",
+          "url": "https://github.com/jzbz/dcr.pw/commit/944201a6898f37eba5f85742a18095f22cc4fb03"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/paper.dcr.pw",
+      "count": 1,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "dbe5558afbb4",
+          "message": "Rebuild against dcr-ts 0.5.0, and act on three reviews",
+          "author": "jzbz",
+          "date": "2026-11-11T05:45:48Z",
+          "url": "https://github.com/jzbz/paper.dcr.pw/commit/dbe5558afbb450e9b27ce82681146dc498c84482"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/decred.zip",
+      "count": 1,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "d63673fa3705",
+          "message": "Add docs.dcr.pw documentation and whitepaper",
+          "author": "jzbz",
+          "date": "2026-11-18T22:14:08Z",
+          "url": "https://github.com/jzbz/decred.zip/commit/d63673fa370533122d95256fd895c58243239d42"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "repo": "jzbz/dcr-rs",
+      "tag": "v0.6.3",
+      "name": "dcr-rs 0.6.3",
+      "prerelease": false,
+      "publishedAt": "2026-11-11T02:57:22Z",
+      "body": "[dcr-rs 0.6.3](https://crates.io/crates/dcr-rs/0.6.3) on crates.io. Key-hygiene fixes and one refusal of an input that was silently misread; no API change, and derived keys, addresses and serializations are byte-identical to 0.6.2 for every input 0.6.2 handled correctly. See [CHANGELOG.md](https://github.com/jzbz/dcr-rs/blob/v0.6.3/CHANGELOG.md).\n\n- HMAC-SHA512 wipes its state on drop. The hashes move to the digest 0.11 family (sha2 0.11, hmac 0.13, ripemd 0.2) with their `zeroize` features on.\n- `ExtPrivKey::account_key` refuses an account number at or above 2^31 with `Error::HardenedIndex`, and `SignRequest::validate` refuses such a package. Such a number used to derive the account 2^31 below it.\n- `Address::decode` wipes its decode buffers, which a `dprv` pasted in place of an address also passes through, and `ExtPrivKey::from_base58` wipes the chain code it decoded.\n\n```toml\n[dependencies]\ndcr-rs = \"0.6\"\n```\n\n## Verifying the published crate\n\n`SHA256SUMS` covers the `.crate` that crates.io serves, and is signed with PGP key `252B 901C 8885 3CF9 F939  2559 2497 38C8 641C 3359`.\n\n```sh\ngpg --verify SHA256SUMS.asc SHA256SUMS\ncurl -sLO https://static.crates.io/crates/dcr-rs/dcr-rs-0.6.3.crate\nsha256sum -c SHA256SUMS\n```\n\nThe `.crate` records the commit it was packaged from (`683d9a7`, this tag) in `.cargo_vcs_info.json`, and `cargo package --locked` at this tag with cargo 1.98.1 reproduces it byte for byte. Other cargo versions may differ in tar metadata while packaging identical file contents.\n\nThis library has **not** been independently audited. See [SECURITY.md](https://github.com/jzbz/dcr-rs/blob/v0.6.3/SECURITY.md).",
+      "url": "https://github.com/jzbz/dcr-rs/releases/tag/v0.6.3"
+    }
+  ],
+  "newRepos": [
+    {
+      "name": "jzbz/dcr-purse",
+      "description": "A Rust implementation of the Decred wallet daemon, built as a drop-in replacement for dcrwallet",
+      "createdAt": "2026-11-19T00:19:39Z",
+      "url": "https://github.com/jzbz/dcr-purse"
+    },
+    {
+      "name": "jzbz/dcr-docs",
+      "description": "Decred docs",
+      "createdAt": "2026-11-18T03:49:02Z",
+      "url": "https://github.com/jzbz/dcr-docs"
+    },
+    {
+      "name": "jzbz/dcr-whitepaper",
+      "description": "A technical specification of the Decred protocol: consensus rules, serialization, script, staking, treasury, voting and the peer-to-peer protocol",
+      "createdAt": "2026-11-17T06:39:03Z",
+      "url": "https://github.com/jzbz/dcr-whitepaper"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "jzbz",
+      "pullRequests": 2,
+      "commits": 114
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 10,
+      "commits": 0
+    },
+    {
+      "login": "karamble",
+      "pullRequests": 0,
+      "commits": 7
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "DicksonWu654",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "alvin-ramsammy",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "woniush",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

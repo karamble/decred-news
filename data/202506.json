@@ -1,0 +1,291 @@
+{
+  "month": "2025-06",
+  "from": "2025-06-01",
+  "to": "2025-06-30",
+  "harvestedAt": "2026-12-26T03:13:19Z",
+  "chain": {
+    "heightStart": 979542,
+    "heightEnd": 988201,
+    "blocks": 8660,
+    "transactions": 165345,
+    "ticketsBought": 43604,
+    "votes": 43164,
+    "revocations": 421,
+    "issuedDcr": 55045.74,
+    "supplyEndDcr": 16945081.50379713,
+    "feesDcr": 78.97,
+    "ticketPriceStartDcr": 225.82556203,
+    "ticketPriceEndDcr": 247.18105216,
+    "ticketPriceMinDcr": 229.68184999,
+    "ticketPriceMaxDcr": 271.06719903,
+    "ticketPoolStart": 40679,
+    "ticketPoolEnd": 41086,
+    "difficultyChangePct": 10.9
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 982656,
+      "date": "2025-06-11",
+      "amountDcr": 6409.5,
+      "txid": "52d36455668854b743c7795d0081533e12636aab343e0b7cd859a7032a82bb20",
+      "url": "https://data.dcr.pw/tx/52d36455668854b743c7795d0081533e12636aab343e0b7cd859a7032a82bb20"
+    }
+  ],
+  "proposals": [],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 702,
+      "title": "brclient: reduce frequency of RMQ length check",
+      "author": "miki-totefu",
+      "mergedAt": "2025-06-11T13:27:19Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/702"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 701,
+      "title": "rtdt: first version",
+      "author": "miki-totefu",
+      "mergedAt": "2025-06-11T13:46:15Z",
+      "body": "supports voice chats",
+      "url": "https://github.com/companyzero/bisonrelay/pull/701"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3490,
+      "title": "multi: Update outdated IBD refs to inital chain sync.",
+      "author": "davecgh",
+      "mergedAt": "2025-06-03T20:22:56Z",
+      "body": "Historically, initial block download consisted of downloading all blocks one-by-one in a linear fashion and only storing them once they had been fully verified, so the terminology of initial block download accurately described the process.\n\nHowever, the logic related to initial chain syncing was changed long ago to a much more efficient and robust approach based on downloading the headers first and then using those to guide the sync process.\n\nThis updates the remaining references in the code to more accurately refer to the initial chain sync process/mode accordingly.\n\nThe following is an overv...",
+      "url": "https://github.com/decred/dcrd/pull/3490"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3491,
+      "title": "multi: Misc error simplification and cleanup.",
+      "author": "davecgh",
+      "mergedAt": "2025-06-12T23:50:59Z",
+      "body": "This does some basic error-related housekeeping to simplify all print-related formatting as follows:\n\n- Use the error directly as opposed to unnecessarily manually invoking the `Error` method\n- Avoid unneeded formatting directives when the output only consists of the error itself\n- Use const strings when matching on fixed error strings\n- Wrap errors when using `fmt.Errorf`",
+      "url": "https://github.com/decred/dcrd/pull/3491"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3492,
+      "title": "blockchain: Consolidate not in main chain err fmt.",
+      "author": "davecgh",
+      "mergedAt": "2025-06-13T16:04:49Z",
+      "body": "This consolidates the error formatting logic for the various cases when a block that is not in the main chain is requested either by height or hash.\n\nRather than having a single generic error string that represents the various cases and repeatedly formatting the errors at each call site, this introduces two individual errors of the appropriate types and moves the error formatting onto the types.\n\nIt also updates the tests to remove `isNotInMainChainErr` which is a holdover that is no longer needed due to previous changes, as well as to ensure the new formatted error strings are the expected ou...",
+      "url": "https://github.com/decred/dcrd/pull/3492"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3493,
+      "title": "blockchain: Correct process test comment.",
+      "author": "davecgh",
+      "mergedAt": "2025-06-13T16:10:27Z",
+      "body": "This was incorrectly changed by the `godoc` reformat for the updated requirements of Go 1.19.",
+      "url": "https://github.com/decred/dcrd/pull/3493"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 2017,
+      "title": "fix: add unconfirmed tspend and tadds on `/treasury` page",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-06-06T00:29:22Z",
+      "body": "This PR fixes a 4-year-long TODO to list unconfirmed tspends and tadds(rare) on the `/treasury` page.\n\n![Screenshot 2025-06-06 at 12 53 41 AM](https://github.com/user-attachments/assets/ff30ffcd-4615-48b9-ad08-b6f29609f2c1)",
+      "url": "https://github.com/decred/dcrdata/pull/2017"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3291,
+      "title": "mm: Display profit for each run and total profit on mmarchives page",
+      "author": "martonp",
+      "mergedAt": "2025-06-06T03:46:54Z",
+      "body": "<img width=\"1353\" alt=\"Screenshot 2025-06-03 at 2 49 18 PM\" src=\"https://github.com/user-attachments/assets/9e7c9336-bba5-4ae5-8f59-27d5c8019f8b\" />",
+      "url": "https://github.com/decred/dcrdex/pull/3291"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3289,
+      "title": "multi: bump app version(s)",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-06-09T04:41:12Z",
+      "body": "According to the note for maintainers in client/app/version.go and similar files:\n\n> // - Update the Version variable below on the master branch to the next\n\t//   expected version while retaining a pre-release of 'pre'\n\nThis PR updates app versions to the next expected version of `1.0.4` with a `-pre` suffix.\n\nCloses https://github.com/decred/dcrdex/issues/3288",
+      "url": "https://github.com/decred/dcrdex/pull/3289"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3292,
+      "title": "chore: make function comment match function names",
+      "author": "coderwander",
+      "mergedAt": "2025-06-12T04:14:10Z",
+      "body": "make function comment match function names",
+      "url": "https://github.com/decred/dcrdex/pull/3292"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3293,
+      "title": "refactor: use maps.Copy for cleaner map handling",
+      "author": "one230six",
+      "mergedAt": "2025-06-13T04:47:19Z",
+      "body": "Optimize code using a more modern writing style.",
+      "url": "https://github.com/decred/dcrdex/pull/3293"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3259,
+      "title": "server/{db,auth}: add a dedicated table for tracking reputation effects",
+      "author": "buck54321",
+      "mergedAt": "2025-06-16T02:31:12Z",
+      "body": "Loading reputation history from the orders and matches tables used some gnarly queries that were getting incredibly slow as the table sizes grew. This was causing extremely long connect times that often timed out when the server connection flapped and everybody tried to connect at once. This PR adds a dedicated table for reputation effects that stays pruned, and a rolling upgrade process.",
+      "url": "https://github.com/decred/dcrdex/pull/3259"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3286,
+      "title": "multi: show upgrade banner if newer version is available on GitHub",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-06-24T06:02:18Z",
+      "body": "https://github.com/user-attachments/assets/7a077e62-6a2b-4744-99d2-d3e9beb6532a\n\nhttps://github.com/user-attachments/assets/ecdaa6fc-99e0-436f-91ad-a11756af3eb7\n\nThe banner stays until the user upgrades.\n\nPS: The wording was changed to direct users to the bison wallet; this is just a visual representation of the banner.\n\nCloses #3191",
+      "url": "https://github.com/decred/dcrdex/pull/3286"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3296,
+      "title": "testing: Fix pgonline server test.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-06-24T06:02:50Z",
+      "url": "https://github.com/decred/dcrdex/pull/3296"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3269,
+      "title": "multi: Keep trying init with the same secret.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-06-24T09:53:09Z",
+      "body": "There was a problem reported with an init was sent twice. This was due to a nonce issue. This pr ignores that and attempts to prevent a second init being sent regardless. ~It currently doesn't work because I'm unsure how to get the txid of the swap and server wants that. I think @martonp said something about this being possible before, by examining the data from tx history, but unsure. Or we could just fail, which seems like a waste. Or change the server logic.~",
+      "url": "https://github.com/decred/dcrdex/pull/3269"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3299,
+      "title": "libxc: VWAP overflow fix",
+      "author": "martonp",
+      "mergedAt": "2025-06-27T04:30:10Z",
+      "body": "The VWAP calculation was multiplying uint64 rates and quantities to keep track of a weighted total. This could result in a uint64 overflow. The calculation is updated to use `big.Int` instead.",
+      "url": "https://github.com/decred/dcrdex/pull/3299"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2492,
+      "title": "Fix acronym in log message",
+      "author": "jrick",
+      "mergedAt": "2025-06-03T16:42:33Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2492"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2494,
+      "title": "Prevent VSP fee rate overpayment",
+      "author": "jrick",
+      "mergedAt": "2025-06-20T16:17:51Z",
+      "body": "When an extra output is required to be created to pay the VSP during UTXO\ncontention, the estimated fee tx size included an unnecessary change output\nand a buffer of 2x the estimated network fee.  However, this would create\nchange outputs small enough to be considered dust, causing the additional\nvalue to be rolled into the network transaction fee instead, causing a roughly\n3x network fee overpayment for these VSP fee transactions.\n\nFix this by removing the unnecessary change output from the size calculation\nand do not add more than 1x the estimated network fee for the 1:1 VSP fee\ntransaction.",
+      "url": "https://github.com/decred/dcrwallet/pull/2494"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2495,
+      "title": "chore: fix some function names",
+      "author": "chengehe",
+      "mergedAt": "2025-06-23T13:08:01Z",
+      "body": "fix some function names in comment to match the real name.",
+      "url": "https://github.com/decred/dcrwallet/pull/2495"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "karamble/braibot",
+      "count": 2,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "ce58e931ca74",
+          "message": "fix exchange rates caching for BTC and DCR",
+          "author": "karamble",
+          "date": "2025-06-18T11:19:13Z",
+          "url": "https://github.com/karamble/braibot/commit/ce58e931ca74be9cd0317566ba847fe7de02eb81"
+        },
+        {
+          "sha": "2eea990819e5",
+          "message": "fix text2video command context handling",
+          "author": "karamble",
+          "date": "2025-06-18T10:59:49Z",
+          "url": "https://github.com/karamble/braibot/commit/2eea990819e52d3c1d397262d76b4c41e23e6d42"
+        }
+      ]
+    }
+  ],
+  "releases": [],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "davecgh",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "karamble",
+      "pullRequests": 0,
+      "commits": 2
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "miki-totefu",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "chengehe",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "coderwander",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "one230six",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

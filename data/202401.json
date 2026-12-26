@@ -1,0 +1,1102 @@
+{
+  "month": "2024-01",
+  "from": "2024-01-01",
+  "to": "2024-01-31",
+  "harvestedAt": "2026-12-26T03:11:59Z",
+  "chain": {
+    "heightStart": 830621,
+    "heightEnd": 839545,
+    "blocks": 8925,
+    "transactions": 163100,
+    "ticketsBought": 44905,
+    "votes": 44410,
+    "revocations": 536,
+    "issuedDcr": 72032.12,
+    "supplyEndDcr": 15887156.70537548,
+    "feesDcr": 71.92,
+    "ticketPriceStartDcr": 240.60206072,
+    "ticketPriceEndDcr": 229.11371684,
+    "ticketPriceMinDcr": 188.02289472,
+    "ticketPriceMaxDcr": 272.87609703,
+    "ticketPoolStart": 40970,
+    "ticketPoolEnd": 40624,
+    "difficultyChangePct": -0.7
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 836640,
+      "date": "2024-01-21",
+      "amountDcr": 8177,
+      "txid": "d310ad4c1e3695ab29ac0e7f034bc74b84994cb4443043de5f7993678ada0b95",
+      "url": "https://data.dcr.pw/tx/d310ad4c1e3695ab29ac0e7f034bc74b84994cb4443043de5f7993678ada0b95"
+    }
+  ],
+  "proposals": [],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 394,
+      "title": "add rescanwallet and listtransactions (cli and gui)",
+      "author": "miki-totefu",
+      "mergedAt": "2024-01-04T11:07:44Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/394"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 395,
+      "title": "clients: add receive receipts for posts and comments",
+      "author": "miki-totefu",
+      "mergedAt": "2024-01-04T14:22:32Z",
+      "body": "the subscriber sends to the relayer when they have received the post",
+      "url": "https://github.com/companyzero/bisonrelay/pull/395"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 396,
+      "title": "Bump dcrlnd to v0.5.0",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-04T17:42:55Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/396"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 398,
+      "title": "rates: return error if HTTP code is not 200",
+      "author": "dajohi",
+      "mergedAt": "2024-01-06T15:32:41Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/398"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 397,
+      "title": "Bump to v0.1.10",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-08T17:08:27Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/397"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 399,
+      "title": "bruig: fetch rates via onion address if proxy is set",
+      "author": "dajohi",
+      "mergedAt": "2024-01-08T17:09:15Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/399"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 400,
+      "title": "bruig: Fix Android Generate Invite",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-09T14:38:00Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/400"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 405,
+      "title": "bruig: Fix mobile issues with long press context menu",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-10T12:19:06Z",
+      "body": "This removes the long press context menu on mobile and has the same functionality as the tap/short press.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/405"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 406,
+      "title": "bruig: Various Improvements",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-10T12:20:02Z",
+      "body": "- Remove Extraneous \"Bison Relay\" in the title bar for screens\n- Fix Manage GC screen for small screens\n- Fix issue with Manage Content Screen crashing on load",
+      "url": "https://github.com/companyzero/bisonrelay/pull/406"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 408,
+      "title": "multi: use Go atomic types",
+      "author": "dajohi",
+      "mergedAt": "2024-01-12T19:04:51Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/408"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 409,
+      "title": "clientrpc: expose completed downloads stream",
+      "author": "miki-totefu",
+      "mergedAt": "2024-01-15T13:06:53Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/409"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 410,
+      "title": "clientdb: fix post list",
+      "author": "miki-totefu",
+      "mergedAt": "2024-01-16T12:15:54Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/410"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 411,
+      "title": "bruig: Add android permissions to all to turn off optimize battery",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-16T12:16:25Z",
+      "body": "From testing we've seen that a non-optimized (unrestricted) battery on Android is an improvement for receiving messages for longer periods.  This is especially important since we have no plans to implement Firebase Cloud Messaging (FCM) in BR.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/411"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 412,
+      "title": "multi: parametrize max msg size",
+      "author": "miki-totefu",
+      "mergedAt": "2024-01-16T17:17:43Z",
+      "body": "the prop will become required after two versions",
+      "url": "https://github.com/companyzero/bisonrelay/pull/412"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 413,
+      "title": " v0.1.10 release notes and manifests",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-17T15:49:24Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/413"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 414,
+      "title": "minor typo corrections",
+      "author": "artikozel",
+      "mergedAt": "2024-01-19T12:43:06Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/414"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 431,
+      "title": "build: bump dcrlnd dep to bring in dcrwallet updates",
+      "author": "dajohi",
+      "mergedAt": "2024-01-24T15:34:19Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/431"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 432,
+      "title": "rates: add api.decred.org, remove mexc.",
+      "author": "dajohi",
+      "mergedAt": "2024-01-24T17:22:36Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/432"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 434,
+      "title": "bruig: Fix share file path button",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-26T14:34:37Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/434"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 435,
+      "title": "brclient: add /reload to reload the configuration.",
+      "author": "dajohi",
+      "mergedAt": "2024-01-29T13:40:18Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/435"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 433,
+      "title": "brclient: update key bindings",
+      "author": "dajohi",
+      "mergedAt": "2024-01-29T17:43:12Z",
+      "body": "Ctrl+W closes the active window.\nCtrl+PgUp/PgDn moves among windows.\n\nPages:\nEnter selects the highlighted entry.\nTab/Shift+Tab move among form fields.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/433"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 436,
+      "title": "build: Update to latest actions and linter.",
+      "author": "dajohi",
+      "mergedAt": "2024-01-30T16:46:26Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/436"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 437,
+      "title": "bruig; Notifications for desktop and mobile",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-31T13:56:40Z",
+      "body": "This adds basic notifications for both linux and mobile implementations of bruig.  macOS should work, but is mostly untested at this point.  I don't believe notifications are possible with windows versions. \n\nThere is currently one toggle that controls all notifications in the settings.  In the future, we'll probably want to add more fine-tuned controls of notifications as well as per room/post controls.  \n\nThis PR also includes adaptive icon updates for mobile which also has a working notification icon.\n\nClose #372 \nClose #371",
+      "url": "https://github.com/companyzero/bisonrelay/pull/437"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 438,
+      "title": "bruig: Make Chat the initialRoute for overview",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-31T13:57:19Z",
+      "body": "Close #422",
+      "url": "https://github.com/companyzero/bisonrelay/pull/438"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 428,
+      "title": "bruig: Fix incorrect password on Android",
+      "author": "alexlyp",
+      "mergedAt": "2024-01-31T17:54:05Z",
+      "body": "Also fix a spacing issue on the mobile unlock screen and only do battery optimization on Android.\n\nClose #404",
+      "url": "https://github.com/companyzero/bisonrelay/pull/428"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 355,
+      "title": "Improve auto closing open dropdowns",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-03T05:50:47Z",
+      "body": "Closes #231",
+      "url": "https://github.com/crypto-power/cryptopower/pull/355"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 354,
+      "title": "Update logic filter on trade history page",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-01-03T05:52:43Z",
+      "body": "Resolve #341",
+      "url": "https://github.com/crypto-power/cryptopower/pull/354"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 368,
+      "title": "Fix error of not being able to open log file",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-01-08T03:45:06Z",
+      "body": "Resolve #359",
+      "url": "https://github.com/crypto-power/cryptopower/pull/368"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 364,
+      "title": "Update layout wallet main page, update logic segmented control and logic scroll loading",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-01-08T03:45:46Z",
+      "body": "Resolve #356",
+      "url": "https://github.com/crypto-power/cryptopower/pull/364"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 369,
+      "title": "Sync: Release write mutex on sync data.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-01-08T10:07:47Z",
+      "body": "May close #357 @JustinBeBoy can you try this out",
+      "url": "https://github.com/crypto-power/cryptopower/pull/369"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 349,
+      "title": "Add DEX support for Cryptopower btc wallet",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-08T18:03:43Z",
+      "body": "Closes #337\n\nEDIT: This PR uses `github.com/ukane-philemon/dcrdex/add-custom-wallet-constructor`  as a temp replacement of `decred/dcrdex`",
+      "url": "https://github.com/crypto-power/cryptopower/pull/349"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 374,
+      "title": "Show other asset's transactions on the overview page",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-15T00:23:51Z",
+      "body": "Closes #365",
+      "url": "https://github.com/crypto-power/cryptopower/pull/374"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 385,
+      "title": "Fix app crash when start dex client",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-15T01:15:18Z",
+      "body": "Closes #377",
+      "url": "https://github.com/crypto-power/cryptopower/pull/385"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 387,
+      "title": "Re-translate `HomePage` nav items `OnNavigatedTo`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-15T01:20:19Z",
+      "body": "Closes #386\n\nI think we should follow this pattern (some pages do this already) where an `initPageItems` initializes all dropdowns/segment controls/nav items that use a translated string to ensure the correct translation is displayed.",
+      "url": "https://github.com/crypto-power/cryptopower/pull/387"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 388,
+      "title": "Fix wallet tx sort",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-15T02:09:15Z",
+      "body": "Closes #371 \n\n- Fix wallet tx sort for btc and ltc\n- Fix wallet tx sort on the transactions page",
+      "url": "https://github.com/crypto-power/cryptopower/pull/388"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 384,
+      "title": "Fix panic when creating a new wallet dir",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-15T02:09:39Z",
+      "body": "Closes #381",
+      "url": "https://github.com/crypto-power/cryptopower/pull/384"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 392,
+      "title": "Reduce top inset for segmented controls and light refactor",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-15T02:45:56Z",
+      "body": "As requested by @itswisdomagain.\n\n- Reduced top inset for segmented controls \n- Reduce the top inset for the overview page to ensure a uniform top inset for all main pages\n- Make the whole onboarding page scrollable\n\nBefore:\n<img width=\"802\" alt=\"Master - page with segmented control\" src=\"https://github.com/crypto-power/cryptopower/assets/57448127/3e0c5609-19cf-4807-95b4-0592f6e87d24\">\n\nAfter:\n\n<img width=\"1026\" alt=\"Page with segmented control in this PR\" src=\"https://github.com/crypto-power/cryptopower/assets/57448127/d0d21c30-101a-4fdf-8c87-c4a2e7e445c0\">\n\nPages on master with similar top i...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/392"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 389,
+      "title": "Change display in TradePage.HandleUserInteraction only when the nav tab changes",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-15T03:04:34Z",
+      "body": "This diff prevents the master `TradePage` from overriding the current page in `HandleUserInteractions`. \n\nCloses #234",
+      "url": "https://github.com/crypto-power/cryptopower/pull/389"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 399,
+      "title": "Add button to delete testnet dex data on the settings view",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-15T20:52:51Z",
+      "body": "As requested by @itswisdomagain",
+      "url": "https://github.com/crypto-power/cryptopower/pull/399"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 390,
+      "title": "fix bugs and improve code",
+      "author": "dreacot",
+      "mergedAt": "2024-01-16T05:13:04Z",
+      "body": "- [x] add appicon.png (used to generate icons while building for android/ios)\n- [x] Fixed a bug where the CEX welcome page was always showing \n- [x] Fixed a crash that occurred when clicking on proposals from the overview page (closes #375)\n- [x] Allow users to starts sync when they see the error message that states page is unavailable until sync has started, and also show the sync progress on the pages after it is started (reported in #367 )\n- [x] Allow users create a wallet from the CEX page when overlay when it says multiple wallet types are required\n- [x] Add more help channels to the help...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/390"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 400,
+      "title": "Disable max btn on create order page",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-16T05:17:37Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/400"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 383,
+      "title": "Fix buggy `wallet.SetSpecificPeer` for dcr and btc and refactor `asset.loadChainService()`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-16T05:24:12Z",
+      "body": "Closes #382",
+      "url": "https://github.com/crypto-power/cryptopower/pull/383"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 391,
+      "title": "Add dex support for Cryptopwer LTC wallet",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-16T05:29:08Z",
+      "body": "Closes #338",
+      "url": "https://github.com/crypto-power/cryptopower/pull/391"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 401,
+      "title": "fix bug where cex page wasn't opening by default on mobile",
+      "author": "dreacot",
+      "mergedAt": "2024-01-17T05:02:46Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/401"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 406,
+      "title": "Add export feature on Cryptpower Desktop",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-17T07:13:23Z",
+      "body": "closes #40 \n\nThe UI looks different from Figma as this is a desktop-only feature.\n\nUI:\n<img width=\"504\" alt=\"Screenshot 2024-01-17 at 7 55 06 AM\" src=\"https://github.com/crypto-power/cryptopower/assets/57448127/f383abd4-a213-446b-bf90-a4de427aed87\">\n<img width=\"462\" alt=\"Screenshot 2024-01-17 at 7 55 18 AM\" src=\"https://github.com/crypto-power/cryptopower/assets/57448127/2a56c74c-98bc-4f89-8c6e-fb50cf42bb2f\">",
+      "url": "https://github.com/crypto-power/cryptopower/pull/406"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 397,
+      "title": "Add wallet sync info into Overview page",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-01-17T15:45:32Z",
+      "body": "Resolve #376 \n\n**Screenshot**\n\n![image](https://github.com/crypto-power/cryptopower/assets/19331824/bec429f6-ac37-4003-aa88-8bb76d4a2243)",
+      "url": "https://github.com/crypto-power/cryptopower/pull/397"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 353,
+      "title": "multi: Add DEX trading functionality",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-17T23:53:43Z",
+      "body": "This PR adds DEX trading functionality to Cryptopower.\n\nBuilds on: #349 \nCloses #220\n\nNote to reviewers:\n1.  I'm putting this out for early review so we can get things rolling. DEX trade functionality works as I have completed one myself.\n2. My BTC wallet refused to sync properly after my last trade, so I can't drop a live flow of DEX trading. \n\nhttps://github.com/crypto-power/cryptopower/assets/57448127/d51cdec2-f2d2-46f6-9921-32d38b48690e\n\nTo test trading: You'll need to set up a dexc instance and fund with BTC or DCR then you can open a limit order via dexc and then create an order on Crypt...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/353"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 411,
+      "title": "fix duplicate listener registration in overview and wallet info pages",
+      "author": "itswisdomagain",
+      "mergedAt": "2024-01-18T00:58:33Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/411"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 403,
+      "title": "Handle locked coins properly",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-18T01:00:35Z",
+      "body": "As requested by @itswisdomagain.\n \n- Prevent dcr wallets from returning locked unspent utoxs in `wallet.UnspentOutputs`\n- Display the correct locked, immature and spendable amounts on the wallet account page\n\nUI\n\n<img width=\"664\" alt=\"Screenshot 2024-01-17 at 4 33 04 AM\" src=\"https://github.com/crypto-power/cryptopower/assets/57448127/46a5de47-4df4-458c-9955-03dfcf6d6a7d\">\n\n<img width=\"620\" alt=\"Screenshot 2024-01-17 at 4 32 44 AM\" src=\"https://github.com/crypto-power/cryptopower/assets/57448127/17904d3a-91a2-4850-868c-fd59243ae59b\">",
+      "url": "https://github.com/crypto-power/cryptopower/pull/403"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 413,
+      "title": "prevent access to send and receive page content when syncing",
+      "author": "dreacot",
+      "mergedAt": "2024-01-18T03:29:33Z",
+      "body": "- [x] prevent access to send and receive page content when syncing (closes https://github.com/crypto-power/cryptopower/issues/404)\n- [x] increase width of single wallet main page\n- [x] fix license page and about page view on mobile\n- [x] fix overlay of cex page not showing on mobile (closes https://github.com/crypto-power/cryptopower/issues/409)\n- [x] Enable auto sync for newly created wallets",
+      "url": "https://github.com/crypto-power/cryptopower/pull/413"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 412,
+      "title": "avoid network calls to fetch exchange rate in UI thread",
+      "author": "itswisdomagain",
+      "mergedAt": "2024-01-18T03:40:34Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/412"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 416,
+      "title": "disable dcrdex on mainnet",
+      "author": "dreacot",
+      "mergedAt": "2024-01-19T16:07:12Z",
+      "body": "closes https://github.com/crypto-power/cryptopower/issues/410\n\n<img width=\"802\" alt=\"Screenshot 2024-01-18 at 5 20 11 AM\" src=\"https://github.com/crypto-power/cryptopower/assets/25265396/dbe309f1-a19a-4ada-916f-b867a62212a5\">",
+      "url": "https://github.com/crypto-power/cryptopower/pull/416"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 418,
+      "title": "Add auto hide softkeyboard for mobile",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-01-19T16:30:27Z",
+      "body": "Resolve #398 \n\nThis PR add function listen for user touch events and determine the position relative to the editor. If position outside the editor, will close the keyboard",
+      "url": "https://github.com/crypto-power/cryptopower/pull/418"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 417,
+      "title": "btc&dcr: Fix dex wallet issues",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-19T20:42:24Z",
+      "body": "As requested by @itswisdomagain\n\n- https://github.com/crypto-power/cryptopower/commit/44e8262847f0d7fce8a7932733cc9560d469db19: Use Decred network backend for `PublishTransaction`.\n- https://github.com/crypto-power/cryptopower/commit/7f0493c692cb3ffe5d3b8ed9d8589726d1de9b19: temp fix for chainService.Peers() stalling when attempting login with a btc wallet that isn't connected to any peers",
+      "url": "https://github.com/crypto-power/cryptopower/pull/417"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 422,
+      "title": "Remove manual dex wallet unlock during bond posting",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-20T03:47:02Z",
+      "body": "This PR removes password requests for an existing dex wallet and adds support for dex wallet pass updates.",
+      "url": "https://github.com/crypto-power/cryptopower/pull/422"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 427,
+      "title": "don't init dex on mainnet and mobile, hide dex tab on mobile",
+      "author": "itswisdomagain",
+      "mergedAt": "2024-01-21T00:27:11Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/427"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 423,
+      "title": "Display executed orders with active matches as open orders",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-21T04:48:08Z",
+      "body": "As requested by @itswisdomagain",
+      "url": "https://github.com/crypto-power/cryptopower/pull/423"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 430,
+      "title": "decouple AssetsManager from dex wallet constructors",
+      "author": "itswisdomagain",
+      "mergedAt": "2024-01-24T11:54:06Z",
+      "body": "#419 should go in before this.",
+      "url": "https://github.com/crypto-power/cryptopower/pull/430"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 426,
+      "title": "multi: implement in-app network type switch",
+      "author": "itswisdomagain",
+      "mergedAt": "2024-01-24T12:30:38Z",
+      "body": "- Add network type switch to settings page\n- Replace --network config arg with network type settings value, default to mainnet\n- Show network switch button in start page if current network has no wallets\n- Implement switchToTestnetBtn click handler in DEXPage",
+      "url": "https://github.com/crypto-power/cryptopower/pull/426"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 415,
+      "title": "Login dex if user has active trades or expired bonds",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-26T10:48:46Z",
+      "body": "As requested by @itswisdomagain \n\n- Unlock dexc for active trade on app start.\n- Ensure wallets in active orders are synced or syncing.\n\nUI: For bond only unlock.\n<img width=\"425\" alt=\"Screenshot 2024-01-18 at 4 58 42 AM\" src=\"https://github.com/crypto-power/cryptopower/assets/57448127/e33f45d6-4a9e-44f4-8f24-6dba37dcbbfd\">",
+      "url": "https://github.com/crypto-power/cryptopower/pull/415"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 429,
+      "title": "Add editor menu when double-click on Editor and fix some bugs",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-01-28T06:15:46Z",
+      "body": "Resolve #396\nResolve #370 \n\nThis PR :\n1. Add option menu for editor like copy, paste\n2. Fix suggestion of editor in restore seed page wrong position\n3. Add logic for back button on android device\n\nScreenshot\n\n![image](https://github.com/crypto-power/cryptopower/assets/19331824/27d35cbe-3134-4332-89d8-264ec4fd6a74)",
+      "url": "https://github.com/crypto-power/cryptopower/pull/429"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 433,
+      "title": "Allow sending to multiple recipients and fix some bugs",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-01-29T09:51:44Z",
+      "body": "Resolve #380 \nResolve #407 \nResolve #42",
+      "url": "https://github.com/crypto-power/cryptopower/pull/433"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 436,
+      "title": "DEX fixes",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-29T13:17:30Z",
+      "body": "- Prevent manual bond posting if dex client is maintaining the tier\n- Improve the cancel order button\n- Don't allow cancel for active orders",
+      "url": "https://github.com/crypto-power/cryptopower/pull/436"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 421,
+      "title": "Feature: Add DEX seed backup and restore",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-29T15:31:10Z",
+      "body": "This PR adds DEX seed export and restoration capabilities to Cryptopower.\n\nRestoring an exported DEX with active bond:\n\nhttps://github.com/crypto-power/cryptopower/assets/57448127/f8d7ae8c-067d-4ed7-beed-ee8097eda699",
+      "url": "https://github.com/crypto-power/cryptopower/pull/421"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 439,
+      "title": "fix total usd balance not reloading",
+      "author": "dreacot",
+      "mergedAt": "2024-01-29T22:52:25Z",
+      "body": "closes #363 \n\n- fix crash when pressing enter on the seed input\n- fix total usd balance not reloading",
+      "url": "https://github.com/crypto-power/cryptopower/pull/439"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 440,
+      "title": "change to version 1.1.0",
+      "author": "dreacot",
+      "mergedAt": "2024-01-29T22:59:34Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/440"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 441,
+      "title": "Return early if there are no active trades or expired bonds",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-30T00:20:50Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/441"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3215,
+      "title": "docker: Update image to golang:1.21.6-alpine3.19.",
+      "author": "davecgh",
+      "mergedAt": "2024-01-10T14:39:57Z",
+      "body": "This updates the docker image to golang:1.21.6-alpine3.19.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.21.6-alpine3.19\n1.21.6-alpine3.19: Pulling from library/golang\n...\nDigest: sha256:fd78f2fb1e49bcf343079bbbb851c936a18fc694df993cbddaa24ace0cc724c5\n...\n```",
+      "url": "https://github.com/decred/dcrd/pull/3215"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 1984,
+      "title": "docs: Add /treasury/balance endpoint to README.md",
+      "author": "jholdstock",
+      "mergedAt": "2024-01-24T01:06:31Z",
+      "body": "The treasury info endpoint was not added to the README when it was added to the API (#1894). Including it now so it becomes Google-able and CTRL+F-able.",
+      "url": "https://github.com/decred/dcrdata/pull/1984"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 1975,
+      "title": "views/home: Use ThreeSigFigs to display difficulty on homepage",
+      "author": "matthawkins90",
+      "mergedAt": "2024-01-24T04:47:05Z",
+      "body": "This is a quick fix for displaying the difficulty on the homepage. I just changed it to show the raw value instead of being divided by 1e6 and showing a \"Mil\" value.\n\nI thought about trying to do something complicated and make a scaling value that switched formats if it became longer than 1e6, but I don't think it's worth the time investment it would take me.",
+      "url": "https://github.com/decred/dcrdata/pull/1975"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2652,
+      "title": "harness/btc: Enable deprecated dbd database.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-01-02T22:38:41Z",
+      "body": "closes #2651",
+      "url": "https://github.com/decred/dcrdex/pull/2652"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2602,
+      "title": "mesh: implement toy mesh network",
+      "author": "buck54321",
+      "mergedAt": "2024-01-04T19:04:21Z",
+      "body": "Required viewing: https://youtu.be/uZRTLpXXlds (up to 2:41)\n\n### Tatanka Mesh\n\nThis is the first PR for the mesh network as proposed in https://proposals.decred.org/record/4d2324b. Due to dynamic circumstances, there are a couple of notable deviations from the proposal, the most important of which is that the server itself no longer has any active role in maintaining an order book. The high-level description provided in **tatanka/spec** provides the justification for any deviations.\n\nThe Tatanka Mesh (the mesh) has 3 primary roles. The mesh 1) maintains reputation data for clients, 2) handles ...",
+      "url": "https://github.com/decred/dcrdex/pull/2602"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2607,
+      "title": "dcr: work around ticket purchase bug",
+      "author": "buck54321",
+      "mergedAt": "2024-01-05T11:28:38Z",
+      "body": "Implement a ticket queue to work around a known bug where fewer tickets than requested are purchased without error.\n\nShow number of queued tickets on front end.\n\nCloses #2496",
+      "url": "https://github.com/decred/dcrdex/pull/2607"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2642,
+      "title": "core: Fix nil bookie panic in `core.Book(...)`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-06T15:26:49Z",
+      "body": "To reproduce, just call the `core.Book` method for any market.\n\nI already discarded the original log, but this is from Cryptopower:\n```\npanic: runtime error: invalid memory address or nil pointer dereference\n[signal SIGSEGV: segmentation violation code=0x1 addr=0x0 pc=0x1058897]\n\ngoroutine 3038 [running]:\ndecred.org/dcrdex/client/core.(*bookie).translateBookSide(0x0, {0xc009ffa160, 0x3, 0x7?})\n        /home/joe/go/pkg/mod/github.com/ukane-philemon/dcrdex@v0.0.0-20240104133235-beacdac7d43d/client/core/bookie.go:589 +0x77\ndecred.org/dcrdex/client/core.(*Core).Book(0xc0037fe000, {0xc0051de020?, 0...",
+      "url": "https://github.com/decred/dcrdex/pull/2642"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2629,
+      "title": "polygon: switch to native usdc on polygon",
+      "author": "buck54321",
+      "mergedAt": "2024-01-11T11:56:39Z",
+      "body": "[Circle now issues USDC on Polygon on a native contract](https://www.circle.com/blog/native-usdc-now-available-on-polygon-pos) instead of using a bridge. They are recommending that everyone switch to the native token. Coinbase already only supports withdraws of the native token.\n\nDevs: If you have bridged USDC in your mainnet walletpair or getgas/deploy wallets, you'll need to be on a commit before this one, and send it to yourself.  I know of a couple of methods.\n1. Send it to coinbase, which still accepts deposits of both tokens, and then withdraw, which will be the native token. \n2. You cou...",
+      "url": "https://github.com/decred/dcrdex/pull/2629"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2633,
+      "title": "core: Ensure login in `core.resendPendingRequests`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-11T12:39:55Z",
+      "body": "This PR handles an edge case that causes a match init request to be sent before connecting to the server : See: https://github.com/decred/dcrdex/issues/2617#issuecomment-1858697056\nCloses: #2617",
+      "url": "https://github.com/decred/dcrdex/pull/2633"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2634,
+      "title": "client/{btc,dcr,zec}: Use binary search for maxOrder loop",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-11T12:51:36Z",
+      "body": "Closes #2589",
+      "url": "https://github.com/decred/dcrdex/pull/2634"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2639,
+      "title": "dex/testing: Update walletpair",
+      "author": "martonp",
+      "mergedAt": "2024-01-11T17:10:36Z",
+      "body": "This adds a simnet option to the wallet pair which runs both dex clients on simnet and puts the appdata in a separate folder. Also, both of the dex clients now run an rpc server, and dexcctl scripts for each client are added to the harness-ctl folder.",
+      "url": "https://github.com/decred/dcrdex/pull/2639"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2636,
+      "title": "asset{btc/ltc}: Add custom wallet constructor for BTC and LTC",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-12T11:24:57Z",
+      "body": "This a follow-up of  https://github.com/decred/dcrdex/pull/1227/files#diff-cd95defa7320b76287f90152b40ee5ec5edec59ca9af2eb9579ecda539ece20a which introduced custom wallet constructors.\n\nThese changes are required by the Cryptopower project to provide dex core with a custom built-in wallet.\n\nCloses #2637",
+      "url": "https://github.com/decred/dcrdex/pull/2636"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2657,
+      "title": "asset: fix error log formatting",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-13T10:56:27Z",
+      "url": "https://github.com/decred/dcrdex/pull/2657"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2658,
+      "title": "client: update Dash minimum version to 200000 v20.0.0 breaking changes",
+      "author": "dev-warrior777",
+      "mergedAt": "2024-01-13T11:42:54Z",
+      "body": "Dash upgraded to a hard fork version.https://github.com/dashpay/dash/blob/v20.0.0/doc/release-notes.md\n\nI have tested\n - basic regtest harness: works\n - client/asset/dash_test.go: works",
+      "url": "https://github.com/decred/dcrdex/pull/2658"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2666,
+      "title": "client,app: Transaction History UI",
+      "author": "martonp",
+      "mergedAt": "2024-01-15T13:59:12Z",
+      "body": "This diff adds a UI to the wallets page displaying the transaction history of a wallet.\n\nModifications are also made to the WalletTransaction type. The ID is now a string rather than a []byte. `BalanceDelta int64` is now `Amount uint64` as the sign is obvious from the type of the transaction and negatives are a hassle to deal with. A `Recipient` field for `Send` transactions and a `BondInfo` field for bond related transaction are also added.\n\nThis makes breaking changes to the transaction databases. They must be deleted before testing.\n\n![Screenshot 2024-01-11 at 2 15 28 PM](https://github.com...",
+      "url": "https://github.com/decred/dcrdex/pull/2666"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2664,
+      "title": "dex,client: upgrade harness wallets and versions for spark hardfork",
+      "author": "dev-warrior777",
+      "mergedAt": "2024-01-17T14:07:25Z",
+      "body": "## Firo will hard fork block 819300 for Lelantus Spark.\n\n[Firo v0.14.13.1 Lelantus Spark](https://github.com/firoorg/firo/releases/tag/v0.14.13.1) release",
+      "url": "https://github.com/decred/dcrdex/pull/2664"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2667,
+      "title": "ui: Show relative time only for pokes",
+      "author": "peterzen",
+      "mergedAt": "2024-01-17T15:05:42Z",
+      "body": "Discussed in https://github.com/decred/dcrdex/pull/2624#issuecomment-1840376465\n\n![image](https://github.com/decred/dcrdex/assets/5878500/17e6bc95-2ed6-4a73-bdd2-5bcec332cf64)\n\n![image](https://github.com/decred/dcrdex/assets/5878500/bc1f735c-2498-4260-8f28-b2e3f274794f)",
+      "url": "https://github.com/decred/dcrdex/pull/2667"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2599,
+      "title": "dexc-desktop: Desktop notifications",
+      "author": "peterzen",
+      "mergedAt": "2024-01-17T15:28:27Z",
+      "body": "This PR changes the way desktop notifications are sent when running in WebView.  Instead of the HTML5 Notifications API the `sendDesktopNotification` call is used.  \n\nTested on Firefox, Chrome, Safari, Edge.\n`dexc-desktop` tested on Linux, Windows 10, Windows 11, macOS.\n\n~~macOS solution is implemented in #2631~~\n\nCloses #2576 \n\n### Edit: \n\nA recent update of Edge removed the ability to request notification permission from JS (`Notification.requestPermission`).  The supported way now, apparently, is to have the user grant the permission in the browser settings.\nhttps://answers.microsoft.com/en...",
+      "url": "https://github.com/decred/dcrdex/pull/2599"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2609,
+      "title": "ui: decred privacy ui",
+      "author": "buck54321",
+      "mergedAt": "2024-01-17T17:11:39Z",
+      "body": "Implement core, webserver and ui components of new Decred mixing functionality. Refactor some wallet code to accommodate new simnet (non)mixer, which just sends funds from unmixed to mixed every block. Add `ExtensionModeConfig` fields for disabling staking and mixing through the gui.\n\n![image](https://github.com/decred/dcrdex/assets/6109680/387c5183-c23a-4f9f-bfce-26b35a065b02)\n\n![image](https://github.com/decred/dcrdex/assets/6109680/45eb4920-838c-4e01-85c2-2bdfb0ff0c32)\n\n![image](https://github.com/decred/dcrdex/assets/6109680/55364aac-2ff2-43ac-8080-40987b9e12e7)\n\n![image](https://github.co...",
+      "url": "https://github.com/decred/dcrdex/pull/2609"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2624,
+      "title": "multi: Clickable tx and order links in notes/pokes",
+      "author": "peterzen",
+      "mergedAt": "2024-01-24T17:24:15Z",
+      "body": "Modified the rendering of notification and pokes:\n\n* implemented `formatDetails` related TODO items in `bonds.go`\n* bond related transaction hashes are displayed shortened and are clickable (linking to coin explorers)\n* order hashes link to order details view\n\nThere are a few additional things I think would improve legibility but I wanted to solicit comments on first:\n\n* the below 2 notifications include technical detail that may not be useful and could perhaps be trimmed:\n\n![image](https://github.com/decred/dcrdex/assets/5878500/beef9398-b1bd-48dc-aa83-c0815d1db2b9)\n(As this is not a fatal er...",
+      "url": "https://github.com/decred/dcrdex/pull/2624"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2679,
+      "title": "core: Add `ExpiredBonds` field to `ExchangeAuth`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-29T20:13:49Z",
+      "body": "This PR adds a core method that exposes expired bonds for all connected dex servers.",
+      "url": "https://github.com/decred/dcrdex/pull/2679"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2648,
+      "title": "harness: Disable geth light nodes.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-01-30T14:20:32Z",
+      "body": "I recently updated geth to `1.13.4-stable` and the harness did not work. It seems some config variables were removed, and that the light nodes also do not work, unless I am missing something. This removes the config vars and disables the light nodes for now.",
+      "url": "https://github.com/decred/dcrdex/pull/2648"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2668,
+      "title": "btc&zec: fix error log and remove trailing space in `ltcSPVWallet.SyncedTo`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-31T10:50:55Z",
+      "url": "https://github.com/decred/dcrdex/pull/2668"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2665,
+      "title": "walletpair: fix rpc server cert. parse simnet from args",
+      "author": "buck54321",
+      "mergedAt": "2024-01-31T11:34:41Z",
+      "body": "Follow up to #2639\n\n- Get TLS key/cert in order for rpc server\n- Parse simnet status from command line arguments",
+      "url": "https://github.com/decred/dcrdex/pull/2665"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2670,
+      "title": "bch: use dcrlabs for bchwallet",
+      "author": "buck54321",
+      "mergedAt": "2024-01-31T15:24:45Z",
+      "body": "The gcash/bchwallet repo isn't under active development, and we had a critical pull request waiting. Made a fork at dcrlabs and linked with the already forked dcrlabs/neutrino-bch. Already merged the resync panic fix.",
+      "url": "https://github.com/decred/dcrdex/pull/2670"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2672,
+      "title": "Fix bond wallet panic in core.initializeDEXConnections",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-01-31T15:29:26Z",
+      "body": "Closes #2671",
+      "url": "https://github.com/decred/dcrdex/pull/2672"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 199,
+      "title": "multi: Check invoice receive capacity in milli-atoms",
+      "author": "matheusd",
+      "mergedAt": "2024-01-12T16:59:36Z",
+      "body": "Previously, this was checked only when the invoice was specified for atoms.",
+      "url": "https://github.com/decred/dcrlnd/pull/199"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 202,
+      "title": "build: bump dcrwallet dep to latest release-v1.8",
+      "author": "dajohi",
+      "mergedAt": "2024-01-23T17:58:16Z",
+      "url": "https://github.com/decred/dcrlnd/pull/202"
+    },
+    {
+      "repo": "decred/dcrlnlpd",
+      "number": 14,
+      "title": "build: update dcrlnd dep",
+      "author": "dajohi",
+      "mergedAt": "2024-01-04T15:04:35Z",
+      "url": "https://github.com/decred/dcrlnlpd/pull/14"
+    },
+    {
+      "repo": "decred/dcrlnlpd",
+      "number": 15,
+      "title": "bump dcrlnd dep",
+      "author": "dajohi",
+      "mergedAt": "2024-01-23T18:04:45Z",
+      "url": "https://github.com/decred/dcrlnlpd/pull/15"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2321,
+      "title": "rpc: enable gettickets for rpc+spv",
+      "author": "buck54321",
+      "mergedAt": "2024-01-09T18:24:29Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2321"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2323,
+      "title": "Remove unused fadded parameter from spv rescan method",
+      "author": "jrick",
+      "mergedAt": "2024-01-22T14:17:34Z",
+      "body": "The fadded parameter recorded additional outpoints added to the version 1 cfilters during a rescan, so later blocks would be rescanned with the correct filter set.  Version 2 compact filters only match address scripts, not outpoints, which led this parameter to be effectively unused, and all logic that checked for added entries to never run.  Remove it and clean up the calling code.\n\nNo functional change intended.\n\nSpotted by @dajohi",
+      "url": "https://github.com/decred/dcrwallet/pull/2323"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2324,
+      "title": "Request more p2p addrs after peer checks",
+      "author": "jrick",
+      "mergedAt": "2024-01-23T14:31:49Z",
+      "body": "If the height or required services is deemed insufficient after the connection handshake, do not request more addresses right away, waiting for its response before killing the TCP connection.  This stops ConnectOutbound from returning early with error while the TCP connection is still active, and causing the SPV syncer to begin connecting to more remote peers.  While the SPV syncer remains limited to 8 total outbound managed peers, the total count of TCP connections can easily exceed this, and has been observed to max out the circuit limit on Tor proxies.",
+      "url": "https://github.com/decred/dcrwallet/pull/2324"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2325,
+      "title": "Do not send reject messages for bad services",
+      "author": "jrick",
+      "mergedAt": "2024-01-23T14:44:32Z",
+      "body": "The reject message is deprecated, and has also been removed from the most recent protocol version entirely.\n\nAlthough the reject could be sent after a check of the negotiated pver, there's no value to sending a reject to a peer for bad advertised services. No message was ever rejected from being received by the remote peer.",
+      "url": "https://github.com/decred/dcrwallet/pull/2325"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2326,
+      "title": "Backport recent peer fixes",
+      "author": "jrick",
+      "mergedAt": "2024-01-23T17:17:49Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2326"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2320,
+      "title": "  multi: Refactor wallet.NetworkBackend.",
+      "author": "matheusd",
+      "mergedAt": "2024-01-31T14:38:19Z",
+      "body": "This unifies the wallet's Peer and NetworkBackend interfaces into a single interface, given the SPV peer syncer now fulfills both roles.\n\nIn order to complete the refactor, the following changes are made:\n\n- The funcs that were in Peer are moved to NetworkBackend.\n- The missing funcs are added to chain.Syncer, forwading the calls to the dcrd client connection.\n- chain.Syncer assigns itself as NetworkBackend to the wallet, instead of assigning the client connection.\n- deployments package is modified to take a more limited interface (Querier) instead of the syncer var directly, to avoid circular...",
+      "url": "https://github.com/decred/dcrwallet/pull/2320"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1162,
+      "title": "Add Oct/Nov 2023 Decred Journals",
+      "author": "jholdstock",
+      "mergedAt": "2024-01-12T17:00:09Z",
+      "url": "https://github.com/decred/dcrweb/pull/1162"
+    },
+    {
+      "repo": "decred/dcrwebapi",
+      "number": 184,
+      "title": "New endpoints for dcrweb statistics.",
+      "author": "jholdstock",
+      "mergedAt": "2024-01-24T14:15:42Z",
+      "body": "\"price\" endpoint serves USD prices for bitcoin and decred as reported by\ndcrdata.\n\n\"webinfo\" collects data from dcrdata and caches it, serves to JavaScript\nrunning on the homepage of decred.org.\n\nBoth endpoints have a \"last updated\" field so clients can make their own\ndecisions on handling stale data.",
+      "url": "https://github.com/decred/dcrwebapi/pull/184"
+    },
+    {
+      "repo": "decred/dcrwebapi",
+      "number": 190,
+      "title": "Don't depend on dcrdata/exchanges.",
+      "author": "jholdstock",
+      "mergedAt": "2024-01-26T15:00:44Z",
+      "body": "dcrdata/exchanges depends on decred/dcrdex, which at time of writing has\nover 150 dependencies of its own. All of these extra deps can be avoided\nby simply copy/pasting the necessary parts of exchanges.ExchangeRates\ninto this project (grand total two lines of code).",
+      "url": "https://github.com/decred/dcrwebapi/pull/190"
+    },
+    {
+      "repo": "decred/dexweb",
+      "number": 44,
+      "title": "Update download decrediton 1.8.1",
+      "author": "jholdstock",
+      "mergedAt": "2024-01-08T15:09:11Z",
+      "url": "https://github.com/decred/dexweb/pull/44"
+    },
+    {
+      "repo": "decred/gominer",
+      "number": 229,
+      "title": "miner: Remove need for dcrd in benchmark mode.",
+      "author": "matheusd",
+      "mergedAt": "2024-01-26T17:33:35Z",
+      "body": "This makes it possible to run gominer in benchmark mode (-B) without having setup a dcrd instance.  This is particularly useful when comissioning new machines or testing the software, so that users do not have to setup an entire simnet environment or wait for a full mainnet dcrd and dcrwallet sync.",
+      "url": "https://github.com/decred/gominer/pull/229"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 460,
+      "title": "Update licence & copyright to 2024",
+      "author": "jholdstock",
+      "mergedAt": "2024-01-12T08:51:54Z",
+      "body": "A couple of tool/dep updates as well.",
+      "url": "https://github.com/decred/vspd/pull/460"
+    }
+  ],
+  "commits": [],
+  "releases": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "tag": "v0.1.10",
+      "name": "",
+      "prerelease": false,
+      "publishedAt": "2024-01-17T19:36:48Z",
+      "body": "# bisonrelay-v0.1.10\n\nSee bisonrelay-v0.1.10-manifest.txt and the other manifest files for SHA-256 hashes and the associated .asc signature files to confirm those hashes.\n\nSee [README.md](./README.md#verifying-binaries) for more info on verifying the files.\n\n[Skip to downloads](#downloads-v0110)\n\n## Contents\n* [brclient](#brclient-v0110)\n* [Bison Relay GUI](#bruig-v0110)\n\n<a id=\"brclient-v0110\"></a>\n\n# brclient\n\nThere has been a lot of added commands and improvments since the last release.\n\nThe most important improvements lie with upcoming server policy changes to allow for various updates to existing restrictions (eg. max message size of 1mb).\n\nThere was also a bump of the underlying dcrlnd to v0.5.0.  This involved over 1000 commits across more than 800 files.  Those changes can be reviewed [here](https://github.com/decred/dcrlnd/compare/v0.4.0...v0.5.0). Overall, this will lead to improved stability and efficiency with all the core LN infrastructure that BR utilizes.\n\n## Improvements\n\n- Add Rescanwallet command\n\n- Add List On-Chain Transactions command\n\n- Add receive receipts for posts and comments.\n\n- Send and show post receive receipts.\n\n- Replace bittrex with mexc for rates.  \n\n- Move various invite commands under /invite.\n\n- Add ModifyGCOwner and add commands to client and GUI.\n\n## Bug fixes\n\n- Add missing data to the FetchResource request\n\n \n<a id=\"bruig-v0110\"></a>\n\n# Bison Relay GUI (bruig)\n\nThis marks the initial release of the mobile BR implementation.  The UX/UI is \nstill a work in progress for a few areas, but generally should be easy to use.\n\nWe've focues on having the BR mobile application be as easy to understand as \npossible, since this will be aimed to less techinical users.\n\nCurrently, we're just supporting Android apks, which can be installed when\nusers allow for 3rd party installations in the developer settings.\n\n## Improvements\n\n- Refine UX/UI for mobile usage.\n\n- Refine font size across all widgets and screens.  There is now 3 sizes\n  that can be used throughout and those sizes are centralized in one location\n  to have a consistent look and feel throughout.\n\n- Add Reset All KX button.  Even though this is done automatically on a periodic\n  basis, there is now a button that forces BR to KX with everyone.  This should\n  un-wedge clients in strange situations.\n\n- Add Subscribe button to feed comments.  This should allow users follow others\n  more easily.\n\n- Add Transitive Reset button.\n\n- Add Unrestrict Battery for mobile.  Due to not ...",
+      "url": "https://github.com/companyzero/bisonrelay/releases/tag/v0.1.10"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "tag": "v1.1.0",
+      "name": "release-v1.1.0/v1.1.1",
+      "prerelease": false,
+      "publishedAt": "2024-01-30T02:42:31Z",
+      "body": "Cryptopower is a self-custodial Decred wallet application designed for both desktop and mobile platforms. It offers support for creating wallets not only for Decred but also for other cryptocurrencies such as Bitcoin and Litecoin which is useful for DCRDEX integration. The app is built using [Gio](https://gioui.org/), a Golang library that facilitates the implementation of cross-platform immediate mode user interfaces. By leveraging a tightly integrated Golang codebase, Cryptopower delivers a native app experience that is smaller, faster, and more efficient for the Decred ecosystem.\n## Available Features\n\n- DCRDEX has been implemented with current trading pairs; LTC/DCR & DCR/BTC. It is currently available as part of this release but it is still under beta testing.\n- The Android app has been released to the [Google Play Store](https://play.google.com/store/apps/details?id=com.dreacotdigital.cryptopower.mainnet).\n- The iOS app has been released to the [Apple App Store](https://apps.apple.com/ca/app/cryptopower-wallet/id6472668308).\n- Users can now send transactions to multiple recipients at a go.\n- Users can now export transactions for better record keeping.\n- An improved User Interface for easier accessibility and use.\n- Users can switch between mainnet and testnet right from the settings page\n- Added Trocador to Instant exchanging.\n\n## Code Contributors (alphabetical order):\n\n- Amos Ezeme (@crux25)\n- @CPunch\n- Đàm Việt Anh (@vibros68)\n- Edno Morisson (@Sirmorrison)\n- Joe Gruffins (@JoeGruffins)\n- John Ezetah (@Vanvians)\n- Justin Do (@JustinBeBoy)\n- Kennedy Izuegbu (@dreacot)\n- Migwi Ndung’u (@dmigwi)\n- Philemon Ukane (@ukane-philemon)\n- @peterzen\n- @upright39\n- Wisdom Arerosuoghene (@itswisdomagain)\n\n## Design Contributors (alphabetical order):\n\n- Esther Nwadiukwu\n- Fegor Clinton\n- Joyce Ofoche\n\n**Full Changelog**: https://github.com/crypto-power/cryptopower/compare/v1.0.0...v1.1.0",
+      "url": "https://github.com/crypto-power/cryptopower/releases/tag/v1.1.0"
+    }
+  ],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 31,
+      "commits": 0
+    },
+    {
+      "login": "alexlyp",
+      "pullRequests": 11,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 11,
+      "commits": 0
+    },
+    {
+      "login": "JustinBeBoy",
+      "pullRequests": 7,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 7,
+      "commits": 0
+    },
+    {
+      "login": "dreacot",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "itswisdomagain",
+      "pullRequests": 5,
+      "commits": 0
+    },
+    {
+      "login": "miki-totefu",
+      "pullRequests": 5,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "matheusd",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "peterzen",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "dev-warrior777",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "artikozel",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "matthawkins90",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

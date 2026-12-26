@@ -1,0 +1,283 @@
+{
+  "month": "2024-12",
+  "from": "2024-12-01",
+  "to": "2024-12-31",
+  "harvestedAt": "2026-12-26T03:12:55Z",
+  "chain": {
+    "heightStart": 927096,
+    "heightEnd": 936050,
+    "blocks": 8955,
+    "transactions": 169170,
+    "ticketsBought": 45668,
+    "votes": 44364,
+    "revocations": 707,
+    "issuedDcr": 61561.83,
+    "supplyEndDcr": 16602355.29080645,
+    "feesDcr": 81.55,
+    "ticketPriceStartDcr": 257.5984467,
+    "ticketPriceEndDcr": 147.07443959,
+    "ticketPriceMinDcr": 141.21075241,
+    "ticketPriceMaxDcr": 406.21028906,
+    "ticketPoolStart": 41079,
+    "ticketPoolEnd": 39626,
+    "difficultyChangePct": 13.8
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 931680,
+      "date": "2024-12-16",
+      "amountDcr": 6803.13,
+      "txid": "9c8e1af91d1d82d838f3fbaa9713428aa689bba74794909fe01e52af2dca96cc",
+      "url": "https://data.dcr.pw/tx/9c8e1af91d1d82d838f3fbaa9713428aa689bba74794909fe01e52af2dca96cc"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "2fceb5461a61fa7d",
+      "name": "Decred Video Content 2025",
+      "author": "phoenixgreen",
+      "domain": "marketing",
+      "amountUsd": 71000,
+      "event": "published",
+      "date": "2024-12-14",
+      "url": "https://proposals.decred.org/record/2fceb5461a61fa7d",
+      "summary": "## What\nThis proposal seeks funding for the creation and administration of video content for Decred in 2025.\n\n## Why\nWe seek to spread awareness and education for the Decred Project by releasing content on various platforms. Our goal is to continue to build and educate the Decred community, as well as market to newcomers via regular video updates, livestreams, podcasts, Twitter Spaces, social media shorts and video snippets.\n\n## Platforms\n[YouTube](https://www.youtube.com/c/DecredChannel/videos)\n\n[Odyssey](https://odysee.com/@Decred:c)\n\n[Twitter](https://twitter.com/decredproject)\n\n## Who\n[PhoenixGreen](https://twitter.com/DecredSociety) – Aims to contribute to livestreams, Twitter Spaces and produce educational videos demonstrating the qualities of Decred’s technology stack, including:\n\n* Bison Wallet / DCRDEX updates and new features\n* Bison Relay updates and new features\n* DAO & Governance series\n* Onboarding demonstrations\n\n[Exitus](https://twitter.com/exitusdcr) — Focus on News Updates, Tutorials, YouTube shorts, and contributing to livestreams and Twitter Spaces.\n\nAn extended focus, for Exitus and Phoenix Green, this year will be on outreach and onboarding. One such initiativ..."
+    },
+    {
+      "token": "2fceb5461a61fa7d",
+      "name": "Decred Video Content 2025",
+      "author": "phoenixgreen",
+      "domain": "marketing",
+      "amountUsd": 71000,
+      "event": "vote started",
+      "date": "2024-12-23",
+      "url": "https://proposals.decred.org/record/2fceb5461a61fa7d",
+      "summary": "## What\nThis proposal seeks funding for the creation and administration of video content for Decred in 2025.\n\n## Why\nWe seek to spread awareness and education for the Decred Project by releasing content on various platforms. Our goal is to continue to build and educate the Decred community, as well as market to newcomers via regular video updates, livestreams, podcasts, Twitter Spaces, social media shorts and video snippets.\n\n## Platforms\n[YouTube](https://www.youtube.com/c/DecredChannel/videos)\n\n[Odyssey](https://odysee.com/@Decred:c)\n\n[Twitter](https://twitter.com/decredproject)\n\n## Who\n[PhoenixGreen](https://twitter.com/DecredSociety) – Aims to contribute to livestreams, Twitter Spaces and produce educational videos demonstrating the qualities of Decred’s technology stack, including:\n\n* Bison Wallet / DCRDEX updates and new features\n* Bison Relay updates and new features\n* DAO & Governance series\n* Onboarding demonstrations\n\n[Exitus](https://twitter.com/exitusdcr) — Focus on News Updates, Tutorials, YouTube shorts, and contributing to livestreams and Twitter Spaces.\n\nAn extended focus, for Exitus and Phoenix Green, this year will be on outreach and onboarding. One such initiativ..."
+    },
+    {
+      "token": "2fceb5461a61fa7d",
+      "name": "Decred Video Content 2025",
+      "author": "phoenixgreen",
+      "domain": "marketing",
+      "amountUsd": 71000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 7831,
+      "no": 1763,
+      "approvalPct": 81.6,
+      "turnoutPct": 24.6,
+      "quorumMet": true,
+      "date": "2024-12-31",
+      "url": "https://proposals.decred.org/record/2fceb5461a61fa7d",
+      "summary": "## What\nThis proposal seeks funding for the creation and administration of video content for Decred in 2025.\n\n## Why\nWe seek to spread awareness and education for the Decred Project by releasing content on various platforms. Our goal is to continue to build and educate the Decred community, as well as market to newcomers via regular video updates, livestreams, podcasts, Twitter Spaces, social media shorts and video snippets.\n\n## Platforms\n[YouTube](https://www.youtube.com/c/DecredChannel/videos)\n\n[Odyssey](https://odysee.com/@Decred:c)\n\n[Twitter](https://twitter.com/decredproject)\n\n## Who\n[PhoenixGreen](https://twitter.com/DecredSociety) – Aims to contribute to livestreams, Twitter Spaces and produce educational videos demonstrating the qualities of Decred’s technology stack, including:\n\n* Bison Wallet / DCRDEX updates and new features\n* Bison Relay updates and new features\n* DAO & Governance series\n* Onboarding demonstrations\n\n[Exitus](https://twitter.com/exitusdcr) — Focus on News Updates, Tutorials, YouTube shorts, and contributing to livestreams and Twitter Spaces.\n\nAn extended focus, for Exitus and Phoenix Green, this year will be on outreach and onboarding. One such initiativ..."
+    },
+    {
+      "token": "f9d81c242ce04b47",
+      "name": "Poker with Decred: Core Mechanics, Bison Relay Auth and Betting Integration",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 36000,
+      "event": "published",
+      "date": "2024-12-04",
+      "url": "https://proposals.decred.org/record/f9d81c242ce04b47",
+      "summary": "## Pong Proposal Accountability\nThe Pong game is almost complete, with its core mechanics and server integration finalized. To address security and privacy concerns, the original plugin-based functionality has been replaced by an RPC authentication system, which also reduced proposal costs. This change now enables connections with third-party applications. [Details can be found here](https://github.com/companyzero/bisonrelay/pull/664)\n\nAdditionally, some of the implemented logic and components, such as lobby and waiting room management, will significantly streamline development for the upcoming poker project.\n\n## Introduction\n\nThis proposal outlines the development of a poker game integrated with Decred’s Bison Relay for betting, leveraging the Lightning Network for secure, low-fee transactions. This phase focuses on core poker game mechanics and a dealer bot similar to a “sit-and-go” to manage betting transactions and payouts. UI development will be addressed in a subsequent proposal to ensure essential backend functionality is solidly established.\n\n## Project Objectives\n\n1. **Game Mechanics:** Develop core poker gameplay, including multiplayer functions, betting rounds, and a lob..."
+    },
+    {
+      "token": "f9d81c242ce04b47",
+      "name": "Poker with Decred: Core Mechanics, Bison Relay Auth and Betting Integration",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 36000,
+      "event": "vote started",
+      "date": "2024-12-08",
+      "url": "https://proposals.decred.org/record/f9d81c242ce04b47",
+      "summary": "## Pong Proposal Accountability\nThe Pong game is almost complete, with its core mechanics and server integration finalized. To address security and privacy concerns, the original plugin-based functionality has been replaced by an RPC authentication system, which also reduced proposal costs. This change now enables connections with third-party applications. [Details can be found here](https://github.com/companyzero/bisonrelay/pull/664)\n\nAdditionally, some of the implemented logic and components, such as lobby and waiting room management, will significantly streamline development for the upcoming poker project.\n\n## Introduction\n\nThis proposal outlines the development of a poker game integrated with Decred’s Bison Relay for betting, leveraging the Lightning Network for secure, low-fee transactions. This phase focuses on core poker game mechanics and a dealer bot similar to a “sit-and-go” to manage betting transactions and payouts. UI development will be addressed in a subsequent proposal to ensure essential backend functionality is solidly established.\n\n## Project Objectives\n\n1. **Game Mechanics:** Develop core poker gameplay, including multiplayer functions, betting rounds, and a lob..."
+    },
+    {
+      "token": "f9d81c242ce04b47",
+      "name": "Poker with Decred: Core Mechanics, Bison Relay Auth and Betting Integration",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 36000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 10356,
+      "no": 2219,
+      "approvalPct": 82.4,
+      "turnoutPct": 33,
+      "quorumMet": true,
+      "date": "2024-12-16",
+      "url": "https://proposals.decred.org/record/f9d81c242ce04b47",
+      "summary": "## Pong Proposal Accountability\nThe Pong game is almost complete, with its core mechanics and server integration finalized. To address security and privacy concerns, the original plugin-based functionality has been replaced by an RPC authentication system, which also reduced proposal costs. This change now enables connections with third-party applications. [Details can be found here](https://github.com/companyzero/bisonrelay/pull/664)\n\nAdditionally, some of the implemented logic and components, such as lobby and waiting room management, will significantly streamline development for the upcoming poker project.\n\n## Introduction\n\nThis proposal outlines the development of a poker game integrated with Decred’s Bison Relay for betting, leveraging the Lightning Network for secure, low-fee transactions. This phase focuses on core poker game mechanics and a dealer bot similar to a “sit-and-go” to manage betting transactions and payouts. UI development will be addressed in a subsequent proposal to ensure essential backend functionality is solidly established.\n\n## Project Objectives\n\n1. **Game Mechanics:** Develop core poker gameplay, including multiplayer functions, betting rounds, and a lob..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 710,
+      "title": "bug fix: Return `MsgTx` in `(*DEXWallet).GetTransaction` method",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-12-10T09:23:06Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/710"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 709,
+      "title": "update dcrdex screen for mobile",
+      "author": "bugjt",
+      "mergedAt": "2024-12-12T07:21:32Z",
+      "body": "Fixed: \n #693 \n\n<img width=\"409\" alt=\"Screenshot 2024-12-07 at 22 12 00\" src=\"https://github.com/user-attachments/assets/5b2f0668-61b9-4e09-b916-9bc6e25191ec\">\n<img width=\"409\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fa3cf2a0-bc42-497f-afeb-c10402b8e01b\">",
+      "url": "https://github.com/crypto-power/cryptopower/pull/709"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3464,
+      "title": "rand: Use stdlib crypto/rand.Read on OpenBSD + Go 1.24",
+      "author": "jrick",
+      "mergedAt": "2024-12-17T21:27:56Z",
+      "body": "On Go 1.24, the standard library crypto/rand.Read method will read cryptographically secure bytes using arc4random_buf(3) instead of getentropy(2).  This avoids a context switch to kernel for a system call and is much faster on small reads than both the previous stdlib crypto/rand reader, and our custom implemented userspace PRNG.  It also avoids the need to provide (additional) locking to the dcrd's package global userspace PRNG.\n\n```\ngoos: openbsd\ngoarch: amd64\npkg: github.com/decred/dcrd/crypto/rand\ncpu: AMD Ryzen 7 5800X3D 8-Core Processor\n                    │   old.txt   │               ...",
+      "url": "https://github.com/decred/dcrd/pull/3464"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3462,
+      "title": "docker: Update image to golang:1.23.4-alpine3.21.",
+      "author": "davecgh",
+      "mergedAt": "2024-12-18T19:14:08Z",
+      "body": "This updates the docker image to golang:1.23.4-alpine3.21.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.23.4-alpine3.21\n1.23.4-alpine3.21: Pulling from library/golang\n...\nDigest: sha256:6c5c9590f169f77c8046e45c611d3b28fe477789acd8d3762d23d4744de69812\n...\n```",
+      "url": "https://github.com/decred/dcrd/pull/3462"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3104,
+      "title": "app: Avoid error on RunStatsNote",
+      "author": "martonp",
+      "mergedAt": "2024-12-02T18:50:43Z",
+      "body": "Closes #3100",
+      "url": "https://github.com/decred/dcrdex/pull/3104"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3103,
+      "title": "core: Populate the core.Exchange map fields even when not connected",
+      "author": "martonp",
+      "mergedAt": "2024-12-02T18:51:43Z",
+      "body": "Returning null here was causing UI errors. It's better to return an empty map then null.\n\nCloses #3102",
+      "url": "https://github.com/decred/dcrdex/pull/3103"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3093,
+      "title": "mm/binance: Use filters and withdraw multiple",
+      "author": "martonp",
+      "mergedAt": "2024-12-02T19:18:29Z",
+      "body": "The price and lot size filters were not being used, leading to trade\nerrors. The withdraw multiple was also not being used leading to withdraw\nerrors.",
+      "url": "https://github.com/decred/dcrdex/pull/3093"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3085,
+      "title": "client/site: Update cross-spawn dep.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-12-02T19:19:19Z",
+      "body": "```\n$ npm audit\n# npm audit report\n\ncross-spawn  <7.0.5\nSeverity: high\nRegular Expression Denial of Service (ReDoS) in cross-spawn - https://github.com/advisories/GHSA-3xgq-45jj-v275\nfix available via `npm audit fix`\nnode_modules/cross-spawn\n\n1 high severity vulnerability\n\nTo address all issues, run:\n  npm audit fix\n```\n\nRan npm audit fix",
+      "url": "https://github.com/decred/dcrdex/pull/3085"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2373,
+      "title": "chore: fix some function names",
+      "author": "linchizhen",
+      "mergedAt": "2024-12-17T14:54:50Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2373"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2449,
+      "title": "Implement the debuglevel JSON-RPC method",
+      "author": "jrick",
+      "mergedAt": "2024-12-17T17:41:38Z",
+      "body": "This allows debug levels to be made more or less verbose at runtime, without requiring an application restart to change the config.\n\nThe semantics and usage is identical to dcrd's debuglevel method.\n\nCloses #1184.",
+      "url": "https://github.com/decred/dcrwallet/pull/2449"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2451,
+      "title": "Do not specify TLS curve preferences",
+      "author": "jrick",
+      "mergedAt": "2024-12-17T19:10:00Z",
+      "body": "TLS 1.2 is already the required minimum TLS version, which does not support any insecure curves.\n\nAdditionally, setting the curve preferences disables the X25519MLKEM768 key exchange, which would otherwise be used by default beginning in Go 2.24.",
+      "url": "https://github.com/decred/dcrwallet/pull/2451"
+    },
+    {
+      "repo": "decred/dcrwebapi",
+      "number": 192,
+      "title": "Update dependencies and build tools.",
+      "author": "jholdstock",
+      "mergedAt": "2024-12-24T12:40:27Z",
+      "body": "Supersedes #191.",
+      "url": "https://github.com/decred/dcrwebapi/pull/192"
+    },
+    {
+      "repo": "decred/umbrel-app-store",
+      "number": 11,
+      "title": "Bison Wallet rebrand",
+      "author": "peterzen",
+      "mergedAt": "2024-12-18T18:22:17Z",
+      "body": "Update to Bison Wallet v1.0.2",
+      "url": "https://github.com/decred/umbrel-app-store/pull/11"
+    }
+  ],
+  "commits": [],
+  "releases": [],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "jrick",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "bugjt",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "linchizhen",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "peterzen",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "month": "2024-04",
+  "from": "2024-04-01",
+  "to": "2024-04-30",
+  "harvestedAt": "2026-12-26T03:12:12Z",
+  "chain": {
+    "heightStart": 856822,
+    "heightEnd": 865508,
+    "blocks": 8687,
+    "transactions": 156693,
+    "ticketsBought": 43141,
+    "votes": 43258,
+    "revocations": 495,
+    "issuedDcr": 67305.4,
+    "supplyEndDcr": 16091043.56214808,
+    "feesDcr": 77.67,
+    "ticketPriceStartDcr": 241.29048518,
+    "ticketPriceEndDcr": 240.31396112,
+    "ticketPriceMinDcr": 229.42297646,
+    "ticketPriceMaxDcr": 254.58706234,
+    "ticketPoolStart": 41441,
+    "ticketPoolEnd": 40824,
+    "difficultyChangePct": 25.6
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 857664,
+      "date": "2024-04-03",
+      "amountDcr": 4552.75,
+      "txid": "6fa5cab238f83ed7ac4e54d2e3b257f73ed6b58ce30df81b31e4c75e28c43af6",
+      "url": "https://data.dcr.pw/tx/6fa5cab238f83ed7ac4e54d2e3b257f73ed6b58ce30df81b31e4c75e28c43af6"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "fa0ea64ada464005",
+      "name": "DCRDEX Monero Stage 1",
+      "author": "joegruff",
+      "domain": "development",
+      "amountUsd": 15000,
+      "event": "published",
+      "date": "2024-04-11",
+      "url": "https://proposals.decred.org/record/fa0ea64ada464005",
+      "summary": "# Introduction\n\nWe want to add Monero (xmr) to the Decred Dex. This proposal is the first step.\n\n## What do we get?\n\nA decred <-> monero proof of concept app written in golang and part of the dex client toolchain.\n\nSpecifcally:\n\n- A monero simnet harness.\n- Decred and Monero adaptor signature swap script primitives.\n- A decred <-> monero app that can make a swap on simnet and testnet.\n\n## Why not the whole thing?\n\nBorrowing from a recent proposal by BasicSwap, please see [here](https://particl.news/atomic-swap-style-showdown/) the differences between the swaps we use now, secret hashes, and the adaptor signatures needed to swap xmr. Implementing this new type of swap forces us to not only add the new swap protocol, but also change a basic rule we have followed so far, that the maker in a swap always sends the first transaction. With adaptor signature swaps, the coin that has a scripting language (dcr/btc) has to go first. Other than that we need to abstract the swapping logic to allow for new algorithms, and we need to add new scripting primitives for most networks.\n\nSo, this smaller PoC can help us get a better idea of what exactly we need to do in the larger picture. It gives us ..."
+    },
+    {
+      "token": "fa0ea64ada464005",
+      "name": "DCRDEX Monero Stage 1",
+      "author": "joegruff",
+      "domain": "development",
+      "amountUsd": 15000,
+      "event": "vote started",
+      "date": "2024-04-19",
+      "url": "https://proposals.decred.org/record/fa0ea64ada464005",
+      "summary": "# Introduction\n\nWe want to add Monero (xmr) to the Decred Dex. This proposal is the first step.\n\n## What do we get?\n\nA decred <-> monero proof of concept app written in golang and part of the dex client toolchain.\n\nSpecifcally:\n\n- A monero simnet harness.\n- Decred and Monero adaptor signature swap script primitives.\n- A decred <-> monero app that can make a swap on simnet and testnet.\n\n## Why not the whole thing?\n\nBorrowing from a recent proposal by BasicSwap, please see [here](https://particl.news/atomic-swap-style-showdown/) the differences between the swaps we use now, secret hashes, and the adaptor signatures needed to swap xmr. Implementing this new type of swap forces us to not only add the new swap protocol, but also change a basic rule we have followed so far, that the maker in a swap always sends the first transaction. With adaptor signature swaps, the coin that has a scripting language (dcr/btc) has to go first. Other than that we need to abstract the swapping logic to allow for new algorithms, and we need to add new scripting primitives for most networks.\n\nSo, this smaller PoC can help us get a better idea of what exactly we need to do in the larger picture. It gives us ..."
+    },
+    {
+      "token": "fa0ea64ada464005",
+      "name": "DCRDEX Monero Stage 1",
+      "author": "joegruff",
+      "domain": "development",
+      "amountUsd": 15000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 23651,
+      "no": 3150,
+      "approvalPct": 88.2,
+      "turnoutPct": 65.3,
+      "quorumMet": true,
+      "date": "2024-04-27",
+      "url": "https://proposals.decred.org/record/fa0ea64ada464005",
+      "summary": "# Introduction\n\nWe want to add Monero (xmr) to the Decred Dex. This proposal is the first step.\n\n## What do we get?\n\nA decred <-> monero proof of concept app written in golang and part of the dex client toolchain.\n\nSpecifcally:\n\n- A monero simnet harness.\n- Decred and Monero adaptor signature swap script primitives.\n- A decred <-> monero app that can make a swap on simnet and testnet.\n\n## Why not the whole thing?\n\nBorrowing from a recent proposal by BasicSwap, please see [here](https://particl.news/atomic-swap-style-showdown/) the differences between the swaps we use now, secret hashes, and the adaptor signatures needed to swap xmr. Implementing this new type of swap forces us to not only add the new swap protocol, but also change a basic rule we have followed so far, that the maker in a swap always sends the first transaction. With adaptor signature swaps, the coin that has a scripting language (dcr/btc) has to go first. Other than that we need to abstract the swapping logic to allow for new algorithms, and we need to add new scripting primitives for most networks.\n\nSo, this smaller PoC can help us get a better idea of what exactly we need to do in the larger picture. It gives us ..."
+    },
+    {
+      "token": "882d5c180edd2b66",
+      "name": "Blockworks + Decred Marketing Proposal",
+      "author": "matthew_blockworks",
+      "domain": "marketing",
+      "amountUsd": 21000,
+      "event": "published",
+      "date": "2024-04-29",
+      "url": "https://proposals.decred.org/record/882d5c180edd2b66",
+      "summary": "**What**\nThis proposal seeks funding to highlight Decred on the Empire Podcast hosted by Blockworks.co: https://blockworks.co/podcasts\n\n**Why**\nSponsor the Empire Podcast for six (6) episodes, designed to educate potential community members about Decred’s value and mission, and inspire potential investors in the DCR token. The desired outcome of this is that this campaign will translate to an increased network effect and new highly liquid investors.\n\nAs part of the podcast sponsorship, Decred will receive the following deliverables. \n\nStandard Sponsorship\n\n15 second pre-roll ad\n45 second mid-roll ad\n1 social video per episode with logo watermark and brand mention\nInclusion in the show notes with CTA\n\nYou can view the full deck here: https://hubs.ly/Q02sCxd30\n\nThe relevant podcast slides are 8 - 11 and screen shots attached below as well\n\n**How**\nBlockworks and Decred will work together to formulate the ad read content. I have engaged with the marketing channel on Matrix and will be using the following comment on foundations for the content. \n\n1. Decred Roadmap Overview:\n• Privacy Enhancements: Implementing peer-to-peer privacy mixing in dcrd.\n• Wallet Integration: Cake Wallet will ..."
+    },
+    {
+      "token": "882d5c180edd2b66",
+      "name": "Blockworks + Decred Marketing Proposal",
+      "author": "matthew_blockworks",
+      "domain": "marketing",
+      "amountUsd": 21000,
+      "event": "vote started",
+      "date": "2024-04-28",
+      "url": "https://proposals.decred.org/record/882d5c180edd2b66",
+      "summary": "**What**\nThis proposal seeks funding to highlight Decred on the Empire Podcast hosted by Blockworks.co: https://blockworks.co/podcasts\n\n**Why**\nSponsor the Empire Podcast for six (6) episodes, designed to educate potential community members about Decred’s value and mission, and inspire potential investors in the DCR token. The desired outcome of this is that this campaign will translate to an increased network effect and new highly liquid investors.\n\nAs part of the podcast sponsorship, Decred will receive the following deliverables. \n\nStandard Sponsorship\n\n15 second pre-roll ad\n45 second mid-roll ad\n1 social video per episode with logo watermark and brand mention\nInclusion in the show notes with CTA\n\nYou can view the full deck here: https://hubs.ly/Q02sCxd30\n\nThe relevant podcast slides are 8 - 11 and screen shots attached below as well\n\n**How**\nBlockworks and Decred will work together to formulate the ad read content. I have engaged with the marketing channel on Matrix and will be using the following comment on foundations for the content. \n\n1. Decred Roadmap Overview:\n• Privacy Enhancements: Implementing peer-to-peer privacy mixing in dcrd.\n• Wallet Integration: Cake Wallet will ..."
+    },
+    {
+      "token": "914051b2e7cbfb38",
+      "name": "utxostudios part deux",
+      "author": "utxostudio",
+      "domain": "marketing",
+      "amountUsd": 49600,
+      "event": "vote started",
+      "date": "2024-04-10",
+      "url": "https://proposals.decred.org/record/914051b2e7cbfb38",
+      "summary": "**SUMMARY**\n\n     Hello friends and stakeholders. utxostudios is back again with something a little different this time.  We propose to create a high quality commercial for Decred that highlights our collective social descent into a surveillance state system and presents Decred as a suite of tools that provides both hope for the future and a means to preserve individual freedom and financial security.\n\n**SCRIPT**\n\n     The script we have written is available to read at the bottom of this proposal. Length of the commercial will be around 2 to 3 minutes long. \n\n**COST**\n\n     We are asking for $49,600 to be invoiced upon delivery. This will cover all costs, which entail:\n     - Preproduction (Writing, Casting, Location Scouting, Prep Day for Wardrobe/Costumer, Prep Day for Props Person)\n     - 3 Shoot Days (Director, Cinematographer, Sound Person, Hair and Makeup, Camera Assistant, Grip/Gaffer, Props Person, Wardrobe, Production Assistant, On-camera Talent)\n     - Editor/Colorist\n     - Composer (Sound mix + Original Score)\n     - Locations (Two Apartments, One Office Space, One Suburban Home, One Restaurant)\n     - Gear Rental and Transportation\n     - Craft Services for 3 shoot day..."
+    },
+    {
+      "token": "914051b2e7cbfb38",
+      "name": "utxostudios part deux",
+      "author": "utxostudio",
+      "domain": "marketing",
+      "amountUsd": 49600,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 2967,
+      "no": 6015,
+      "approvalPct": 33,
+      "turnoutPct": 22.1,
+      "quorumMet": true,
+      "date": "2024-04-18",
+      "url": "https://proposals.decred.org/record/914051b2e7cbfb38",
+      "summary": "**SUMMARY**\n\n     Hello friends and stakeholders. utxostudios is back again with something a little different this time.  We propose to create a high quality commercial for Decred that highlights our collective social descent into a surveillance state system and presents Decred as a suite of tools that provides both hope for the future and a means to preserve individual freedom and financial security.\n\n**SCRIPT**\n\n     The script we have written is available to read at the bottom of this proposal. Length of the commercial will be around 2 to 3 minutes long. \n\n**COST**\n\n     We are asking for $49,600 to be invoiced upon delivery. This will cover all costs, which entail:\n     - Preproduction (Writing, Casting, Location Scouting, Prep Day for Wardrobe/Costumer, Prep Day for Props Person)\n     - 3 Shoot Days (Director, Cinematographer, Sound Person, Hair and Makeup, Camera Assistant, Grip/Gaffer, Props Person, Wardrobe, Production Assistant, On-camera Talent)\n     - Editor/Colorist\n     - Composer (Sound mix + Original Score)\n     - Locations (Two Apartments, One Office Space, One Suburban Home, One Restaurant)\n     - Gear Rental and Transportation\n     - Craft Services for 3 shoot day..."
+    },
+    {
+      "token": "0757fea773f9d733",
+      "name": "Decred Integration into BasicSwap DEX",
+      "author": "cryptoguard",
+      "domain": "development",
+      "amountUsd": 50000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 19209,
+      "no": 2321,
+      "approvalPct": 89.2,
+      "turnoutPct": 52.6,
+      "quorumMet": true,
+      "date": "2024-04-01",
+      "url": "https://proposals.decred.org/record/0757fea773f9d733",
+      "summary": "# Summary (What?)\n\nThe BasicSwap DEX team proposes the integration of the Decred (DCR) cryptocurrency into BasicSwap DEX to achieve full compatibility across all existing features and coin pairs, **including Monero**. This integration encompasses both Hashed Timelock Contracts (HTLC) and the innovative, hyper-private adaptor signature atomic swaps.\n\n- [More information about adaptor signature based atomic swaps](https://particl.news/the-dex-revolution-how-to-make-atomic-swaps-more-accessible-and-private-than-ever-before/)\n- [HTLC-Based (“Secret Hash”) Swaps vs Adaptor Signature Swaps in BasicSwap](https://particl.news/atomic-swap-style-showdown/)\n\n## About BasicSwap DEX\n\nBasicSwap ([BasicSwapDEX.com](https://basicSwapdex.com)) is an open-source, cross-chain, and privacy-first DEX (decentralized exchange) — complete with a distributed order book — that lets you trade cryptocurrencies without middleman interference using atomic swaps. Its distributed technology architecture enables users to engage in unrestricted trading without fees, limitations, or the need for personal data, preserving the ethos of true cryptocurrency transactions.\n\n![d0848ee61301b95bdb1732c3ca06dc7b.png](0e62d28e..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 490,
+      "title": "bruig: Initial redo of Attachment widget",
+      "author": "alexlyp",
+      "mergedAt": "2024-04-01T13:24:31Z",
+      "body": "This is the first pass at updating the chat attachment widget to be more modern and align with user expectations.  It currently uses the \"Downloads\" folder to pull a ribbon of possible images to send, in the future we could probably make that more appropriate for UX in what images we show in the horizontal ribbon.  \n\nThere could be some improvements for UX to have the user be more aware of where to click and which image/file is currently selected and ready to be attached/sent.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/490"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 482,
+      "title": "ui: show log during unlock",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-03T12:46:20Z",
+      "body": "fix #480",
+      "url": "https://github.com/companyzero/bisonrelay/pull/482"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 491,
+      "title": "bruig: Update GC message styling",
+      "author": "alexlyp",
+      "mergedAt": "2024-04-03T13:41:49Z",
+      "body": "This updates the UI for gc messages desktop and mobile.  Brings it more in line with expected UI for most chat applications.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/491"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 489,
+      "title": "bruig: Streamline StartupScreen usage",
+      "author": "alexlyp",
+      "mergedAt": "2024-04-04T13:58:55Z",
+      "body": "Now for all screens that wish to use the \"StartupScreen\" as a template they can simply use a list of widgets as a parameter of StartupScreen and everything should be properly centered/spaced and resized for their particular usage.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/489"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 492,
+      "title": "bruig: Use reverse and resizeToAvoidBottomInset",
+      "author": "alexlyp",
+      "mergedAt": "2024-04-04T14:23:44Z",
+      "body": "Added these options to our ScrollPositionedList of messages to properly show the \"end\" of the chat immediately instead of always first showing the top then scrolling down.  \n\nAnd now the chat should properly react to the virtual keyboard being shown/hidden.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/492"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 494,
+      "title": "bruig: fix exception on android",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-04T14:44:15Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/494"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 496,
+      "title": "bruig: Fix various LN screen issues",
+      "author": "alexlyp",
+      "mergedAt": "2024-04-11T12:04:23Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/496"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 498,
+      "title": "bruig: Render pdfs in chats and allow attaching pdfs into chats",
+      "author": "alexlyp",
+      "mergedAt": "2024-04-12T13:05:41Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/498"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 495,
+      "title": "bruig: add conn status tag and hard quit ",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-12T16:09:00Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/495"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 497,
+      "title": "bruig: improve onboarding",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-12T16:09:27Z",
+      "body": "- simplify ui (step X of N)\n- show blocks left to conf outbound chan\n\n**someone needs to create https://bisonrelay.org/invites with instructions to get invite**",
+      "url": "https://github.com/companyzero/bisonrelay/pull/497"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 499,
+      "title": "bruig:  Add Collapsable to Logs on startup ",
+      "author": "alexlyp",
+      "mergedAt": "2024-04-12T18:17:07Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/499"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 501,
+      "title": "bruig: remove signal catcher",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-17T18:32:07Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/501"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 500,
+      "title": "client: fix early idle user auto unsub",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-18T12:36:42Z",
+      "body": "issue was last handshake attempt racing with kx reset",
+      "url": "https://github.com/companyzero/bisonrelay/pull/500"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 503,
+      "title": "bruig: fix mobile notifications not running ntfn loop",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-18T12:56:53Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/503"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 504,
+      "title": "bruig: set default storage manager config options",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-19T12:18:52Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/504"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 505,
+      "title": "bruig: ping less frequently on mobile",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-22T17:13:11Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/505"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 506,
+      "title": "client: only decode invoice for tip if it didnt error",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-22T17:13:20Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/506"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 515,
+      "title": "bruig: Replace auto unread scroll with button",
+      "author": "alexlyp",
+      "mergedAt": "2024-04-29T12:26:48Z",
+      "body": "This should remove any unwanted scrolling when reading new messages etc.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/515"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 509,
+      "title": "clients: add warning about invite key",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-29T14:09:30Z",
+      "body": "fix #223",
+      "url": "https://github.com/companyzero/bisonrelay/pull/509"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 511,
+      "title": "bruig: add timed profiling and zip export",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-29T14:09:48Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/511"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 514,
+      "title": "bruig: force detach UI after 2 minutes",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-29T14:20:11Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/514"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 517,
+      "title": "client: fix async invite fetching",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-29T14:20:20Z",
+      "body": "fix #513",
+      "url": "https://github.com/companyzero/bisonrelay/pull/517"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 519,
+      "title": "bruig: fix send onchain confirmation on mobile",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-29T16:55:41Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/519"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 520,
+      "title": "bruig: fix ln channel list on mobile",
+      "author": "miki-totefu",
+      "mergedAt": "2024-04-29T16:55:48Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/520"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 521,
+      "title": "build:  Test against Go 1.22",
+      "author": "dajohi",
+      "mergedAt": "2024-04-30T15:07:37Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/521"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 490,
+      "title": "Update menu and fix editor title and hint",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-04-15T10:39:56Z",
+      "body": "This PR:\n- Fix multiple paste and copy button showing\n- Fix title editor not showing\n- Fix paste no longer works",
+      "url": "https://github.com/crypto-power/cryptopower/pull/490"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 491,
+      "title": "btc/ltc: Do not use chain client notifications.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-04-29T10:52:52Z",
+      "body": "Notification from the chain client are only meant for one consumer, and that consumer is btcwallet. Instead receive all notifications from btcwallet.\n\ncloses #487, closes #488",
+      "url": "https://github.com/crypto-power/cryptopower/pull/491"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3227,
+      "title": "secp256k1: Prepare v4.3.0.",
+      "author": "davecgh",
+      "mergedAt": "2024-04-01T15:16:23Z",
+      "body": "This updates the `secp256k1` copyright year in the files modified since the previous release and serves as a base for `dcrec/secp256k1/v4.3.0`.\n\nAs compared to v4.2.0, this release includes the following modifications:\n\n- Provides new exported methods for obtaining the `R` and `S` components of ECDSA signatures\n- Adds support for `TinyGo` and other memory constrained environments via the use of the `tinygo` build tag\n- Includes some additional quality assurance tests",
+      "url": "https://github.com/decred/dcrd/pull/3227"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3229,
+      "title": "run_tests.sh: allow passing of additional test arguments",
+      "author": "jrick",
+      "mergedAt": "2024-04-03T16:45:06Z",
+      "body": "In 39e2cc2eca1f850404f284866c95c863af7aa1df a TestMain was added that parsed all of the arguments passed to the dcrd.test executable, allowing any additional arguments not parsed by the test binary to be used by dcrd code. This change modifies the run_tests.sh script to allow passing of additional arguments as well, which allows doing:\n\n./run_tests.sh -- --appdata=$(mktemp -d)\n\nThis allows the config tests to pass even when run under a sandboxed environment without a home directory, or where the home directory is read-only.",
+      "url": "https://github.com/decred/dcrd/pull/3229"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3230,
+      "title": "dcrutil: Simplify AppDataDir and fix tests.",
+      "author": "jrick",
+      "mergedAt": "2024-04-03T20:41:22Z",
+      "body": "This removes the `Getenv(\"HOME\")` fallback for `dcrutil.AppDatadir` since it is no longer required after the switch to use `os.UserHomeDir` instead of the older `user.Current` approach that was not as robust.\n\nIt also updates the associated tests to correct a typo and make use of the newer `os.UserHomeDir` method as well.",
+      "url": "https://github.com/decred/dcrd/pull/3230"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3232,
+      "title": "rpctests: Pass test loggers to dcrdtest package",
+      "author": "jrick",
+      "mergedAt": "2024-04-04T15:54:04Z",
+      "labels": [
+        "test coverage"
+      ],
+      "body": "This sets the dcrdtest package-level logger to a backend that writes logs to each test variable.  It writes trace level logs as this was the only way to observe the node process' stdout and stderr.",
+      "url": "https://github.com/decred/dcrd/pull/3232"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3231,
+      "title": "docker: Update image to golang:1.22.2-alpine3.19.",
+      "author": "davecgh",
+      "mergedAt": "2024-04-04T16:01:42Z",
+      "body": "This updates the docker image to golang:1.22.2-alpine3.19.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.22.2-alpine3.19\n1.22.2-alpine3.19: Pulling from library/golang\n...\nDigest: sha256:cdc86d9f363e8786845bea2040312b4efa321b828acdeb26f393faa864d887b0\n...\n```",
+      "url": "https://github.com/decred/dcrd/pull/3231"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3233,
+      "title": "main: update dcrdtest module to master",
+      "author": "jrick",
+      "mergedAt": "2024-04-04T17:18:07Z",
+      "labels": [
+        "test coverage"
+      ],
+      "url": "https://github.com/decred/dcrd/pull/3233"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3228,
+      "title": "server: Retry seeder connections",
+      "author": "jrick",
+      "mergedAt": "2024-04-05T00:01:46Z",
+      "body": "If all seeders are unreachable (e.g. the network is not up yet, or DNS lookups are failing) and the address manager is flagged as needing more addresses, continue to try and reach the seeders in additional background goroutines with an increasing backoff timeout.",
+      "url": "https://github.com/decred/dcrd/pull/3228"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2711,
+      "title": "mm: Live stats and archived event logs",
+      "author": "martonp",
+      "mergedAt": "2024-04-04T18:45:02Z",
+      "body": "This diff implements the ability to view the actions taken by market maker bots and the performance of bots as they are running, and also for already completed runs.\n\nAn event log db is created that is updated each time a bot initiates a dex order, cex order, deposit, or withdrawal. It is also updated each time one of these events has an update. The fiat rates of each asset relevant to the market making bot is also tracked over the course of the run to support a P/L calculation.\n\nThe unifiedExchangeAdaptor is updated to keep track of the effects of a market making run, including the base/quote...",
+      "url": "https://github.com/decred/dcrdex/pull/2711"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2697,
+      "title": "mm ui: implement quick configuration form",
+      "author": "buck54321",
+      "mergedAt": "2024-04-10T01:13:29Z",
+      "body": "The quick configuration option enables setting mmbot placements and reasonable values for various settings with just a handful of controls. Also shows a fancy visual aid to the user as they adjust settings.\n\nSorry that my mouse isn't showing in this video.\nhttps://github.com/decred/dcrdex/assets/6109680/d9e2a3c5-9b80-40a5-a0c1-3cf329121a60\n\nFor existing bots, manual configuration is the default. For new bots, quick configuration is the default. Users can switch from quick configuration to manual configuration at any time.",
+      "url": "https://github.com/decred/dcrdex/pull/2697"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2731,
+      "title": "ui: implement 2-step bonding form",
+      "author": "buck54321",
+      "mergedAt": "2024-04-10T02:22:50Z",
+      "body": "Change bond asset and tier selection form to a two-step process: asset selection -> trading tier.Shows trade limits by market now, instead of the strange aggregate limits that were calculated before.\n\n![image](https://github.com/decred/dcrdex/assets/6109680/a1f0d306-162b-43de-9d0c-4f8ad996d739)\n![image](https://github.com/decred/dcrdex/assets/6109680/4571a5fd-a455-4888-a60f-8ba1104ee104)\n\nCloses #2659",
+      "url": "https://github.com/decred/dcrdex/pull/2731"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2720,
+      "title": "client/eth: provide default providers for eth and polygon",
+      "author": "buck54321",
+      "mergedAt": "2024-04-11T21:58:55Z",
+      "body": "closes #2704",
+      "url": "https://github.com/decred/dcrdex/pull/2720"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2729,
+      "title": "tatanka: Fix error check bug and ignore unused parameter",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-04-13T16:10:33Z",
+      "url": "https://github.com/decred/dcrdex/pull/2729"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2733,
+      "title": "ui: refactor ui",
+      "author": "buck54321",
+      "mergedAt": "2024-04-14T01:01:40Z",
+      "body": "Refactor UI to create more defined sections, marked up and styled via the `<section>` element.\n\n![image](https://github.com/decred/dcrdex/assets/6109680/664f1884-dcaf-4302-87cf-265fa0b3c7aa)",
+      "url": "https://github.com/decred/dcrdex/pull/2733"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2732,
+      "title": "ui: add market maker stats to markets view",
+      "author": "buck54321",
+      "mergedAt": "2024-04-15T20:31:45Z",
+      "body": "When market maker is running and we are on a market fora configured bot in the markets view, show market maker stats.\n![image](https://github.com/decred/dcrdex/assets/6109680/c0d44475-1a1b-4d73-a01d-20b0399cd124)",
+      "url": "https://github.com/decred/dcrdex/pull/2732"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2746,
+      "title": "polygon: switch to amoy",
+      "author": "buck54321",
+      "mergedAt": "2024-04-27T17:49:21Z",
+      "body": "Switch to Polygon Amoy testnet. \n\nhttps://polygon.technology/blog/introducing-the-amoy-testnet-for-polygon-pos\n\nNew contracts launched and contract data synced with polygonscan. Gas estimates verified.\n\nDevs: Don't forget to update your **`~/dextest/credentials.json`**\n\nDevs and testers: Please hit the MATIC faucet ([good one at Alchemy](https://www.alchemy.com/faucets/polygon-amoy)) and [Circle's testnet USDC faucet](https://faucet.circle.com/)",
+      "url": "https://github.com/decred/dcrdex/pull/2746"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2745,
+      "title": "dcrdex: clean up server token configuration validation",
+      "author": "buck54321",
+      "mergedAt": "2024-04-29T02:17:52Z",
+      "url": "https://github.com/decred/dcrdex/pull/2745"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2730,
+      "title": "multi: add pre-paid bonds",
+      "author": "buck54321",
+      "mergedAt": "2024-04-30T03:25:17Z",
+      "body": "This adds \"pre-paid bonds\", invite codes generated by the server that the client uses to generate a cost-free, time-limited fidelity bond.\n\nAccess the pre-paid bond dialog with the button at the bottom of the bond tier dialog.\n\n<img src=\"https://github.com/decred/dcrdex/assets/6109680/683a66d1-dd9c-4d13-895e-ce066ef24438\" width=\"561\">\n\nTest on simnet with the `dextest/dcrdex/dexadm` script using `./dexadm \"prepaybonds?days=365&n=2&strength=2\"`\n\nCloses #2728",
+      "url": "https://github.com/decred/dcrdex/pull/2730"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2742,
+      "title": "intl: format completed reports for pasting and add polish and arabic translations",
+      "author": "buck54321",
+      "mergedAt": "2024-04-30T03:47:48Z",
+      "body": "Adds a new mode to **translationsreport** that reads in completed reports and prints formatted Go for pasting.\n\nThank you to **arij** for the Arabic translations and to **kozel** for the Polish translations.",
+      "url": "https://github.com/decred/dcrdex/pull/2742"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2743,
+      "title": "ltc: switch ltcwallet to dcrlabs",
+      "author": "buck54321",
+      "mergedAt": "2024-04-30T03:48:41Z",
+      "body": "Switch to using the dcrlabs repo for ltcwallet. This upgrades existing wallets properly and restores old wallets from seed. The only caveat is we need to continue using the incorrect key scopes (e.g. `KeyScopeBIP0044WithBitcoinCoinID`) since existing wallets won't have initialized the newer scopes. An upgrade to ltcwallet is possible such that we could switch to the new key scopes, but it's not a small fix nor really necessary for our needs.",
+      "url": "https://github.com/decred/dcrdex/pull/2743"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2737,
+      "title": "mm: implement full cex api for simnet binance",
+      "author": "buck54321",
+      "mergedAt": "2024-04-30T14:48:25Z",
+      "body": "In order to fully test the arb bots, we need full control over the markets as well as functional deposits and withdrawals. This branch updates the **testbinance** program to implement the full binance API. We can add coins and markets as needed.\n\nMarket are randomized in a small range around a basis price based on current coinpap fiat rates.\n\nDid a fair amount of refactoring and fixed a couple of bugs.\n\nAdds trace logging for arb-mm bot. Run `./walletpair.sh --simnet --no-embed-site --log MM=trace` to enable trace logging for just the mm package.",
+      "url": "https://github.com/decred/dcrdex/pull/2737"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 208,
+      "title": "Misson Control Store: Improve performance",
+      "author": "matheusd",
+      "mergedAt": "2024-04-22T12:47:37Z",
+      "body": "This is a port of the upstream PR https://github.com/lightningnetwork/lnd/pull/8549",
+      "url": "https://github.com/decred/dcrlnd/pull/208"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 212,
+      "title": "rpcserver: add debug lines",
+      "author": "dajohi",
+      "mergedAt": "2024-04-22T17:12:10Z",
+      "url": "https://github.com/decred/dcrlnd/pull/212"
+    },
+    {
+      "repo": "decred/dcrtest",
+      "number": 21,
+      "title": "dcrdtest: Detect early and abnormal dcrd process shutdown.",
+      "author": "jrick",
+      "mergedAt": "2024-04-04T00:26:48Z",
+      "body": "Avoids waiting for a 10m timeout in go test, that ultimately results in the test being killed without any debug information available read from stdout or stderr.",
+      "url": "https://github.com/decred/dcrtest/pull/21"
+    },
+    {
+      "repo": "decred/dcrtest",
+      "number": 23,
+      "title": "Update CI with Go 1.21 and 1.22",
+      "author": "jrick",
+      "mergedAt": "2024-04-04T02:03:24Z",
+      "url": "https://github.com/decred/dcrtest/pull/23"
+    },
+    {
+      "repo": "decred/dcrtest",
+      "number": 22,
+      "title": "dcrdtest: avoid concurrent exec.Cmd.Wait calls ",
+      "author": "jrick",
+      "mergedAt": "2024-04-04T04:00:16Z",
+      "body": "exec.Cmd.Wait is not safe to call concurrently.  Instead, call this method\nonly once, in the goroutine started by node.start() used for abnormal process\nexit.  After Wait exits, assign the error and close a new cmdDone channel\nadded to the node struct.  This allows node.stop() to detect when process\nshutdown has occurred, and provides access to the error so it can be logged.\n\nSince some other parts of node.stop() were racy on reading node.cmd, and it\nwas unclear how it was intended to handle the difference between a node that\nwas never successfully started and one that was previously stopped, ...",
+      "url": "https://github.com/decred/dcrtest/pull/22"
+    },
+    {
+      "repo": "decred/dcrtest",
+      "number": 24,
+      "title": "dcrdtest: use node directory prefix for appdata",
+      "author": "jrick",
+      "mergedAt": "2024-04-04T17:09:37Z",
+      "url": "https://github.com/decred/dcrtest/pull/24"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2340,
+      "title": "chain: Wait for dcrd to sync before starting RPC sync",
+      "author": "matheusd",
+      "mergedAt": "2024-04-05T13:23:11Z",
+      "body": "This prevents the wallet from syncing from blockConnected messages when it is connected to a dcrd instance that is not yet as synced as the one the wallet has used in the past. This improves performance by batching the sync work in the initial getHeaders stage and prevents wallet misuse by ensuring the underlying dcrd is also synced to recent blocks.\n\nNote that the the case of a new wallet (with recorded tip height 0) connected to a network isolated dcrd instance (header and block height both 0) is explicitly allowed to proceed without waiting. This handles the use-cases of airgapped and empty...",
+      "url": "https://github.com/decred/dcrwallet/pull/2340"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2343,
+      "title": "lru: Implement Map type",
+      "author": "jrick",
+      "mergedAt": "2024-04-17T13:31:49Z",
+      "body": "Map is like Cache but records both a key and a value.\n\nA new Get method is added to receive the value for a key, if present.  When found, the item is moved to the front of the most-recently-used list.  Another method Hit is similar, marking the item (if any) as the most recently used, but discards the value.",
+      "url": "https://github.com/decred/dcrwallet/pull/2343"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2344,
+      "title": "Batch rescan database updates",
+      "author": "jrick",
+      "mergedAt": "2024-04-17T13:35:45Z",
+      "body": "RPC rescans were performing batching of 2000 blocks at a time, but separate database updates would occur for each block that contained any matching transactions.  To improve rescan performance, batch the update using a background goroutine worker when the total amount of transactions exceeds a value (currently untuned, but I observe significant rescan times with a first try guess of 256).",
+      "url": "https://github.com/decred/dcrwallet/pull/2344"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2306,
+      "title": "Add VSP URL to walletinfo result",
+      "author": "jrick",
+      "mergedAt": "2024-04-17T13:37:05Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2306"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2338,
+      "title": "Do not record unsigned split txs from purchasetickets",
+      "author": "jrick",
+      "mergedAt": "2024-04-17T13:39:53Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2338"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2287,
+      "title": "Implement spendoutputs JSON-RPC method",
+      "author": "jrick",
+      "mergedAt": "2024-04-17T14:56:16Z",
+      "body": "This method provides greater coin control when creating and sending transactions.  Rather than the wallet performing UTXO selection on its own, only the specified inputs and outputs (with the exception of wallet change) will be used.\n\nThis is intended to be a more ergonomic and easier to use alternative to the raw transaction RPCs (createrawtransaction, signrawtransaction, and sendrawtransaction).",
+      "url": "https://github.com/decred/dcrwallet/pull/2287"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2345,
+      "title": "Allow client certificate authentication to dcrd RPC",
+      "author": "jrick",
+      "mergedAt": "2024-04-18T17:38:45Z",
+      "body": "When the new config option --dcrdauthtype=clientcert is set, a client certificate and key (set by --dcrdclientcert and --dcrdclientkey) will be used to authenticate the dcrd JSON-RPC connection instead of basic authentication with a user and password.\n\nCloses #2101.",
+      "url": "https://github.com/decred/dcrwallet/pull/2345"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2198,
+      "title": "rpc: Require ticketHash for processUnmanagedTicket.",
+      "author": "jholdstock",
+      "mergedAt": "2024-04-23T13:43:36Z",
+      "body": "Previously the RPC help was reporting ticketHash as optional but the function returns an error if it is not provided.\n\nCloses #2197",
+      "url": "https://github.com/decred/dcrwallet/pull/2198"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2279,
+      "title": "vsp: Encapsulate VSP ticket logic in new VSPTicket struct",
+      "author": "jholdstock",
+      "mergedAt": "2024-04-25T21:59:19Z",
+      "body": "Upon creation, the new VSPTicket struct is initialized with all of the values necessary to register a ticket with a VSP. It is then passed into the VSP client. This helps to ensure no invalid tickets are added to a VSP client, thus removing a bunch of error handling from `vsp.go` and `feepayment.go`. It also reduces database access because values such as the raw transactions are retrieved once and then held in the VSPTicket struct to be reused.\n\nAs a result of this PR, a lot of duplicated logic and complexity are removed from `vsp.go` and `feepayment.go`. A lot of logic specific to VSP tickets...",
+      "url": "https://github.com/decred/dcrwallet/pull/2279"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2348,
+      "title": "multi: Expose disablerelaytx",
+      "author": "matheusd",
+      "mergedAt": "2024-04-26T13:37:57Z",
+      "body": "This setting allows the wallet to not sync mempool transactions when in SPV mode. This is useful to reduce cpu, memory and bandwidth consumption for wallets that see very few useful mempool transactions, such as wallets meant for only occasional use or mobile wallets.\n\nThe setting is exposed as a CLI or config argument --spvdisablerelaytx.\n\nRelated: https://github.com/decred/dcrd/issues/3234",
+      "url": "https://github.com/decred/dcrwallet/pull/2348"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 1,
+      "title": "goci: Add back linters.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-04-26T21:20:33Z",
+      "url": "https://github.com/decred/libwallet/pull/1"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "jzbz/node.dcr.pw",
+      "count": 9,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "809f669fa6c8",
+          "message": "Update pi",
+          "author": "jzbz",
+          "date": "2024-04-25T01:57:22Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/809f669fa6c8ff2eeab9fb94fa501df2edabfb1b"
+        },
+        {
+          "sha": "9d5358082b84",
+          "message": "Pi redirect",
+          "author": "jzbz",
+          "date": "2024-04-25T01:50:03Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/9d5358082b8406409095a9a58ef5f2e499667ae3"
+        },
+        {
+          "sha": "4634645d0b81",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2024-04-01T21:34:36Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/4634645d0b815351753c29f3b236a9039b206f0a"
+        },
+        {
+          "sha": "0e21b51d1d29",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2024-04-01T05:40:48Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/0e21b51d1d29fbadf3d4ed9f7473fab3149374f8"
+        },
+        {
+          "sha": "eb5997cd5ddf",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2024-04-01T05:26:40Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/eb5997cd5ddf18a21ac6f2398de96aa918bc75b5"
+        },
+        {
+          "sha": "2be3a5557ddd",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2024-04-01T05:25:45Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/2be3a5557ddd9c3252afee371e922bcde108eb06"
+        },
+        {
+          "sha": "683cc4ff6dbf",
+          "message": "Delete pi",
+          "author": "jzbz",
+          "date": "2024-04-01T05:25:10Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/683cc4ff6dbf134eb9c2b917a033cb03aeb22cb4"
+        },
+        {
+          "sha": "c41f6a8709eb",
+          "message": "Add files via upload",
+          "author": "jzbz",
+          "date": "2024-04-01T04:51:57Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/c41f6a8709ebc6263979c51183e6d1e8fee1ac45"
+        },
+        {
+          "sha": "846c05186871",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2024-04-01T04:47:11Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/846c0518687197031451cdce43fae7720a5b3b71"
+        }
+      ]
+    }
+  ],
+  "releases": [],
+  "newRepos": [
+    {
+      "name": "decred/libwallet",
+      "createdAt": "2024-04-25T19:23:45Z",
+      "url": "https://github.com/decred/libwallet"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "miki-totefu",
+      "pullRequests": 16,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 15,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 11,
+      "commits": 0
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 0,
+      "commits": 9
+    },
+    {
+      "login": "alexlyp",
+      "pullRequests": 8,
+      "commits": 0
+    },
+    {
+      "login": "matheusd",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "JustinBeBoy",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "month": "2026-01",
+  "from": "2026-01-01",
+  "to": "2026-01-31",
+  "harvestedAt": "2026-12-26T03:13:49Z",
+  "chain": {
+    "heightStart": 1041320,
+    "heightEnd": 1050295,
+    "blocks": 8976,
+    "transactions": 155805,
+    "ticketsBought": 46010,
+    "votes": 44655,
+    "revocations": 562,
+    "issuedDcr": 51536.53,
+    "supplyEndDcr": 17317882.3601749,
+    "feesDcr": 75.38,
+    "ticketPriceStartDcr": 189.76216475,
+    "ticketPriceEndDcr": 298.6721735,
+    "ticketPriceMinDcr": 194.83016338,
+    "ticketPriceMaxDcr": 335.27481757,
+    "ticketPoolStart": 39296,
+    "ticketPoolEnd": 41112,
+    "difficultyChangePct": 24.5
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 1048608,
+      "date": "2026-01-26",
+      "amountDcr": 2804.38,
+      "txid": "ec1407f612201877a0cf4719cc36917e3a1b200e958812d6e9144068c256807c",
+      "url": "https://data.dcr.pw/tx/ec1407f612201877a0cf4719cc36917e3a1b200e958812d6e9144068c256807c"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "cc5ea83ed9f6fe58",
+      "name": "Decred Vanguard 2026",
+      "author": "exitus",
+      "domain": "marketing",
+      "amountUsd": 65000,
+      "event": "published",
+      "date": "2026-01-26",
+      "url": "https://proposals.decred.org/record/cc5ea83ed9f6fe58",
+      "summary": "## Decred Vanguard 2026 Summary\n\nThis proposal requests continued funding for the Decred Vanguard outreach initiative. Vanguard is a community-based program tasked with promoting Decred across social media and seeking out new potential integrations and listings to expand Decred’s ecosystem. Contributors are incentivized to organize, form strategies, and ultimately be as loud about Decred as possible.\n\nMembers of Decred Vanguard possess comprehensive knowledge of the Decred ecosystem and serve as active advocates for the project. Core responsibilities include promoting Decred across social media, operating public Decred Full Nodes to strengthen network infrastructure, and pursuing integration opportunities with exchanges and platforms. Select members will additionally be tasked with managing treasury-funded market-making activities on Bison Wallet's stablecoin pairs.\n\n### Highlights from 2025:\n\nWe are pleased to add the following members who have shown commitment to helping spread Decred awareness:\n\n- [Bitsoshi](https://x.com/Bitsoshi) (Decred Evangelist)\n- [Atomic Swap](https://x.com/davesaddress) (Long-time Aussie supporter)\n- [Philemon]((https://x.com/DecredAF)) (Decred Africa)\n-..."
+    },
+    {
+      "token": "c72e7451e4909a20",
+      "name": "1 year extension for DCR/USDT Hummingbot Miner campaign on Binance",
+      "author": "coinalpha",
+      "domain": "marketing",
+      "amountUsd": 52800,
+      "event": "published",
+      "date": "2026-01-10",
+      "url": "https://proposals.decred.org/record/c72e7451e4909a20",
+      "summary": "**Hummingbot Miner campaign 1 year extension for DCR/USDT on Binance**\n\n**What**\n\nThis submission proposes to extend the existing campaign on Hummingbot Miner platform for an additional 48 weeks. The requested funds will be used to cover the platform fee and the reward pool to be distributed among users.\n\n**Why**\n\nThe Hummingbot Miner campaign has helped DCR increase their top of the book liquidity on Binance as well as the organic daily trading volume. During the last year, the platform has contributed an average liquidity of $26.1K within 1% spread, and average daily volume of $62.6k (5.02% of total traded volume). \n\n**​​Why are we submitting an extension proposal before the previous one concludes?**\n\nDue to the time required to review invoices and authorize Treasury Spend (TSpend) transactions, we are submitting this extension proposal early to minimize the gap between liquidity miner campaigns and avoid interruptions. Long, uninterrupted campaigns have proven to yield better results than shorter, non-continuous ones, as users are more willing to commit more capital and time to campaigns with longer durations.\n\n**How**\n\nHummingbot Miner is a crowd-source liquidity platform that ..."
+    },
+    {
+      "token": "83d20ca89d31021e",
+      "name": "1 year Hummingbot Miner campaign for DCR/USDT on MEXC",
+      "author": "coinalpha",
+      "domain": "marketing",
+      "amountUsd": 52800,
+      "event": "published",
+      "date": "2026-01-10",
+      "url": "https://proposals.decred.org/record/83d20ca89d31021e",
+      "summary": "**1 year Hummingbot Miner campaign for DCR/USDT on MEXC**\n\n**What**\n\nThis submission proposes to run a campaign on Hummingbot Miner platform (`http://miner.hummingbot.io`), in order to improve organic liquidity and trading activity on MEXC for DCR/USDT. The requested funds will be used to cover the platform fees and the reward pool to be distributed among users. \n\n**Why**\n\nA Hummingbot Miner campaign will help DCR increase their top of the book liquidity on MEXC as well as the organic daily trading volume. \nDuring the last year, the platform has contributed an average liquidity of $26.1k within 1% spread, and average daily volume of $62.6k (5.02% of total traded volume) on Binance. \n\n**How**\n\nHummingbot Miner is a crowd-source liquidity platform that provides an alternative/complement to traditional market making. Projects provide weekly rewards to incentivize users to market make for them, using their own capital. All users providing liquidity within the 2% bid/ask spread are eligible and compete against each other for a bigger piece of the reward pool. The tighter their spreads and the bigger their orders, the more competitive they become, thus incentivizing top of the book liqui..."
+    },
+    {
+      "token": "b4ea3d6deacb1d77",
+      "name": "Decred Status platform 2026",
+      "author": "peter_zen",
+      "domain": "development",
+      "amountUsd": 2480,
+      "event": "vote started",
+      "date": "2026-01-09",
+      "url": "https://proposals.decred.org/record/b4ea3d6deacb1d77",
+      "summary": "## What\n\nThis prop covers the operation of the dcrstatus platform created via https://proposals.decred.org/record/2fc8466.\n\nhttps://is.decred.online/\n\nMatrix notification group: https://matrix.to/#/!ZuAXrjFkzwbTLGPits:decred.org?via=decred.org\n\n## Scope of work\n\nThe status platform has been in operation for 2 years.  Uptime Kuma has been running smoothly during this time, with the customization applied it gives reliable information about the status of the monitored services. This proposal seeks funding for its operation in the year 2026.\n\n## Who\n\n * [peterzen](https://github.com/peterzen) (@peter_zen:decred.org)  Development/configuration, maintenance/ops\n * [jholdstock](https://github.com/jholdstock) (@jholdstock:decred.org)  Development/configuration, maintenance/ops\n\n## Cost breakdown\n\n| Item           | Period       |   |   |\n|----------------|--------------|-------|---| |\n| 1. VPS cost (provider account paid in full upfront for the entire period)           | Jan 2026-Jan 2027| $20 / month  | $240 |\n| 2. Domain fee, TLS cert     | Jan 2026-Jan 2027 | $160 / year   | $160  |\n| 3. Maintenance/ops          | Jan 2026-Jan 2027 | 1 hr/week @ $40   | $2,080 |\n| __Total__      |      ..."
+    },
+    {
+      "token": "b4ea3d6deacb1d77",
+      "name": "Decred Status platform 2026",
+      "author": "peter_zen",
+      "domain": "development",
+      "amountUsd": 2480,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 11946,
+      "no": 1549,
+      "approvalPct": 88.5,
+      "turnoutPct": 32,
+      "quorumMet": true,
+      "date": "2026-01-17",
+      "url": "https://proposals.decred.org/record/b4ea3d6deacb1d77",
+      "summary": "## What\n\nThis prop covers the operation of the dcrstatus platform created via https://proposals.decred.org/record/2fc8466.\n\nhttps://is.decred.online/\n\nMatrix notification group: https://matrix.to/#/!ZuAXrjFkzwbTLGPits:decred.org?via=decred.org\n\n## Scope of work\n\nThe status platform has been in operation for 2 years.  Uptime Kuma has been running smoothly during this time, with the customization applied it gives reliable information about the status of the monitored services. This proposal seeks funding for its operation in the year 2026.\n\n## Who\n\n * [peterzen](https://github.com/peterzen) (@peter_zen:decred.org)  Development/configuration, maintenance/ops\n * [jholdstock](https://github.com/jholdstock) (@jholdstock:decred.org)  Development/configuration, maintenance/ops\n\n## Cost breakdown\n\n| Item           | Period       |   |   |\n|----------------|--------------|-------|---| |\n| 1. VPS cost (provider account paid in full upfront for the entire period)           | Jan 2026-Jan 2027| $20 / month  | $240 |\n| 2. Domain fee, TLS cert     | Jan 2026-Jan 2027 | $160 / year   | $160  |\n| 3. Maintenance/ops          | Jan 2026-Jan 2027 | 1 hr/week @ $40   | $2,080 |\n| __Total__      |      ..."
+    },
+    {
+      "token": "d9441e9322dc0b1f",
+      "name": "Schnorr Poker: Retroactive Billing",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 25715,
+      "event": "vote started",
+      "date": "2026-01-09",
+      "url": "https://proposals.decred.org/record/d9441e9322dc0b1f",
+      "summary": "## Introduction\n\nI submitted a [Poker proposal](https://proposals.decred.org/record/f9d81c2) last year. The game is now live on **mainnet** with builds for [Windows, Linux and Mac](https://github.com/vctt94/pokerbisonrelay/releases).\n\n### Home\n![pokerui.png](632fc99498aa3750f3671c02399b04ba6cd6721f105d0797cad26b9df7ec698b)\n\n---\n\n### Game View\n\n### Classic Theme - UI Icons Medium\n\n![classic.png](6cc56df9d79b0e482cccb994c69567096d4bd758494758f70aa8ca8a20d77a4e)\n\n---\n### Decred Theme - UI Icons Large\n\n![download.png](5b7a52b2c5c8e7deba5a856ae6db0ebad6b94fd291c678409496f3dbc67607d9)\n---\n\n## Why am I submitting this proposal?\n\nAs mentioned on my last [pong proposal](https://proposals.decred.org/record/8f9d666), the poker proposal as initially proposed anchored on the bison relay network ended up not being viable because of the need for the server to hold funds.\n\nAnd as mentioned I solved this problem using Schnorr adaptor signatures, making self custodial betting viable.\n\nAlso, delays on the pong proposal and bison relay releases resulted in the original Poker proposal period ending in the middle of development, which prevented me from invoicing the remaining funds.\n\nFrom the original  ..."
+    },
+    {
+      "token": "d9441e9322dc0b1f",
+      "name": "Schnorr Poker: Retroactive Billing",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 25715,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 7072,
+      "no": 3645,
+      "approvalPct": 66,
+      "turnoutPct": 25.4,
+      "quorumMet": true,
+      "date": "2026-01-17",
+      "url": "https://proposals.decred.org/record/d9441e9322dc0b1f",
+      "summary": "## Introduction\n\nI submitted a [Poker proposal](https://proposals.decred.org/record/f9d81c2) last year. The game is now live on **mainnet** with builds for [Windows, Linux and Mac](https://github.com/vctt94/pokerbisonrelay/releases).\n\n### Home\n![pokerui.png](632fc99498aa3750f3671c02399b04ba6cd6721f105d0797cad26b9df7ec698b)\n\n---\n\n### Game View\n\n### Classic Theme - UI Icons Medium\n\n![classic.png](6cc56df9d79b0e482cccb994c69567096d4bd758494758f70aa8ca8a20d77a4e)\n\n---\n### Decred Theme - UI Icons Large\n\n![download.png](5b7a52b2c5c8e7deba5a856ae6db0ebad6b94fd291c678409496f3dbc67607d9)\n---\n\n## Why am I submitting this proposal?\n\nAs mentioned on my last [pong proposal](https://proposals.decred.org/record/8f9d666), the poker proposal as initially proposed anchored on the bison relay network ended up not being viable because of the need for the server to hold funds.\n\nAnd as mentioned I solved this problem using Schnorr adaptor signatures, making self custodial betting viable.\n\nAlso, delays on the pong proposal and bison relay releases resulted in the original Poker proposal period ending in the middle of development, which prevented me from invoicing the remaining funds.\n\nFrom the original  ..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "decred/dcrbounty",
+      "number": 105,
+      "title": "Add madhav0x1d to HoF.",
+      "author": "jholdstock",
+      "mergedAt": "2026-01-13T10:48:44Z",
+      "body": "- Add latest Hall of Fame entry - madhav0x1d\n- Add icons for social media links\n- Enable LinkedIn to be used as a social media link\n- Slight visual update, fixing some alignment and increasing the size of the ranking number\n\n### Before\n\n<img width=\"842\" height=\"420\" alt=\"Screenshot From 2025-12-15 09-53-28\" src=\"https://github.com/user-attachments/assets/f62c857b-640b-466c-bd5f-b20f54c09f81\" />\n\n### After\n\n<img width=\"842\" height=\"420\" alt=\"Screenshot From 2025-12-15 09-53-16\" src=\"https://github.com/user-attachments/assets/fccb041f-7544-4037-a01e-532fd3c0c808\" />",
+      "url": "https://github.com/decred/dcrbounty/pull/105"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3596,
+      "title": "mixing: Remove reference to x25519",
+      "author": "jrick",
+      "mergedAt": "2026-01-06T19:39:30Z",
+      "body": "x25519 was the ECDH used in the older client-server mixing implementation, but this was replaced with secp256k1 ECDH in the peer-to-peer implementation. Remove a lingering reference to x25519 that didn't get updated.",
+      "url": "https://github.com/decred/dcrd/pull/3596"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3589,
+      "title": "wire: Optimize writes to bytes.Buffer",
+      "author": "jrick",
+      "mergedAt": "2026-01-06T20:01:47Z",
+      "body": "This special cases writes to bytes.Buffer, which is always the writer type written to by WriteMessageN.  There are several optimizations that can be implemented by special casing this type:\n\nFirst, pulling temporary short buffers from binary freelist can be skipped entirely, and instead the binary encoding of integers can be appended directly to its existing capacity.  This avoids the synchronization cost to add and remove buffers from the free list, and for applications which only ever write wire messages with WriteMessageN, the allocation and ongoing garbage collection scanning cost to for t...",
+      "url": "https://github.com/decred/dcrd/pull/3589"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3590,
+      "title": "wire: Optimize writes to hashers",
+      "author": "jrick",
+      "mergedAt": "2026-01-06T20:17:04Z",
+      "body": "This adds two additional type cases to the optimized writes for BLAKE-256 (used by transactions and the original PoW algorithm) and BLAKE-3 (used by the current PoW algorithm).  It also updates both the block header and transaction code to use these hashers during the calculation of block and transaction hashes.\n\nRequires #3589.",
+      "url": "https://github.com/decred/dcrd/pull/3590"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3597,
+      "title": "wire: Fix {read,write}Element *[4]byte case",
+      "author": "jrick",
+      "mergedAt": "2026-01-08T16:32:05Z",
+      "body": "A previous commit which intended to remove the no longer used *[4]byte special case (for message header checksums) from writeElement inadvertently removed this from readElement instead.  Remove it from the intended place, and restore the readElement case to avoid hitting the slow path.",
+      "url": "https://github.com/decred/dcrd/pull/3597"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3599,
+      "title": "docs: Update README storage requirements.",
+      "author": "matthawkins90",
+      "mergedAt": "2026-01-15T03:07:38Z",
+      "labels": [
+        "documentation"
+      ],
+      "body": "I noticed that the README was a bit out of date, and also I just did a fresh IBD and noticed that it needed even more space than the dcrdata blockchain size chart shows.  Originally I was planning to just create a zfs zvol for the chain data that was ~20 GB (based on dcrdata), but that wouldn't have been enough.",
+      "url": "https://github.com/decred/dcrd/pull/3599"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3600,
+      "title": "docker: Update image to golang:1.25.6-alpine3.23.",
+      "author": "davecgh",
+      "mergedAt": "2026-01-20T04:23:37Z",
+      "body": "This updates the docker image to golang:1.25.6-alpine3.23.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.25.6-alpine3.23\n1.25.6-alpine3.23: Pulling from library/golang\n...\nDigest: sha256:bc2596742c7a01aa8c520a075515c7fee21024b05bfaa18bd674fe82c100a05d\n...\n```\n\nAlternatively, the index digest may be confirmed directly from the [multi-platform image](https://hub.docker.com/layers/library/golang/1.25.6-alpine3.23/images/sha256-217cb265b15f1bce711dda88e3dd2302da61b8b1096d6afe15727a7e96719dd1) for golang:1.25.6-alpine3.23 on docker hub.",
+      "url": "https://github.com/decred/dcrd/pull/3600"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3601,
+      "title": "server: Disconnect banned peers earlier.",
+      "author": "davecgh",
+      "mergedAt": "2026-01-23T08:05:19Z",
+      "body": "Due to legacy reasons that no longer apply, the logic that handles banned peers currently happens after version negotiation has taken place.  While there is nothing inherently wrong with it happening after negotiation, it does mean that it is doing additional work that is no longer strictly required.\n\nWith that in mind, this refactors the logic that handles banned peers to happen immediately upon seeing new connections.",
+      "url": "https://github.com/decred/dcrd/pull/3601"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3602,
+      "title": "netsync: Detect and log db corruption on headers.",
+      "author": "davecgh",
+      "mergedAt": "2026-01-24T05:56:28Z",
+      "body": "Prior to the introduction of headers-first semantics, all header processing happened in memory and therefore had a smaller set of possible errors, so the error logging for them was purely for the purposes of debug and logged accordingly at the debug level.\n\nHowever, now that headers-first semantics are in use, the headers are saved to the database which means database corruption is a possible error.  As a result, it was observed that database corruption was being hidden behind debug logs when it really shouldn't be.\n\nThis resolves that by updating the header processing path to use the same err...",
+      "url": "https://github.com/decred/dcrd/pull/3602"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3604,
+      "title": "mixing/utxoproof: Add benchmarks.",
+      "author": "davecgh",
+      "mergedAt": "2026-01-26T17:33:15Z",
+      "body": "This adds benchmarks for signing and validating utxo proofs.",
+      "url": "https://github.com/decred/dcrd/pull/3604"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3603,
+      "title": "mixing: Avoid hash.Hash and Sum(nil) calls",
+      "author": "jrick",
+      "mergedAt": "2026-01-26T17:57:25Z",
+      "body": "Sum(nil) creates an unnecessary heap allocation appending the digest to the nil slice.  Replace these calls with direct calls to the (*blake256.Hasher256).Sum256 method to avoid unnecessary allocations and copies.",
+      "url": "https://github.com/decred/dcrd/pull/3603"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3605,
+      "title": "mixing: Optimize mix message signature funcs.",
+      "author": "jrick",
+      "mergedAt": "2026-01-28T19:56:56Z",
+      "url": "https://github.com/decred/dcrd/pull/3605"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3607,
+      "title": "server: Update mempool orphan eviction debug log.",
+      "author": "davecgh",
+      "mergedAt": "2026-01-30T23:31:10Z",
+      "body": "This modifies the debug log for evicted mempool orphans to explicitly call out that it is referring to mempool orphans to avoid any potential confusion between orphans of other types that exist (for example mixpool orphans).",
+      "url": "https://github.com/decred/dcrd/pull/3607"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3606,
+      "title": "mixing: Improve orphan handling.",
+      "author": "davecgh",
+      "mergedAt": "2026-01-31T08:28:29Z",
+      "body": "This improves the handling of mixing message orphans destined for the the mixing pool and includes some other miscellaneous improvements related to readability and maintainability.\n\nA high level overview of the changes follows:\n\n- Implement message source tracking\n- Consolidate orphan addition and removal for more consistent handling\n  - Provide additional debug logging for removals and additions\n- Proactively evict orphans after a max limit\n- Rename the mix message acceptance interface method for the RPC server from `SubmitMixMessage` to `AcceptMixMessage`\n- Use standard library methods for c...",
+      "url": "https://github.com/decred/dcrd/pull/3606"
+    },
+    {
+      "repo": "decred/dcrdevdocs",
+      "number": 111,
+      "title": "ci: Update build tools etc.",
+      "author": "jholdstock",
+      "mergedAt": "2026-01-05T16:59:24Z",
+      "body": "This is likely to be the last update for mkdocs-material as the lead dev has launched a new project and put mkdocs-material into maintenance mode.",
+      "url": "https://github.com/decred/dcrdevdocs/pull/111"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3460,
+      "title": "client/core: Fix stack overflow in WalletTransaction",
+      "author": "martonp",
+      "mergedAt": "2026-01-05T03:26:32Z",
+      "url": "https://github.com/decred/dcrdex/pull/3460"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3462,
+      "title": "deps: Update mixing client.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-01-06T09:14:03Z",
+      "url": "https://github.com/decred/dcrdex/pull/3462"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3463,
+      "title": "multi: Set version to v1.0.6.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-01-06T09:14:23Z",
+      "url": "https://github.com/decred/dcrdex/pull/3463"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3464,
+      "title": "Disable messari fiat rate source",
+      "author": "ukane-philemon",
+      "mergedAt": "2026-01-07T01:44:30Z",
+      "url": "https://github.com/decred/dcrdex/pull/3464"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3458,
+      "title": "UI: fix incorrect usd fee error when sending usdc",
+      "author": "JustinBeBoy",
+      "mergedAt": "2026-01-12T03:06:12Z",
+      "body": "~Close #3457~\n\nThis PR: \n- fix incorrect usd fee error when sending usdc.\n- Add a polling-based scanner with block-range chunking to retrieve transaction history.\n\nScreen Shot:\n- USD fee:\n<p align=\"center\">\n<img width=\"33%\" alt=\"p1\" src=\"https://github.com/user-attachments/assets/e1e3e198-08d9-451f-b8bd-e9b49ebf7ca3\" />\n<img width=\"33%\" alt=\"p2\" src=\"https://github.com/user-attachments/assets/cab4a127-8a20-4de9-ba7f-ea95db85b362\" />\n<img width=\"33%\" alt=\"p3\" src=\"https://github.com/user-attachments/assets/488b2fd6-c744-44eb-87c3-2984424a3bfa\" />\n</p>\n\n- Transaction history\n\nbefore:\n\n<p align=\"...",
+      "url": "https://github.com/decred/dcrdex/pull/3458"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3471,
+      "title": "ui: hide \"~USD\" when no fiat rate is available",
+      "author": "JustinBeBoy",
+      "mergedAt": "2026-01-14T02:05:47Z",
+      "body": "close #3113 \n\nI have checked the issue #3113 and the issues regarding the BTC fee rate being too high and the Balance check being incorrect have been resolved previously, so this PR:\n\n- Fix misleading \"~ USD\" display in bond-view when no fiat rate is available\n- The fiat box is now hidden when fiatRate is undefined/null",
+      "url": "https://github.com/decred/dcrdex/pull/3471"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3473,
+      "title": "ui: fix bricked app after interrupt during registration",
+      "author": "JustinBeBoy",
+      "mergedAt": "2026-01-15T03:44:31Z",
+      "body": "Close #3472 \n\nThis PR:\n- Fixed login form not working on register page when app restarts after interrupting at the \"Select your bond asset\" screen.",
+      "url": "https://github.com/decred/dcrdex/pull/3473"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3479,
+      "title": "switch bchwallet and go-bip39 to bisoncraft",
+      "author": "buck54321",
+      "mergedAt": "2026-01-16T17:58:44Z",
+      "body": "github.com/tyler-smith/go-bip39 disappeared. This is just fixing the resulting dependency issues.",
+      "url": "https://github.com/decred/dcrdex/pull/3479"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3483,
+      "title": "dcrdata.org -> decred.org",
+      "author": "dajohi",
+      "mergedAt": "2026-01-20T04:53:42Z",
+      "url": "https://github.com/decred/dcrdex/pull/3483"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3480,
+      "title": "testing/btc: migrate harness to descriptor wallets",
+      "author": "JustinBeBoy",
+      "mergedAt": "2026-01-21T01:20:51Z",
+      "body": "Close #3475 \n\nThis PR:\n- Migrated BTC testing harness from legacy wallets to descriptor wallets to be compatible with Bitcoin Core v26.0.0+ (tested up to v30.2)",
+      "url": "https://github.com/decred/dcrdex/pull/3480"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3481,
+      "title": "lexi: Lexi db explorer program",
+      "author": "martonp",
+      "mergedAt": "2026-01-22T02:51:22Z",
+      "body": "Adds a command line tool to explorer the contents of a lexi database.\n\n<img width=\"663\" height=\"233\" alt=\"Screenshot 2026-01-18 at 5 36 18 PM\" src=\"https://github.com/user-attachments/assets/d562d2d8-8a20-4e9b-aba4-f30e0f0348dd\" />\n<img width=\"663\" height=\"233\" alt=\"Screenshot 2026-01-18 at 5 36 24 PM\" src=\"https://github.com/user-attachments/assets/9cd1ffa4-c209-4d92-9547-ca4bccdbe13e\" />\n<img width=\"663\" height=\"233\" alt=\"Screenshot 2026-01-18 at 5 36 34 PM\" src=\"https://github.com/user-attachments/assets/c0de4b82-e7c5-4d5e-bb7c-aa494cefd175\" />\n<img width=\"1351\" height=\"853\" alt=\"Screenshot...",
+      "url": "https://github.com/decred/dcrdex/pull/3481"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3485,
+      "title": "client/rpcserver: fix startmmbot and stopmmbot help messages",
+      "author": "martonp",
+      "mergedAt": "2026-01-22T04:28:08Z",
+      "body": "The parameters were marked as optional when they were actually required.\n\nCloses #3477",
+      "url": "https://github.com/decred/dcrdex/pull/3485"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3482,
+      "title": "deps: Update to latest badger version ",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-01-23T03:14:31Z",
+      "body": "Moves old db aside and warns.",
+      "url": "https://github.com/decred/dcrdex/pull/3482"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3486,
+      "title": "web: Update lodash dep.",
+      "author": "JoeGruffins",
+      "mergedAt": "2026-01-23T03:14:50Z",
+      "body": "```\n$ npm audit\n# npm audit report\n\nlodash  4.0.0 - 4.17.21\nSeverity: moderate\nLodash has Prototype Pollution Vulnerability in `_.unset` and `_.omit` functions - https://github.com/advisories/GHSA-xxjr-mmjv-4gpg\nfix available via `npm audit fix`\nnode_modules/lodash\n\n1 moderate severity vulnerability\n\nTo address all issues, run:\n  npm audit fix\n```",
+      "url": "https://github.com/decred/dcrdex/pull/3486"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3484,
+      "title": "multi: Bridge UI",
+      "author": "martonp",
+      "mergedAt": "2026-01-23T06:34:30Z",
+      "body": "Adds a UI to the wallets page that allows users to bridge EVM assets between chains.\n\nAdditionally:\n- Communicates fees for bridge completion transactions to the initiator\n- Adds an index to the eth transaction db to be able to query bridge initiations by asset ID.\n\nI commented out the USDC bridge temporarily as it has there is a new version and the code needs to be updated to support it.\n<img width=\"675\" height=\"407\" alt=\"Screenshot 2026-01-21 at 6 20 25 PM\" src=\"https://github.com/user-attachments/assets/f93cdf58-106c-4722-8e44-2b1bb87e358f\" />\n\n<img width=\"1072\" height=\"707\" alt=\"Screenshot...",
+      "url": "https://github.com/decred/dcrdex/pull/3484"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3441,
+      "title": "xmr: Download required monero client tools.",
+      "author": "dev-warrior777",
+      "mergedAt": "2026-01-27T07:07:04Z",
+      "body": "Completes #3383\n\n* Removed tools configuration\n\nSome more cleanup to do before review.",
+      "url": "https://github.com/decred/dcrdex/pull/3441"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3492,
+      "title": "mm: Market Making RPC fixes",
+      "author": "martonp",
+      "mergedAt": "2026-01-29T01:39:18Z",
+      "body": "- Allow starting / stopping all bots in config file\n- Make stopping async so that RPC command doesn't time out\n- Update UI to support new async bot stopping\n- Export RPC config",
+      "url": "https://github.com/decred/dcrdex/pull/3492"
+    },
+    {
+      "repo": "decred/dcrdocs",
+      "number": 1250,
+      "title": "Update dependencies, build etc.",
+      "author": "jholdstock",
+      "mergedAt": "2026-01-05T16:57:39Z",
+      "body": "This is likely to be the last update for mkdocs-material as the lead dev has launched a new project and put mkdocs-material into maintenance mode.",
+      "url": "https://github.com/decred/dcrdocs/pull/1250"
+    },
+    {
+      "repo": "decred/dcrdocs",
+      "number": 1251,
+      "title": "Consistent formatting for mobile wallet page",
+      "author": "jholdstock",
+      "mergedAt": "2026-01-05T16:58:51Z",
+      "body": "Just formatting recent changes to make them consistent with the rest of the site:\n\n- Use bullets for lists\n- Second level headers instead of third\n- Separate sections with <hr>\n\nAlso added a link for \"SPV\" to the SPV page.",
+      "url": "https://github.com/decred/dcrdocs/pull/1251"
+    },
+    {
+      "repo": "decred/dcrpool",
+      "number": 445,
+      "title": "build: Update Decred deps.",
+      "author": "dajohi",
+      "mergedAt": "2026-01-28T07:47:23Z",
+      "body": "Test against Go 1.25",
+      "url": "https://github.com/decred/dcrpool/pull/445"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2606,
+      "title": "p2p: Handle peer ID wraparound",
+      "author": "jrick",
+      "mergedAt": "2026-01-26T14:40:14Z",
+      "body": "When wraparound of the uint64 peer ID counter occurs, take care to never conflict (sharing a peer ID) with existing peers who are still connected with the same ID.\n\nWhile here, continue to skip the zero ID (remote peer IDs always start at one) so zero can be reserved for local peer usage.",
+      "url": "https://github.com/decred/dcrwallet/pull/2606"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2605,
+      "title": "jsonrpc: Separate error handling for MaxBytesError",
+      "author": "jholdstock",
+      "mergedAt": "2026-01-28T14:32:22Z",
+      "body": "POST request handler would previously write `413 Request Too Large` regardless of error type, now it only does so when appropriate.\n\nAlso a couple of other minor improvements/fixes.",
+      "url": "https://github.com/decred/dcrwallet/pull/2605"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2607,
+      "title": "Respect --changeaccount with unmixed ticket autobuying",
+      "author": "jrick",
+      "mergedAt": "2026-01-30T15:16:42Z",
+      "body": "There is currently no way to set the change account used by individual split transactions when running the ticket autobuyer without mixing, as this account was never looked up from the config.  Allow the change account to be specified with unmixed ticket buying, defaulting to the purchase account if it is unset. The change account remains required if mixing is enabled.",
+      "url": "https://github.com/decred/dcrwallet/pull/2607"
+    },
+    {
+      "repo": "decred/dcrwebapi",
+      "number": 204,
+      "title": "Add dcr.cerebro.host VSP to mainnet list",
+      "author": "VirgilBB",
+      "mergedAt": "2026-01-08T14:28:14Z",
+      "body": "- VSP launched on September 9, 2024\n- Operational for over 3 months\n- Successfully voted 6 tickets\n- Currently managing 9 live tickets\n- VSP API endpoint: https://dcr.cerebro.host/api/v3/vspinfo\n- Fee: 0.888%\n- Network: mainnet\n- First ticket voted on October 31, 2024 (52 days after launch)\n- 5 voting wallets currently online",
+      "url": "https://github.com/decred/dcrwebapi/pull/204"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 505,
+      "title": "Constant time compare for admin password.",
+      "author": "jholdstock",
+      "mergedAt": "2026-01-12T12:14:17Z",
+      "body": "Using a constant time comparison for the admin password reduces the chance brute forcing the password via a side-channel/timing attack.",
+      "url": "https://github.com/decred/vspd/pull/505"
+    },
+    {
+      "repo": "karamble/braibot",
+      "number": 1,
+      "title": "fix: add missing IsPM and GC fields to image2video VideoRequest",
+      "author": "karamble",
+      "mergedAt": "2026-01-31T03:05:35Z",
+      "body": "Adds the missing IsPM and GC fields to the VideoRequest in the image2video command, so billing statements correctly reflect the message context.",
+      "url": "https://github.com/karamble/braibot/pull/1"
+    },
+    {
+      "repo": "karamble/braibot",
+      "number": 2,
+      "title": "add Grok Imagine Video text-to-video model",
+      "author": "karamble",
+      "mergedAt": "2026-01-31T03:22:25Z",
+      "body": "Add grok-imagine-video-text model supporting text-to-video generation via the xAI Grok Imagine Video API at $0.08/second with per-second billing. Supports prompt, duration (1-15s), aspect ratio, and resolution (480p/720p) parameters. Also adds --resolution flag parsing to the argument parser.",
+      "url": "https://github.com/karamble/braibot/pull/2"
+    },
+    {
+      "repo": "karamble/braibot",
+      "number": 3,
+      "title": "finish grok video requests with video PM",
+      "author": "karamble",
+      "mergedAt": "2026-01-31T03:29:48Z",
+      "url": "https://github.com/karamble/braibot/pull/3"
+    },
+    {
+      "repo": "karamble/karambles-umbrel",
+      "number": 3,
+      "title": "Update dcrpulse to v1.0.3 with Decred v2.1.3",
+      "author": "karamble",
+      "mergedAt": "2026-01-30T17:22:35Z",
+      "body": "- Bump version to 1.0.3, update port to 8735\n- Update dcrd and dcrwallet images to v2.1.3\n- Update dashboard image to v1.0.3\n- Remove hardcoded DNS and internal network config\n- Remove version strings from description",
+      "url": "https://github.com/karamble/karambles-umbrel/pull/3"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "karamble/braibot",
+      "count": 14,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "af4dde945e36",
+          "message": "finish grok video requests with video PM (#3)",
+          "author": "karamble",
+          "date": "2026-01-31T03:29:48Z",
+          "url": "https://github.com/karamble/braibot/commit/af4dde945e36f4ae1fa9f9699e0cbbb9da2016af"
+        },
+        {
+          "sha": "e083b5254446",
+          "message": "add Grok Imagine Video text-to-video model",
+          "author": "karamble",
+          "date": "2026-01-31T03:22:25Z",
+          "url": "https://github.com/karamble/braibot/commit/e083b52544464c90146f486b5c759b4c4e3acdb2"
+        },
+        {
+          "sha": "cf750895c387",
+          "message": "fix: add missing IsPM and GC fields to image2video VideoRequest",
+          "author": "karamble",
+          "date": "2026-01-31T03:05:35Z",
+          "url": "https://github.com/karamble/braibot/commit/cf750895c38765a2ea88aa963d146ae71c4ef832"
+        },
+        {
+          "sha": "58513cf623c5",
+          "message": "fix: add missing IsPM and GC fields to image2video VideoRequest",
+          "author": "karamble",
+          "date": "2026-01-31T02:40:05Z",
+          "url": "https://github.com/karamble/braibot/commit/58513cf623c52224712683bee86aa5e2fe000297"
+        },
+        {
+          "sha": "2cc9f5433568",
+          "message": "fix: cancel context before closing bot on shutdown",
+          "author": "karamble",
+          "date": "2026-01-31T02:15:38Z",
+          "url": "https://github.com/karamble/braibot/commit/2cc9f5433568416c65e1f32fa59fecf5afec6ae1"
+        },
+        {
+          "sha": "c14a0606201c",
+          "message": "Add billing statement to image2video command",
+          "author": "karamble",
+          "date": "2026-01-31T01:44:06Z",
+          "url": "https://github.com/karamble/braibot/commit/c14a0606201c60917ff8c7e371acad6d151615be"
+        },
+        {
+          "sha": "561b7a463beb",
+          "message": "Image2videopersec",
+          "author": "karamble",
+          "date": "2026-01-31T01:24:07Z",
+          "url": "https://github.com/karamble/braibot/commit/561b7a463bebe31a2cd2166717956ee4e915abd3"
+        },
+        {
+          "sha": "10bda2c55039",
+          "message": "add Grok Imagine Video image-to-video model",
+          "author": "karamble",
+          "date": "2026-01-31T01:21:56Z",
+          "url": "https://github.com/karamble/braibot/commit/10bda2c550396f8d05caf82c48ceceae63b156b2"
+        },
+        {
+          "sha": "b4ac7e5b6d2b",
+          "message": "add Kling motion control",
+          "author": "karamble",
+          "date": "2026-01-18T23:00:25Z",
+          "url": "https://github.com/karamble/braibot/commit/b4ac7e5b6d2b8f888f68b525e785edbeaabe1193"
+        },
+        {
+          "sha": "158a47980bfa",
+          "message": "fix: change ScribeWord.SpeakerID from *int to *string",
+          "author": "karamble",
+          "date": "2026-01-17T02:45:03Z",
+          "url": "https://github.com/karamble/braibot/commit/158a47980bfab26793105d8d7192b7fffdca8b41"
+        },
+        {
+          "sha": "7187ed872775",
+          "message": "feat(fal): add queue info callback and job recovery support",
+          "author": "karamble",
+          "date": "2026-01-08T22:37:51Z",
+          "url": "https://github.com/karamble/braibot/commit/7187ed872775f14be9a5485010665cdbd83431d0"
+        },
+        {
+          "sha": "7de6be252ca2",
+          "message": "add veo3fast video model",
+          "author": "karamble",
+          "date": "2026-01-08T00:24:17Z",
+          "url": "https://github.com/karamble/braibot/commit/7de6be252ca2c4c2d8af975ac0742f778426201a"
+        },
+        {
+          "sha": "7c58aa7a39fa",
+          "message": "add veo3 video model",
+          "author": "karamble",
+          "date": "2026-01-07T22:51:10Z",
+          "url": "https://github.com/karamble/braibot/commit/7c58aa7a39fa5f3cf2228589a76958a30b202adf"
+        },
+        {
+          "sha": "092a23a5c034",
+          "message": "introduce hailuo v0.2 text2video",
+          "author": "karamble",
+          "date": "2026-01-07T21:57:34Z",
+          "url": "https://github.com/karamble/braibot/commit/092a23a5c034d65af6413421345730b727b19af1"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "count": 4,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "2ec42de69355",
+          "message": "Update Docker image SHA256 hashes for Umbrel with latest tags",
+          "author": "karamble",
+          "date": "2026-01-29T15:46:32Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/2ec42de69355068d380d9285fe5b1f95ca63448a"
+        },
+        {
+          "sha": "32be6a468a06",
+          "message": "Bump version to 1.0.3",
+          "author": "karamble",
+          "date": "2026-01-29T15:30:56Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/32be6a468a0676145efd3ea83867cba5ee5e1c37"
+        },
+        {
+          "sha": "c26136415c98",
+          "message": "Update Umbrel configs: remove hardcoded DNS and version strings from description",
+          "author": "karamble",
+          "date": "2026-01-29T15:28:57Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/c26136415c98d98168bfda3d5632e5eb35290a7e"
+        },
+        {
+          "sha": "f3b7c3a6fd27",
+          "message": "Update workflow for Decred v2.1.3",
+          "author": "karamble",
+          "date": "2026-01-29T15:23:43Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/f3b7c3a6fd270fe33727884bb69faa89ef1965ec"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/karambles-umbrel",
+      "count": 1,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "5c56cc0bcc21",
+          "message": "Update dcrpulse to v1.0.3 with Decred v2.1.3",
+          "author": "karamble",
+          "date": "2026-01-30T17:22:34Z",
+          "url": "https://github.com/karamble/karambles-umbrel/commit/5c56cc0bcc217db026be621d061ae92d494351f5"
+        }
+      ]
+    }
+  ],
+  "releases": [],
+  "newRepos": [
+    {
+      "name": "decred/go-bip39",
+      "createdAt": "2026-01-16T15:05:24Z",
+      "url": "https://github.com/decred/go-bip39"
+    },
+    {
+      "name": "karamble/braibot",
+      "description": "BisonRelay Chatbot to access diffusion models on fal.ai",
+      "createdAt": "2026-01-31T03:00:32Z",
+      "url": "https://github.com/karamble/braibot"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "karamble",
+      "pullRequests": 4,
+      "commits": 19
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 8,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 5,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "JustinBeBoy",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "VirgilBB",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dev-warrior777",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "matthawkins90",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

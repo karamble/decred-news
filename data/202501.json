@@ -1,0 +1,590 @@
+{
+  "month": "2025-01",
+  "from": "2025-01-01",
+  "to": "2025-01-31",
+  "harvestedAt": "2026-12-26T03:12:59Z",
+  "chain": {
+    "heightStart": 936051,
+    "heightEnd": 945011,
+    "blocks": 8961,
+    "transactions": 164088,
+    "ticketsBought": 44534,
+    "votes": 44447,
+    "revocations": 686,
+    "issuedDcr": 60824.57,
+    "supplyEndDcr": 16663179.85917697,
+    "feesDcr": 86.08,
+    "ticketPriceStartDcr": 147.07443959,
+    "ticketPriceEndDcr": 322.93541528,
+    "ticketPriceMinDcr": 164.97000382,
+    "ticketPriceMaxDcr": 574.11727698,
+    "ticketPoolStart": 39626,
+    "ticketPoolEnd": 41401,
+    "difficultyChangePct": 18.3
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 943200,
+      "date": "2025-01-25",
+      "amountDcr": 5040.5,
+      "txid": "1d11754f4bd174bb62ddfbf2366c46a0298a2a90fa8cc390a17dd8ef274ccfe4",
+      "url": "https://data.dcr.pw/tx/1d11754f4bd174bb62ddfbf2366c46a0298a2a90fa8cc390a17dd8ef274ccfe4"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "0b7d0c949c406f5a",
+      "name": "Expansion of DCR in the Hispanic Market",
+      "author": "publisere",
+      "domain": "marketing",
+      "amountUsd": 50000,
+      "event": "published",
+      "date": "2025-01-29",
+      "url": "https://proposals.decred.org/record/0b7d0c949c406f5a",
+      "summary": "##\n\nCurrently, cryptocurrencies have reached a significant level of globalization. Even the smallest countries have both small and large investments in this market. However, when cryptocurrencies are mentioned, the general public tends to immediately associate them with Bitcoin. This is not only due to its pioneering nature but also because of its popularity, especially in Spanish-speaking regions. With more than 486 million people whose native language is Spanish, this market holds massive potential for viral content, investments, and even promotional activities without any incentives. Based on this, my proposal is:  \n\n---\n\n## Objective:  \nTo promote and position DCR (Decred) as a solid and sustainable alternative to Bitcoin within the Spanish-speaking community, thereby achieving greater adoption and participation in Latin America and other Spanish-speaking countries. Here's an initial slogan: **\"It's time to live the Latin American dream by investing in DCR!\"**  \n\n---\n\n## Proposal:  \n\n1. **Translation of the Website into Spanish:**  \n   Translating DCR's official website into Spanish is the first step to attracting the Hispanic audience. This includes not only the main content b..."
+    },
+    {
+      "token": "062e7a17ff7a6745",
+      "name": "Decred Status platform 2025",
+      "author": "peter_zen",
+      "domain": "development",
+      "amountUsd": 2480,
+      "event": "published",
+      "date": "2025-01-23",
+      "url": "https://proposals.decred.org/record/062e7a17ff7a6745",
+      "summary": "Decred Status platform 2025\n\n## What\n\nThis prop covers the operation of the dcrstatus platform created via https://proposals.decred.org/record/2fc8466.\n\nhttps://is.decred.online/\n\nMatrix notification group: https://matrix.to/#/!ZuAXrjFkzwbTLGPits:decred.org?via=decred.org\n\n## Scope of work\n\nThe status platform has been in operation for a year.  Uptime Kuma has been running smoothly during this time, with the customizations applied it gives reliable information about the status monitored services.  Therefore, the status platform can be considered as feature complete requiring no development work; the cost breakdown covers the maintenance and infrastructure costs.\n\n## Who\n\n * [peterzen](https://github.com/peterzen) (@peter_zen:decred.org)  Development/configuration, maintenance/ops\n * [jholdstock](https://github.com/jholdstock) (@jholdstock:decred.org)  Development/configuration, maintenance/ops\n\n## Cost breakdown\n\n| Item           | Period       |   |   |\n|----------------|--------------|-------|---| |\n| 1. VPS cost (provider account paid in full upfront for the entire period)           | Jan 2025-Jan 2026| $20 / month  | $240 |\n| 2. Domain fee, TLS cert     | Jan 2025-Jan 2026 | $1..."
+    },
+    {
+      "token": "062e7a17ff7a6745",
+      "name": "Decred Status platform 2025",
+      "author": "peter_zen",
+      "domain": "development",
+      "amountUsd": 2480,
+      "event": "vote started",
+      "date": "2025-01-28",
+      "url": "https://proposals.decred.org/record/062e7a17ff7a6745",
+      "summary": "Decred Status platform 2025\n\n## What\n\nThis prop covers the operation of the dcrstatus platform created via https://proposals.decred.org/record/2fc8466.\n\nhttps://is.decred.online/\n\nMatrix notification group: https://matrix.to/#/!ZuAXrjFkzwbTLGPits:decred.org?via=decred.org\n\n## Scope of work\n\nThe status platform has been in operation for a year.  Uptime Kuma has been running smoothly during this time, with the customizations applied it gives reliable information about the status monitored services.  Therefore, the status platform can be considered as feature complete requiring no development work; the cost breakdown covers the maintenance and infrastructure costs.\n\n## Who\n\n * [peterzen](https://github.com/peterzen) (@peter_zen:decred.org)  Development/configuration, maintenance/ops\n * [jholdstock](https://github.com/jholdstock) (@jholdstock:decred.org)  Development/configuration, maintenance/ops\n\n## Cost breakdown\n\n| Item           | Period       |   |   |\n|----------------|--------------|-------|---| |\n| 1. VPS cost (provider account paid in full upfront for the entire period)           | Jan 2025-Jan 2026| $20 / month  | $240 |\n| 2. Domain fee, TLS cert     | Jan 2025-Jan 2026 | $1..."
+    },
+    {
+      "token": "89555f5d4310e573",
+      "name": "Decred Vanguard 2025",
+      "author": "exitus",
+      "domain": "marketing",
+      "amountUsd": 60000,
+      "event": "published",
+      "date": "2025-01-23",
+      "url": "https://proposals.decred.org/record/89555f5d4310e573",
+      "summary": "## Summary\nThis proposal requests continued funding for the Decred Vanguard outreach initiative. Vanguard is a community-based program tasked with promoting Decred across social media and seeking out new potential integrations and listings to expand Decred’s ecosystem. Contributors are incentivized to organize, form strategies, and ultimately be as loud about Decred as possible.\n\nA focus with this cycle will be to concentrate on exchange listings, starting with [Nonkyc.io](https://nonkyc.io/), and hopefully bigger exchanges now that the laws for cryptocurrencies are rapidly changing with proper and fair guidance expected with Trump as president. Another focus will be giveaways to help promote Decred supported products like Cake Wallet and Bison Wallet.\n\nSee last year's proposal: https://proposals.decred.org/record/d658f9a\n\n## Vanguard Past Outreach Achievements:\n\nNotable items the Vanguard program helped achieve:\n\n- [Cake Wallet](https://cakewallet.com/) outreach\n- [BasicSwap DEX](https://basicswapdex.com/) outreach\n- [Hummingbot Liquidity Campaign](https://miner.hummingbot.io/markets) outreach\n\n## NonKYC CEX Listing\n\n[Nonkyc.io](https://nonkyc.io/),as the name suggests, is a centr..."
+    },
+    {
+      "token": "89555f5d4310e573",
+      "name": "Decred Vanguard 2025",
+      "author": "exitus",
+      "domain": "marketing",
+      "amountUsd": 60000,
+      "event": "vote started",
+      "date": "2025-01-28",
+      "url": "https://proposals.decred.org/record/89555f5d4310e573",
+      "summary": "## Summary\nThis proposal requests continued funding for the Decred Vanguard outreach initiative. Vanguard is a community-based program tasked with promoting Decred across social media and seeking out new potential integrations and listings to expand Decred’s ecosystem. Contributors are incentivized to organize, form strategies, and ultimately be as loud about Decred as possible.\n\nA focus with this cycle will be to concentrate on exchange listings, starting with [Nonkyc.io](https://nonkyc.io/), and hopefully bigger exchanges now that the laws for cryptocurrencies are rapidly changing with proper and fair guidance expected with Trump as president. Another focus will be giveaways to help promote Decred supported products like Cake Wallet and Bison Wallet.\n\nSee last year's proposal: https://proposals.decred.org/record/d658f9a\n\n## Vanguard Past Outreach Achievements:\n\nNotable items the Vanguard program helped achieve:\n\n- [Cake Wallet](https://cakewallet.com/) outreach\n- [BasicSwap DEX](https://basicswapdex.com/) outreach\n- [Hummingbot Liquidity Campaign](https://miner.hummingbot.io/markets) outreach\n\n## NonKYC CEX Listing\n\n[Nonkyc.io](https://nonkyc.io/),as the name suggests, is a centr..."
+    },
+    {
+      "token": "bafe0bd352f6170d",
+      "name": "Bug Bounty Program 2025",
+      "author": "jholdstock",
+      "domain": "development",
+      "amountUsd": 105000,
+      "event": "published",
+      "date": "2025-01-09",
+      "url": "https://proposals.decred.org/record/bafe0bd352f6170d",
+      "summary": "## What\n\nThis is a renewal proposal to extend the operation of the Decred bug bounty program by 12 months. The [previous proposal](https://proposals.decred.org/record/a1fd5dd) expired on December 31st 2024.\n\nThe program allows the Decred project to make use of external talent to find security vulnerabilities in the Decred codebase.\n\nOver 311 bug reports have been processed since the program started in January 2019, and 24 security vulnerabilities have been fixed as a result. A total of $10,569 has been paid to reporters.\n\n## Why\n\nA formal bug bounty program provides a channel for anybody who discovers a security vulnerability in a codebase to disclose it to the developers in a responsible manner. The developers can then fix the vulnerability before the general public becomes aware of it, greatly reducing the risk of widespread abuse. The program rewards responsible disclosure with a financial payment and public recognition of the reporters contribution.\n\n## How\n\nThe [bug bounty website](https://bounty.decred.org) is the main source of information for participants in the program. It contains the full set of participation rules and detailed criteria for a valid bug report.\n\nReports a..."
+    },
+    {
+      "token": "bafe0bd352f6170d",
+      "name": "Bug Bounty Program 2025",
+      "author": "jholdstock",
+      "domain": "development",
+      "amountUsd": 105000,
+      "event": "vote started",
+      "date": "2025-01-22",
+      "url": "https://proposals.decred.org/record/bafe0bd352f6170d",
+      "summary": "## What\n\nThis is a renewal proposal to extend the operation of the Decred bug bounty program by 12 months. The [previous proposal](https://proposals.decred.org/record/a1fd5dd) expired on December 31st 2024.\n\nThe program allows the Decred project to make use of external talent to find security vulnerabilities in the Decred codebase.\n\nOver 311 bug reports have been processed since the program started in January 2019, and 24 security vulnerabilities have been fixed as a result. A total of $10,569 has been paid to reporters.\n\n## Why\n\nA formal bug bounty program provides a channel for anybody who discovers a security vulnerability in a codebase to disclose it to the developers in a responsible manner. The developers can then fix the vulnerability before the general public becomes aware of it, greatly reducing the risk of widespread abuse. The program rewards responsible disclosure with a financial payment and public recognition of the reporters contribution.\n\n## How\n\nThe [bug bounty website](https://bounty.decred.org) is the main source of information for participants in the program. It contains the full set of participation rules and detailed criteria for a valid bug report.\n\nReports a..."
+    },
+    {
+      "token": "bafe0bd352f6170d",
+      "name": "Bug Bounty Program 2025",
+      "author": "jholdstock",
+      "domain": "development",
+      "amountUsd": 105000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 12015,
+      "no": 226,
+      "approvalPct": 98.2,
+      "turnoutPct": 29.9,
+      "quorumMet": true,
+      "date": "2025-01-30",
+      "url": "https://proposals.decred.org/record/bafe0bd352f6170d",
+      "summary": "## What\n\nThis is a renewal proposal to extend the operation of the Decred bug bounty program by 12 months. The [previous proposal](https://proposals.decred.org/record/a1fd5dd) expired on December 31st 2024.\n\nThe program allows the Decred project to make use of external talent to find security vulnerabilities in the Decred codebase.\n\nOver 311 bug reports have been processed since the program started in January 2019, and 24 security vulnerabilities have been fixed as a result. A total of $10,569 has been paid to reporters.\n\n## Why\n\nA formal bug bounty program provides a channel for anybody who discovers a security vulnerability in a codebase to disclose it to the developers in a responsible manner. The developers can then fix the vulnerability before the general public becomes aware of it, greatly reducing the risk of widespread abuse. The program rewards responsible disclosure with a financial payment and public recognition of the reporters contribution.\n\n## How\n\nThe [bug bounty website](https://bounty.decred.org) is the main source of information for participants in the program. It contains the full set of participation rules and detailed criteria for a valid bug report.\n\nReports a..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 698,
+      "title": "use badgerdb on mobile devices",
+      "author": "dreacot",
+      "mergedAt": "2025-01-23T08:51:26Z",
+      "body": "closes #694 \n\n- [x] use badger db for mobile devices because Bolt db crashes when wallet database size is getting close to 250mb. At that point, it's unable to open wallet because the allocated app memory cannot handle that. The crash usually starts from when the wallet is fetching headers and the wallet db rises to the size which the app's allocated memory cannot handle. With badger, a database can be split into multiple files which makes access faster and uses less memory than bolt database",
+      "url": "https://github.com/crypto-power/cryptopower/pull/698"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 711,
+      "title": "add View All button in overview page to see the full list",
+      "author": "bugjt",
+      "mergedAt": "2025-01-23T14:15:14Z",
+      "body": "fixed: #654 \n\n<img width=\"800\" alt=\"image\" src=\"https://github.com/user-attachments/assets/28c6f993-9501-421d-9c6d-f9bf474fceab\" />",
+      "url": "https://github.com/crypto-power/cryptopower/pull/711"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 715,
+      "title": "notify user when available disk space is low",
+      "author": "dreacot",
+      "mergedAt": "2025-01-25T07:16:25Z",
+      "body": "closes https://github.com/crypto-power/cryptopower/issues/713\n\n- [x] Notify Users if they don't have sufficient disk space to sync a wallet\n\n<img src=https://github.com/user-attachments/assets/eac7bc26-fc30-4d23-8121-efef06b61b57 height=500 />\n\n- [x] Limit users to 1 wallet per 1gb of ram on mobile\n\n<img src=https://github.com/user-attachments/assets/99b69ecf-fc50-4eda-a664-974445c21f7a height=500 />",
+      "url": "https://github.com/crypto-power/cryptopower/pull/715"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 716,
+      "title": "hide sections with no content",
+      "author": "dreacot",
+      "mergedAt": "2025-01-25T11:06:55Z",
+      "body": "This PR hides sections on the overview page with no content to display",
+      "url": "https://github.com/crypto-power/cryptopower/pull/716"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 718,
+      "title": "Allow users decide dexc first time initialization",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-01-29T15:16:44Z",
+      "body": "> @dreacot: I noticed dex gets initialized immediately after the app is opened And not when the start trading button is clicked and the splash screen for dex doesn’t show because it’s initialized on the homepage.\n\nDex will still be initialized for existing dex users when they open the app but no longer for new users.",
+      "url": "https://github.com/crypto-power/cryptopower/pull/718"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 717,
+      "title": "fix bug where dcrdex welcome page doesn't show on android",
+      "author": "dreacot",
+      "mergedAt": "2025-01-29T15:25:46Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/717"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 720,
+      "title": "Allow `SegmentedControl` translate titles on the fly",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-01-30T16:51:17Z",
+      "body": "This PR changes the required segmented titles from pre-translated to the translation key to allow SegmntedControl to translate on the fly and be able to handle cases where language change might result to incorrect segmented title equality checks.\n\n`SegmentedControl.SetSelectedSegment` now accepts an actual translation key instead of a pre-translated string and `SegmentedContol.SelectedSegment` returns the same.",
+      "url": "https://github.com/crypto-power/cryptopower/pull/720"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 719,
+      "title": "improve dex screens on mobile",
+      "author": "dreacot",
+      "mergedAt": "2025-01-30T19:21:05Z",
+      "body": "<img src=https://github.com/user-attachments/assets/135eb271-4ade-4c10-b19f-5822040b334c height=500/>\n<img src=https://github.com/user-attachments/assets/dee4ae87-4edc-411a-90a8-505830b87deb height=500/>\n<img src=https://github.com/user-attachments/assets/e69c2d42-a524-4a25-b5cd-13701d978b6e height=500/>\n<img src=https://github.com/user-attachments/assets/d80aa450-e208-48b7-aa28-515030ca49e6 height=500/>",
+      "url": "https://github.com/crypto-power/cryptopower/pull/719"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 721,
+      "title": "increment app version to v2.1.0",
+      "author": "dreacot",
+      "mergedAt": "2025-01-30T19:58:09Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/721"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 722,
+      "title": "fix disk space check for windows",
+      "author": "dreacot",
+      "mergedAt": "2025-01-30T23:34:41Z",
+      "url": "https://github.com/crypto-power/cryptopower/pull/722"
+    },
+    {
+      "repo": "decred/cspp",
+      "number": 101,
+      "title": "csppsolver: Ignore shutdown signals",
+      "author": "jrick",
+      "mergedAt": "2025-01-24T04:01:38Z",
+      "url": "https://github.com/decred/cspp/pull/101"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3087,
+      "title": "dcr: Make tip an atomic.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-01-14T05:38:15Z",
+      "body": "closes #3086\n\n`*NativeWallet.mixFunds()` is called in `*ExchangeWallet.handleTipChange` as `dcr.cycleMixer` where `dcr.tipMtx` is held. This is similar to the deadlock in #3066 .",
+      "url": "https://github.com/decred/dcrdex/pull/3087"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3142,
+      "title": "client/btc: Store correct tx history refund hash.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-01-14T13:57:15Z",
+      "body": "closes #3137",
+      "url": "https://github.com/decred/dcrdex/pull/3142"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2715,
+      "title": "Mobile companion app",
+      "author": "peterzen",
+      "mergedAt": "2025-01-21T14:00:30Z",
+      "body": "This adds a tor hidden service, and a settings dialog that generates the QR code of the .onion URL for pairing with a mobile app.\n\nThe Android app code is under `/companionapp/android`.  This can be loaded into Android Studio for building and running in the AVD emulator.\n\n![image](https://github.com/decred/dcrdex/assets/5878500/51a9be27-2aef-4b82-8046-bcccf8880542)\n*Pairing dialog*\n\n![image](https://github.com/decred/dcrdex/assets/5878500/9ad79980-a0af-40f1-80b3-cbc0da983452)\n\n![image](https://github.com/decred/dcrdex/assets/5878500/cb8f3476-95bc-4863-a525-1d4ec1b8133d)",
+      "url": "https://github.com/decred/dcrdex/pull/2715"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3159,
+      "title": "lexi: Avoid generating key when reading",
+      "author": "martonp",
+      "mergedAt": "2025-01-27T13:30:04Z",
+      "body": "When looking up a key that did not exist in the db, it would attempt to generate a new one, and a nil error would be returned instead of ErrKeyNotFound.",
+      "url": "https://github.com/decred/dcrdex/pull/3159"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3162,
+      "title": "lexi: fix backwards iteration with prefix",
+      "author": "buck54321",
+      "mergedAt": "2025-01-28T03:09:56Z",
+      "body": "Closes #3161",
+      "url": "https://github.com/decred/dcrdex/pull/3162"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3124,
+      "title": "Translation Update de",
+      "author": "karamble",
+      "mergedAt": "2025-01-28T06:55:51Z",
+      "body": "german translations update",
+      "url": "https://github.com/decred/dcrdex/pull/3124"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3071,
+      "title": "client/webserver: Update static chinese translations",
+      "author": "dev-warrior777",
+      "mergedAt": "2025-01-29T04:21:53Z",
+      "body": "More correct static `zh_CN` translations `jsintl.go`",
+      "url": "https://github.com/decred/dcrdex/pull/3071"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3114,
+      "title": "Fix webtls in Docker",
+      "author": "peterzen",
+      "mergedAt": "2025-01-29T04:55:15Z",
+      "body": "Obtain container IP address and set `--webaddr`, in order to allow `http` access to port `5758`.",
+      "url": "https://github.com/decred/dcrdex/pull/3114"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3107,
+      "title": "libxc/binance: Add flags for binance live tests",
+      "author": "martonp",
+      "mergedAt": "2025-01-29T05:19:11Z",
+      "url": "https://github.com/decred/dcrdex/pull/3107"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3155,
+      "title": "chore: fix some typos in comment",
+      "author": "damuzhi0810",
+      "mergedAt": "2025-01-30T05:44:19Z",
+      "body": "fix some typos in comment",
+      "url": "https://github.com/decred/dcrdex/pull/3155"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3084,
+      "title": "testing/harness/dcr: Update vspd to client/v4.0.1.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-01-30T05:57:08Z",
+      "body": "Use the downloaded vspd and vspadmin binaries.\n\ncloses #3083",
+      "url": "https://github.com/decred/dcrdex/pull/3084"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3026,
+      "title": "docs: wiki restructuring",
+      "author": "bochinchero",
+      "mergedAt": "2025-01-30T06:20:00Z",
+      "body": "addresses #2990 \n\nThis PR covers the following sections:\n\n- Home\n    - What is Bison Wallet?\n    - What is DCRDEX?\n    - Tatanka Mesh\n    - Project History\n- Getting Started\n    - Download and Install\n    - Quick Configuration\n    - Creating an DCRDEX server account\n- Using Bison Wallet\n    - Header\n        - Notifications Panel\n            - Notifications\n            - Recent Activity  \n        - Language Switching\n        - Settings Panel\n    - Settings Panel\n    - Wallet View\n        - Asset Selection \n           - Creating a new wallet\n              - Native Wallet\n              - External...",
+      "url": "https://github.com/decred/dcrdex/pull/3026"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2786,
+      "title": "Monero Development Harness",
+      "author": "dev-warrior777",
+      "mergedAt": "2025-01-31T04:36:44Z",
+      "body": "# Monero Development Harness\n\ncloses #2753\n\nMonero development Harness - documentation and notes\n\n## Useful Info\n\nMonero is very different than btc in that it does not provide a single rpc tool like `bitcoin-cli` but rather a set of json 2.0 & other older json apis which can be accessed by sending curl requests for each one.\n\nMonero wallets are accounts based\n\n<https://web.getmonero.org/resources/moneropedia/account.html>\n\n## Architecture\n\n![image](https://github.com/decred/dcrdex/assets/126670673/22c80335-b434-4b69-9ba6-f7653412b812)\n\nEmbedded in Tmux\n\n- **alpha** is a monero p2p daemon\n\n- **...",
+      "url": "https://github.com/decred/dcrdex/pull/2786"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2810,
+      "title": "internal: Add libsecp256k1 c library.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-01-31T04:37:20Z",
+      "body": "Add a c library that has some primitive cryptographic functions needed for working with adaptor signatures.\n\npart of #2754",
+      "url": "https://github.com/decred/dcrdex/pull/2810"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3069,
+      "title": "core: fix race condition in core tests when updating sync status field",
+      "author": "buck54321",
+      "mergedAt": "2025-01-31T04:56:26Z",
+      "url": "https://github.com/decred/dcrdex/pull/3069"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3167,
+      "title": "docs: correct polygon full node",
+      "author": "bochinchero",
+      "mergedAt": "2025-01-31T07:47:06Z",
+      "body": "minor correction, had left a question mark on this in the preivous PR",
+      "url": "https://github.com/decred/dcrdex/pull/3167"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3174,
+      "title": "cli: Update github action deps.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-01-31T12:20:43Z",
+      "url": "https://github.com/decred/dcrdex/pull/3174"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2936,
+      "title": "xmrswap: Remove C deps for signature encryption and dleq",
+      "author": "martonp",
+      "mergedAt": "2025-01-31T23:25:55Z",
+      "body": "Adds functions for encrypting / decrypting Schnorr signatures, and uses the athanorlabs/go-dleq library for discrete log equivalence.",
+      "url": "https://github.com/decred/dcrdex/pull/2936"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2452,
+      "title": "Update wsrpc module",
+      "author": "jrick",
+      "mergedAt": "2025-01-02T20:01:56Z",
+      "body": "This update fixes a deadlock, prevents a data race, and causes immediate\nclient disconnection if a ping write errors.",
+      "url": "https://github.com/decred/dcrwallet/pull/2452"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2454,
+      "title": "Update wsrpc again",
+      "author": "jrick",
+      "mergedAt": "2025-01-03T21:06:32Z",
+      "body": "Fixes another data race during call finalization.",
+      "url": "https://github.com/decred/dcrwallet/pull/2454"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2453,
+      "title": "Update grpc genproto module",
+      "author": "jrick",
+      "mergedAt": "2025-01-13T19:06:53Z",
+      "body": "For unknown reasons, when dcrwallet is built with a go.work, the solved module graph appears to be different than with GOWORK=off, causing the following build error:\n\n```\n$ go build\n../../go/pkg/mod/google.golang.org/grpc@v1.66.1/status/status.go:35:2: ambiguous import: found package google.golang.org/genproto/googleapis/rpc/status in multiple modules:\n\tgoogle.golang.org/genproto v0.0.0-20200526211855-cb27e3aa2013 (/home/jrick/go/pkg/mod/google.golang.org/genproto@v0.0.0-20200526211855-cb27e3aa2013/googleapis/rpc/status)\n\tgoogle.golang.org/genproto/googleapis/rpc v0.0.0-20240604185151-ef581f91...",
+      "url": "https://github.com/decred/dcrwallet/pull/2453"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2443,
+      "title": "jsonrpc: Let client handle empty VSP policy fields",
+      "author": "jholdstock",
+      "mergedAt": "2025-01-13T19:08:00Z",
+      "body": "Changing nil to empty map is handled in VSP client v4.0.1 so this behaviour is no longer required in dcrwallet.\n\nRef #2438",
+      "url": "https://github.com/decred/dcrwallet/pull/2443"
+    },
+    {
+      "repo": "decred/dcrwebapi",
+      "number": 198,
+      "title": "Don't expect VSPs to have \"revoked\".",
+      "author": "jholdstock",
+      "mergedAt": "2025-01-08T13:45:42Z",
+      "body": "This was deprecated in vspd 1.2 and removed in 1.3.",
+      "url": "https://github.com/decred/dcrwebapi/pull/198"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 10,
+      "title": "dcr: Make addresses returns more useable.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-01-04T01:56:27Z",
+      "body": "We don't need the internal addresses for anything. Cake also tells me we need some more unused addresses. This adjusts the addresses output to be more useful for us.\n\nReturning all the used addresses was also problematic for potentially having too many return values.",
+      "url": "https://github.com/decred/libwallet/pull/10"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 12,
+      "title": "gomod: Update deps.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-01-15T02:35:03Z",
+      "url": "https://github.com/decred/libwallet/pull/12"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 11,
+      "title": "fix transaction time in listTransactions method",
+      "author": "itswisdomagain",
+      "mergedAt": "2025-01-15T02:36:59Z",
+      "body": "Compare:\nhttps://github.com/decred/dcrwallet/blob/11db5959fd0f011147b4c6ebc3252e9bad3d6238/wallet/notifications.go#L166-L170",
+      "url": "https://github.com/decred/libwallet/pull/11"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 13,
+      "title": "dcr: Add send all.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-01-18T00:33:03Z",
+      "url": "https://github.com/decred/libwallet/pull/13"
+    },
+    {
+      "repo": "decred/libwallet",
+      "number": 14,
+      "title": "transactions: Add algo back.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-01-18T23:40:30Z",
+      "body": "Sorry! Huge bug. We still need to set the algo when neither inputs nor ignore inputs are supplied.",
+      "url": "https://github.com/decred/libwallet/pull/14"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "jzbz/node.dcr.pw",
+      "count": 2,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "8a641d5b74c2",
+          "message": "Delete pi",
+          "author": "jzbz",
+          "date": "2025-01-22T04:05:53Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/8a641d5b74c2b6bafa2ddb44a8fe97e80a62a82b"
+        },
+        {
+          "sha": "3a44b9caa79c",
+          "message": "Update index.html",
+          "author": "jzbz",
+          "date": "2025-01-22T04:05:30Z",
+          "url": "https://github.com/jzbz/node.dcr.pw/commit/3a44b9caa79c7ed28b87fd38c39ee7bc9cc9fbfb"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "repo": "crypto-power/cryptopower",
+      "tag": "v2.1.0",
+      "name": "v2.1.0",
+      "prerelease": false,
+      "publishedAt": "2025-01-31T00:45:57Z",
+      "body": "Cryptopower is a self-custodial Decred wallet application designed for both desktop and mobile platforms. It offers support for creating wallets not only for Decred but also for other cryptocurrencies such as Bitcoin and Litecoin. The app is built using [Gio](https://gioui.org/), a Golang library that facilitates the implementation of cross-platform immediate mode user interfaces. By leveraging a tightly integrated Golang codebase, Cryptopower delivers a native app experience that is smaller, faster, and more efficient for the Decred ecosystem.\n\n## Changes since v2.0.2\n\n- **Enabled DEX Mainnet**: Support for DEX mainnet is now live.\n- Enable DEX on mobile\n- **Seed Export for DEX Mainnet**: Added the ability to export seeds on the DEX mainnet.\n- **Improved DEX Experience**: Fixed bugs and cleaned up the DEX market page.\n- Resolved multiple issues, including lag in loading icon spinners and handling active DEX orders during shutdown.\n-  Improved sync data handling and display.\n- Enhanced back button functionality on Android devices.\n- Added Chinese to the language dropdown.\n- Updated dcrwallet to v2.0.5\n- notify user when available disk space is low\n\n**Full Changelog**: https://github.com/crypto-power/cryptopower/compare/v2.0.2...v2.1.0\n\n## Code Contributors (alphabetical order):\n\n- @decredclub \n- Justin Do @JustinBeBoy\n- Kennedy Izuegbu (@dreacot)\n- Philemon Ukane (@ukane-philemon)",
+      "url": "https://github.com/crypto-power/cryptopower/releases/tag/v2.1.0"
+    }
+  ],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 9,
+      "commits": 0
+    },
+    {
+      "login": "dreacot",
+      "pullRequests": 7,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "bochinchero",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "dev-warrior777",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 0,
+      "commits": 2
+    },
+    {
+      "login": "peterzen",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "bugjt",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "damuzhi0810",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "itswisdomagain",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "karamble",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

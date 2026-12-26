@@ -1,0 +1,2190 @@
+{
+  "month": "2026-09",
+  "from": "2026-09-01",
+  "to": "2026-09-30",
+  "harvestedAt": "2026-12-26T03:14:20Z",
+  "chain": {
+    "heightStart": 1111180,
+    "heightEnd": 1119842,
+    "blocks": 8663,
+    "transactions": 150182,
+    "ticketsBought": 43234,
+    "votes": 43242,
+    "revocations": 386,
+    "issuedDcr": 44522.67,
+    "supplyEndDcr": 17692312.92575412,
+    "feesDcr": 70.64,
+    "ticketPriceStartDcr": 259.96993232,
+    "ticketPriceEndDcr": 275.84385097,
+    "ticketPriceMinDcr": 265.42728095,
+    "ticketPriceMaxDcr": 294.44794412,
+    "ticketPoolStart": 40622,
+    "ticketPoolEnd": 40877,
+    "difficultyChangePct": 11.4
+  },
+  "treasury": [],
+  "proposals": [],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "decred/dcrblog",
+      "number": 49,
+      "title": "new: Bison Relay",
+      "author": "dajohi",
+      "mergedAt": "2026-09-07T13:11:58Z",
+      "url": "https://github.com/decred/dcrblog/pull/49"
+    },
+    {
+      "repo": "decred/dcrblog",
+      "number": 51,
+      "title": "Consensus Vulnerability: Post-Incident Report",
+      "author": "jholdstock",
+      "mergedAt": "2026-09-07T13:12:13Z",
+      "url": "https://github.com/decred/dcrblog/pull/51"
+    },
+    {
+      "repo": "decred/dcrbounty",
+      "number": 129,
+      "title": "Hall of Fame Sept 2026",
+      "author": "jholdstock",
+      "mergedAt": "2026-09-05T01:30:01Z",
+      "url": "https://github.com/decred/dcrbounty/pull/129"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3789,
+      "title": "blockchain: Fix variable shadowing bugs.",
+      "author": "jholdstock",
+      "mergedAt": "2026-09-05T01:57:07Z",
+      "body": "This fixes a couple of variable shadowing bugs which had minor/negligible impact.",
+      "url": "https://github.com/decred/dcrd/pull/3789"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3785,
+      "title": "blockchain: Remove unused ErrStakeFees error kind.",
+      "author": "matthawkins90",
+      "mergedAt": "2026-09-11T01:53:56Z",
+      "body": "This is work towards #1182.\n\n#3689 removed the last code that could raise `ErrStakeFees`. This deletes the unused error kind.",
+      "url": "https://github.com/decred/dcrd/pull/3785"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3786,
+      "title": "fullblocktests: Add ErrInvalidRevokeInput test.",
+      "author": "matthawkins90",
+      "mergedAt": "2026-09-11T10:02:45Z",
+      "body": "This is work towards #1182.\n\nThis adds full block test coverage for `ErrInvalidRevokeInput` (which used to be named `ErrInvalidSSRtxInput` before #1468).  The new `brt7` block contains a revocation whose ticket input references the ticket change output (index 2) instead of the submission output (index 0).\n\nIssue #1182 quotes an old TestBlockValidationRules comment that called this error impossible to hit:\n\n```\n// ----------------------------------------------------------------------------\n// ErrInvalidSSRtxInput\n// It seems impossible to hit this from a block test because it fails when\n// it c...",
+      "url": "https://github.com/decred/dcrd/pull/3786"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3780,
+      "title": "mixclient: remove shadowed roots declaration",
+      "author": "yzxcj797",
+      "mergedAt": "2026-09-11T13:07:33Z",
+      "body": "Fixes #3777.\n\n## Problem\n\nIn `mixing/mixclient/client.go` (`receiveOwnRoots` wait loop), each factored-polynomial iteration begins with `roots = roots[:0]` on the **outer** `roots`, then declares a **fresh inner** `roots := make([]*big.Int, 0, sesRun.mtot)` that shadows it (#3777):\n\n```go\nroots = roots[:0]                                  // resets the outer slice — uselessly\n...\nif len(fp.Roots) != len(a)-1 { continue }\nroots := make([]*big.Int, 0, sesRun.mtot)          // shadows the outer variable\nif len(fp.Roots) <= len(roots) {                   // len(roots) is always 0 → dead check\n    ...",
+      "url": "https://github.com/decred/dcrd/pull/3780"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3787,
+      "title": "blockchain: Test auto revocation input index.",
+      "author": "matthawkins90",
+      "mergedAt": "2026-09-11T15:31:12Z",
+      "body": "In #3786 I added a test for this consensus rule for the pre-DCP0009 case.  This PR covers the live consensus code, where automatic ticket revocations are active.\n\nThe new case extends `TestAutoRevocations`, which already activates the agenda and creates version 2 revocations for missed tickets.\n\nPart of the test coverage work for #1182.",
+      "url": "https://github.com/decred/dcrd/pull/3787"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3792,
+      "title": "blockchain: Remove unused method.",
+      "author": "davecgh",
+      "mergedAt": "2026-09-12T10:31:37Z",
+      "body": "This removes the unused exported `CheckProofOfStake` function from the internal blockchain package.",
+      "url": "https://github.com/decred/dcrd/pull/3792"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3796,
+      "title": "fullblocktests: Add ErrTicketInputScript tests.",
+      "author": "matthawkins90",
+      "mergedAt": "2026-09-14T20:32:59Z",
+      "body": "This is work towards #1182.\n\nThis adds full block test coverage for `ErrTicketInputScript` (previously named `ErrSStxInScrType` before #1468).\n\nThe old comment used to say:\n```\n// ErrSStxInScrType\n// The testbed blockchain doesn't have any non-P2PKH or non-P2SH outputs\n// so we can't test this. Independently tested and verified, but should\n// eventually get its own unit test.\n```\n\nThis new `Ticket input script tests` section creates those outputs.  `bti2` covers the script **form** and `bti3` covers the script **version** of `checkTicketPurchaseInputs`.\n\nNotes:\n\n- The mutation must target the ...",
+      "url": "https://github.com/decred/dcrd/pull/3796"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3791,
+      "title": "blockchain: Add basic historical agenda support.",
+      "author": "davecgh",
+      "mergedAt": "2026-09-15T15:21:53Z",
+      "body": "This consists of a series of commits that culminate in adding basic support for hard-coded known historical activation points that are now facts of the chain and adds the details for all historical agendas on the main and version 3 test networks.\n\nIt introduces a new positional agenda state query that attempts to determine the status of an agenda for a given block using only information available that depends on its position within the block chain and the headers of all ancestors.\n\nThe new positional query uses the historical data, when present, to definitively determine whether or not an agen...",
+      "url": "https://github.com/decred/dcrd/pull/3791"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3797,
+      "title": "blockchain: Test immature ticket spend.",
+      "author": "matthawkins90",
+      "mergedAt": "2026-09-15T17:47:21Z",
+      "body": "This is work towards #1182.\n\nThis adds test coverage for `ErrImmatureTicketSpend` (previously named `ErrSStxInImmature` before #1468).\n\nThe old comment used to say:\n```\n// ErrSStxInImmature\n// This is impossible to hit from a block's perspective because the\n// ticket isn't in the ticket database. So it fails prematurely.\n```\n\nThe comment is accurate for blocks because `checkBlockContext` only allows votes for winning tickets and revocations for missed or expired tickets, and a ticket must already be mature for any of those to be true.  The mempool doesn't perform any block context checks thoug...",
+      "url": "https://github.com/decred/dcrd/pull/3797"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3799,
+      "title": "txscript: Explain legacy arithmetic NOPs.",
+      "author": "fedikan",
+      "mergedAt": "2026-09-16T02:55:44Z",
+      "body": "OP_2MUL and OP_2DIV use `opcodeNop` but remain allowed when `ScriptDiscourageUpgradableNops` is set. This documents why adding them to the discouraged set would change version 0 consensus, and flags implementation or discouragement for a future script version via a consensus vote, as requested in the maintainer discussion.\n\nComments only; opcode dispatch and execution are unchanged.\n\nCloses #3761.\n\nValidation in the `txscript` module:\n\n- `go test -p 1 ./...` passes on Go 1.27.1 and 1.26.8 (all four packages).\n- `go vet -p 1 ./...` passes on Go 1.27.1.\n- `gofmt -d txscript/opcode.go` and `git d...",
+      "url": "https://github.com/decred/dcrd/pull/3799"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3793,
+      "title": "blockchain: Early data commitment checks.",
+      "author": "davecgh",
+      "mergedAt": "2026-09-16T07:36:05Z",
+      "body": "~~**This requires #3791**~~.\n\nThis consists of a few commits that rework the early block process logic as follows:\n\n- Separate the context free block data sanity checks from the header sanity checks\n- Update the processing order semantics slightly to fully validate and index a previously unknown header before performing checks on the associated block data\n- Make use of the recently-added historical positional agenda status determination to move the checks that ensure a given header commits to its associated block data very early in the block processing path\n- Cache the merkle root proof to avo...",
+      "url": "https://github.com/decred/dcrd/pull/3793"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3800,
+      "title": "blockchain: Test invalid ticket submission input.",
+      "author": "matthawkins90",
+      "mergedAt": "2026-09-17T15:38:38Z",
+      "body": "This is work towards #1182.\n\nThis adds test coverage for the `checkTicketSubmissionInput` site of `ErrInvalidVoteInput` (previously named `ErrInvalidSSGenInput` before #1468) and `ErrInvalidRevokeInput` (previously named `ErrInvalidSSRtxInput` before #1468).\n\nThe old comments used to say:\n```\n// ErrInvalidSSGenInput\n// It doesn't look like this one can actually be hit since checking if\n// IsSSGen should fail first.\n```\n```\n// ErrInvalidSSRtxInput\n// It seems impossible to hit this from a block test because it fails when\n// it can't detect the relevant tickets in the missed ticket database\n// b...",
+      "url": "https://github.com/decred/dcrd/pull/3800"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3803,
+      "title": "config: Correct --profile port range in help.",
+      "author": "NotAFlightRisk",
+      "mergedAt": "2026-09-22T20:24:22Z",
+      "body": "`dcrd --help` says the `--profile` port \"must be between 1024 and 65536\". 65536 is the one value in that range it's guaranteed to turn down:\n\n`loadConfig: profile: address \"127.0.0.1:65536\": port must be between 1024 and 65535`\n\nTwo strings, nothing else. The validator's right and I haven't gone near it. Both are the same sentence copied into the two places a user actually reads it, the struct tag at `config.go:123` that `--help` renders and the usage block in `doc.go`. Three other spots already say 65535, the check itself included, so its only the pair that nothing compiles or tests aganist. ...",
+      "url": "https://github.com/decred/dcrd/pull/3803"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3815,
+      "title": "wire: Reject invalid tx trees early.",
+      "author": "davecgh",
+      "mergedAt": "2026-09-27T23:02:22Z",
+      "body": "This modifies the code that deals with serializing and deserializing outpoints to be more restrictive and immediately reject any values that result in obviously invalid trees.\n\nSuch outpoints are always ultimately invalid, so it is preferable to reject them early to avoid unnecessary work that will ultimately be discarded.\n\nIt also adds explicit tests for reading and writing outpoints independently of the larger structures that contain them.\n\nThe code is already indirectly tested fairly well since it is used as a part of larger structures that are themselves tested.  However, testing the opera...",
+      "url": "https://github.com/decred/dcrd/pull/3815"
+    },
+    {
+      "repo": "decred/dcrdevdocs",
+      "number": 113,
+      "title": "Bump mkdocs-material from 9.7.0 to 9.7.7",
+      "author": "dependabot[bot]",
+      "mergedAt": "2026-09-07T03:13:44Z",
+      "labels": [
+        "dependencies",
+        "python"
+      ],
+      "body": "Bumps [mkdocs-material](https://github.com/squidfunk/mkdocs-material) from 9.7.0 to 9.7.7.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a href=\"https://github.com/squidfunk/mkdocs-material/releases\">mkdocs-material's releases</a>.</em></p>\n<blockquote>\n<h2>mkdocs-material-9.7.7</h2>\n<blockquote>\n<p>[!WARNING]</p>\n<p><strong>Material for MkDocs is approaching end of life</strong></p>\n<p>Material for MkDocs is scheduled to reach end of life on November 5, 2026. Until then, maintenance is limited to critical bug fixes and security updates. After this date, the project will rema...",
+      "url": "https://github.com/decred/dcrdevdocs/pull/113"
+    },
+    {
+      "repo": "decred/dcrdocs",
+      "number": 1254,
+      "title": "Bump mkdocs-material from 9.7.0 to 9.7.7",
+      "author": "dependabot[bot]",
+      "mergedAt": "2026-09-07T03:13:39Z",
+      "labels": [
+        "dependencies",
+        "python"
+      ],
+      "body": "Bumps [mkdocs-material](https://github.com/squidfunk/mkdocs-material) from 9.7.0 to 9.7.7.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a href=\"https://github.com/squidfunk/mkdocs-material/releases\">mkdocs-material's releases</a>.</em></p>\n<blockquote>\n<h2>mkdocs-material-9.7.7</h2>\n<blockquote>\n<p>[!WARNING]</p>\n<p><strong>Material for MkDocs is approaching end of life</strong></p>\n<p>Material for MkDocs is scheduled to reach end of life on November 5, 2026. Until then, maintenance is limited to critical bug fixes and security updates. After this date, the project will rema...",
+      "url": "https://github.com/decred/dcrdocs/pull/1254"
+    },
+    {
+      "repo": "decred/dcrlnd",
+      "number": 237,
+      "title": "chainview: Add mutex to tip txs map",
+      "author": "jholdstock",
+      "mergedAt": "2026-09-19T11:22:06Z",
+      "body": "This adds a mutex to protect against concurrent access to the tipTxs map.\n\nThis is a nearly identical change to the one which was applied to csnotify.go (#142), a very similar copy/pasted file.",
+      "url": "https://github.com/decred/dcrlnd/pull/237"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1240,
+      "title": "update commandline to v2.1.6",
+      "author": "dajohi",
+      "mergedAt": "2026-09-02T14:50:05Z",
+      "url": "https://github.com/decred/dcrweb/pull/1240"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 534,
+      "title": "Embed web assets by default.",
+      "author": "jholdstock",
+      "mergedAt": "2026-09-12T10:36:26Z",
+      "body": "Public web assets and HTML templates are now embedded in a compiled vspd binary and used by default, enabling the binary to be portable - it can be run from any location rather than only from the root of this repository. This is particularly useful when wishing to build the binary on one machine and run it on another.\n\nFor admins who depended on the old behaviour, e.g. those running with customized templates, loading from the source directory can be re-enabled using a new config flag `--dontembedassets`.\n\nAssets are always loaded from the source dir when `--webserverdebug` is enabled.",
+      "url": "https://github.com/decred/vspd/pull/534"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 535,
+      "title": "docs: Use $remote_addr in nginx config.",
+      "author": "jholdstock",
+      "mergedAt": "2026-09-17T06:55:02Z",
+      "body": "The previously used value `$proxy_add_x_forwarded_for` would preserve any existing value in the `X-Forwarded-For` header and simply append the true client IP. Using `$remote_addr` instead ensures any existing value is removed and the header is set to only the true client IP.",
+      "url": "https://github.com/decred/vspd/pull/535"
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "number": 32,
+      "title": "Add TrueNAS SCALE app packaging (dcrpulse-truenas)",
+      "author": "jzbz",
+      "mergedAt": "2026-09-19T20:50:56Z",
+      "body": "## Add TrueNAS SCALE app packaging (`dcrpulse-truenas/`)\n\nThis adds a `dcrpulse-truenas/` directory — the TrueNAS SCALE app packaging for\nDecred Pulse — alongside the existing `dcrpulse-casaos/` and `dcrpulse-umbrel/`\npackagings. It is ready to be submitted to the\n[TrueNAS community apps catalog](https://github.com/truenas/apps) (`community` train).\n\n### What it deploys\n\nThe full Decred Pulse stack as seven containers behind the dashboard web UI, all\npulled from `ghcr.io/karamble/dcrpulse-*` (nothing is built on the host):\n\n`dcrd` · `dcrwallet` · `dcrlnd` · `brclientd` · `dcrdex` · `dashboard`...",
+      "url": "https://github.com/karamble/dcrpulse/pull/32"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "karamble/dcrpulse",
+      "count": 197,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "651d00a54a0d",
+          "message": "dashboard: close a browser socket that opens during shutdown",
+          "author": "karamble",
+          "date": "2026-09-30T10:12:11Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/651d00a54a0d26b6203328710df6a111918b052e"
+        },
+        {
+          "sha": "bc0bff47acb9",
+          "message": "wallet: remove a deleted wallet's own data last",
+          "author": "karamble",
+          "date": "2026-09-30T09:56:01Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/bc0bff47acb95008431752dabb37e96ccf4815f7"
+        },
+        {
+          "sha": "364f8e22ed93",
+          "message": "dashboard: stop background work and relock accounts on shutdown",
+          "author": "karamble",
+          "date": "2026-09-30T09:56:01Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/364f8e22ed9326a5367a4f5847304d0d72716cd4"
+        },
+        {
+          "sha": "6c3ab055d258",
+          "message": "compose: give each service time to stop and stop the dashboard first",
+          "author": "karamble",
+          "date": "2026-09-30T09:56:01Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/6c3ab055d2589e39708f532e000cb8fbcf34446a"
+        },
+        {
+          "sha": "941e7e6431f0",
+          "message": "wrappers: stop the daemon without a forced kill",
+          "author": "karamble",
+          "date": "2026-09-30T09:55:52Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/941e7e6431f0f8bd9e3a3cdc56f4b50b3b0d8d24"
+        },
+        {
+          "sha": "9fbd9a27f29b",
+          "message": "wallet: report a rejected broadcast as rejected",
+          "author": "karamble",
+          "date": "2026-09-30T08:22:54Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/9fbd9a27f29bc002be22e43a1320d1cea3043b31"
+        },
+        {
+          "sha": "d52875203bfe",
+          "message": "web: show the login when the sign-in status cannot be read",
+          "author": "karamble",
+          "date": "2026-09-30T08:11:27Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/d52875203bfe0b01b3f1552d0690726681a2b38b"
+        },
+        {
+          "sha": "d5fc4852ffda",
+          "message": "dcrdex: finish the seed backup and forget the seed",
+          "author": "karamble",
+          "date": "2026-09-29T23:15:03Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/d5fc4852ffdae67d8496c9e78f7d45820d5ac4d2"
+        },
+        {
+          "sha": "1e31baf8efa4",
+          "message": "politeia: count a trickled vote only from its own receipt",
+          "author": "karamble",
+          "date": "2026-09-29T21:37:52Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/1e31baf8efa41ac8aeb1a029322388b77748ddbf"
+        },
+        {
+          "sha": "89c13b007e43",
+          "message": "wallet: refuse to publish a transaction the wallet could not fully sign",
+          "author": "karamble",
+          "date": "2026-09-29T21:31:48Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/89c13b007e4302fe5afb12c03a3cb4f404a402a6"
+        },
+        {
+          "sha": "e8fe56992c16",
+          "message": "settings: keep external-request switches a save does not name",
+          "author": "karamble",
+          "date": "2026-09-29T21:28:08Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/e8fe56992c16af91094c1157e1671b57e6d5a1d1"
+        },
+        {
+          "sha": "92d298a62044",
+          "message": "explorer: open a block by hash from its URL",
+          "author": "karamble",
+          "date": "2026-09-29T19:52:44Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/92d298a620447b31002ac58b1b7d3d93d60b2c24"
+        },
+        {
+          "sha": "7eeeda4b10ff",
+          "message": "wallet: check a transaction's counts against its bytes before decoding",
+          "author": "karamble",
+          "date": "2026-09-29T19:48:19Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/7eeeda4b10ff42372cf1b95f54cbb1f54d54937f"
+        },
+        {
+          "sha": "6d51f821ed1c",
+          "message": "bisonrelay: leave filter pattern checks to the client daemon",
+          "author": "karamble",
+          "date": "2026-09-29T19:38:24Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/6d51f821ed1cbaf3083fc96661d0e8698685a5a0"
+        },
+        {
+          "sha": "458d803d89ac",
+          "message": "bisonrelay: clean the sender nick in quote replies",
+          "author": "karamble",
+          "date": "2026-09-29T19:32:41Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/458d803d89acfb52f431328fb504d0c45e580834"
+        },
+        {
+          "sha": "60443b64ce0f",
+          "message": "bisonrelay: keep each chat's draft to itself",
+          "author": "karamble",
+          "date": "2026-09-29T19:23:17Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/60443b64ce0ff6a04d97ca822ea7b542419dd84c"
+        },
+        {
+          "sha": "46e509913b23",
+          "message": "bisonrelay: badge the last open chat after leaving the chat tab",
+          "author": "karamble",
+          "date": "2026-09-29T19:17:58Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/46e509913b23b8479a8efe06290af5e57151ee43"
+        },
+        {
+          "sha": "78b656d84586",
+          "message": "tor: keep daemons on Tor when the Tor setting cannot be read",
+          "author": "karamble",
+          "date": "2026-09-29T18:58:25Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/78b656d84586c51a5ed94d11947c47d769e4f194"
+        },
+        {
+          "sha": "03e54a9ddeca",
+          "message": "config: treat an empty config file as unreadable",
+          "author": "karamble",
+          "date": "2026-09-29T18:36:30Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/03e54a9ddeca07e02fcf2824441124c999348fd1"
+        },
+        {
+          "sha": "3f2bf1dfd14d",
+          "message": "test: pin the auth backoff test's timing and escape invisible characters",
+          "author": "karamble",
+          "date": "2026-09-29T18:26:18Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/3f2bf1dfd14d2acd395883ab18fa4a0720014584"
+        },
+        {
+          "sha": "4c6c74b5c4d1",
+          "message": "mcp: name the destination in agent spend approvals",
+          "author": "karamble",
+          "date": "2026-09-29T18:07:13Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/4c6c74b5c4d15b1f422eafa98a166eef4bbb202c"
+        },
+        {
+          "sha": "52c554485e33",
+          "message": "web: keep secret fields out of password managers and spellcheck",
+          "author": "karamble",
+          "date": "2026-09-29T17:49:03Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/52c554485e33020407688b7a907c99630911612a"
+        },
+        {
+          "sha": "6eac50c8701a",
+          "message": "lightning: send every payment with dcrlnd's default fee limit",
+          "author": "karamble",
+          "date": "2026-09-29T17:09:31Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/6eac50c8701afd35d5164121c402f9783877b0d4"
+        },
+        {
+          "sha": "25c19f425404",
+          "message": "msig: hold a payment request until its wallet is active",
+          "author": "karamble",
+          "date": "2026-09-29T16:55:01Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/25c19f425404f9eec9539b08f54b124cf3ec7529"
+        },
+        {
+          "sha": "ae010832a4a2",
+          "message": "timestamp: refuse a malformed merkle path instead of crashing",
+          "author": "karamble",
+          "date": "2026-09-29T16:37:15Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/ae010832a4a2eb1700cdb1fa054693c6d255cb1d"
+        },
+        {
+          "sha": "7c3dca3964a8",
+          "message": "politeia: count votes that could not be signed in the trickle",
+          "author": "karamble",
+          "date": "2026-09-29T16:13:03Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/7c3dca3964a8deff32636c615e03b8b9dcb822fb"
+        },
+        {
+          "sha": "bff8f48093b9",
+          "message": "wallet: keep the seed and passphrases out of the browser console",
+          "author": "karamble",
+          "date": "2026-09-29T16:09:15Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/bff8f48093b94e9af4274cea7a9fe65d5956d481"
+        },
+        {
+          "sha": "ef65949b3ba2",
+          "message": "lightning: read dcrlnd's current route, channel and graph fields",
+          "author": "karamble",
+          "date": "2026-09-29T15:57:37Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/ef65949b3ba20e707755c9c769e7cbd03adbc121"
+        },
+        {
+          "sha": "cdc54b5512e5",
+          "message": "services: add treasury spend outputs and ticket rewards in atoms",
+          "author": "karamble",
+          "date": "2026-09-29T15:50:44Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/cdc54b5512e515104e6cdbbecce894b9acc88cfc"
+        },
+        {
+          "sha": "fc8ed1ec5a7f",
+          "message": "lightning: take the default routing fee limit from dcrlnd",
+          "author": "karamble",
+          "date": "2026-09-29T15:43:55Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/fc8ed1ec5a7f0af77037b181503eff9901277608"
+        },
+        {
+          "sha": "8274c6352c52",
+          "message": "wallet: check extended public keys against the connected network",
+          "author": "karamble",
+          "date": "2026-09-29T15:39:08Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/8274c6352c5243926ddc4f1f6ac59fa29e3565c1"
+        },
+        {
+          "sha": "ffdbc1f05c1f",
+          "message": "services: convert hash byte order with chainhash",
+          "author": "karamble",
+          "date": "2026-09-29T15:34:38Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/ffdbc1f05c1fd8d24979f403630dffea6c209049"
+        },
+        {
+          "sha": "3ff27c29a857",
+          "message": "dcrdex: refuse DEX amounts that do not fit the asset",
+          "author": "karamble",
+          "date": "2026-09-29T15:30:14Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/3ff27c29a85723c0e735ac7353ab864ea243d86d"
+        },
+        {
+          "sha": "cccc966a5483",
+          "message": "web: share the base64, download, alert list and polling helpers",
+          "author": "karamble",
+          "date": "2026-09-29T15:21:33Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/cccc966a548356663fcae516bb7b52886ae38762"
+        },
+        {
+          "sha": "3321e1d8f12e",
+          "message": "bisonrelay: render every embed with the chat's renderer",
+          "author": "karamble",
+          "date": "2026-09-29T15:06:29Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/3321e1d8f12e33ec0a75e070c1ed9269fa8135e6"
+        },
+        {
+          "sha": "298ffef2ee19",
+          "message": "web: share the transaction type and wallet row formatting",
+          "author": "karamble",
+          "date": "2026-09-29T14:56:34Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/298ffef2ee1974f315ccfc815e8eef5ff726267c"
+        },
+        {
+          "sha": "32b5a414e796",
+          "message": "bisonrelay: share one dialog shell and one contact list",
+          "author": "karamble",
+          "date": "2026-09-29T14:46:39Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/32b5a414e79602d8fb1cde1d7aa53b467adf8074"
+        },
+        {
+          "sha": "bda24cc35356",
+          "message": "msig: refuse malformed backup cards and save a restore only once it is imported",
+          "author": "karamble",
+          "date": "2026-09-29T14:28:29Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/bda24cc35356a779a31f16697dca396d99bd6ea8"
+        },
+        {
+          "sha": "ee28ab5ba59b",
+          "message": "bisonrelay: stream store files instead of buffering them",
+          "author": "karamble",
+          "date": "2026-09-29T14:14:02Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/ee28ab5ba59b6d953a05aae9baaee35f123631ec"
+        },
+        {
+          "sha": "f401059cf33b",
+          "message": "umbrel: mount only the data each container uses",
+          "author": "karamble",
+          "date": "2026-09-29T14:07:57Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/f401059cf33b09f67e72e05ced2687faf91f6489"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcroxide",
+      "count": 83,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "34efe3dc09c5",
+          "message": "Keep the minimal-outputs parity abort out of the record fuzz target",
+          "author": "jzbz",
+          "date": "2026-09-26T07:23:51Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/34efe3dc09c5d3fd4d5b104f470604f5779b6841"
+        },
+        {
+          "sha": "fb6f2a2ad850",
+          "message": "Record the arithmetic lint policy and the gaps it found",
+          "author": "jzbz",
+          "date": "2026-09-26T07:00:46Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/fb6f2a2ad8506a4aaac4ff47d000931c98583354"
+        },
+        {
+          "sha": "51aa55772cbc",
+          "message": "Enforce the arithmetic lint in every other consensus crate",
+          "author": "jzbz",
+          "date": "2026-09-26T06:59:51Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/51aa55772cbcc668e491efbb9834b962f45f4b19"
+        },
+        {
+          "sha": "a12b3d1582f0",
+          "message": "Enforce the arithmetic lint in the blockchain crate at Go's widths",
+          "author": "jzbz",
+          "date": "2026-09-26T06:54:13Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/a12b3d1582f0402325b9968c16a22fdc0e33b92b"
+        },
+        {
+          "sha": "2d3aee0d7575",
+          "message": "Bring the ledgers in line with the third fix wave",
+          "author": "jzbz",
+          "date": "2026-09-26T04:44:43Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/2d3aee0d75755a8b166983f663ba3dcbb1ce8cdb"
+        },
+        {
+          "sha": "e022b46b1f0f",
+          "message": "Order daemon startup as dcrd does and tighten the differentials",
+          "author": "jzbz",
+          "date": "2026-09-26T04:43:38Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/e022b46b1f0ffca7dd4873df04df4fc693821bd0"
+        },
+        {
+          "sha": "233e61bfe530",
+          "message": "Stop cloning pooled mix messages per inv and keep reorged txs as dcrd does",
+          "author": "jzbz",
+          "date": "2026-09-26T04:42:18Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/233e61bfe53014a5d800c5df58a2653cd2bbe2da"
+        },
+        {
+          "sha": "ee3cc303e1e4",
+          "message": "Match Go's client-certificate checks and dcrd's RPC counts, logs and websocket pacing",
+          "author": "jzbz",
+          "date": "2026-09-26T04:41:15Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/ee3cc303e1e42edbe15b4afea0dcd86cf5499367"
+        },
+        {
+          "sha": "5e8dfc2d2978",
+          "message": "Keep IBD moving past refused requests and match dcrd's peer and dial handling",
+          "author": "jzbz",
+          "date": "2026-09-26T04:35:19Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/5e8dfc2d2978f17d5264791d5c62fe82cfde4b89"
+        },
+        {
+          "sha": "15a90d605103",
+          "message": "Cut chain-index costs and match dcrd's chain clocks and error texts",
+          "author": "jzbz",
+          "date": "2026-09-26T04:32:37Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/15a90d605103d7efd76493eb1bf92cf516d68b48"
+        },
+        {
+          "sha": "5a076135b072",
+          "message": "Hold Windows console closes for the shutdown and adopt pipe handles",
+          "author": "jzbz",
+          "date": "2026-09-25T08:38:54Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/5a076135b0726f445b5def79f9329e906cb9874a"
+        },
+        {
+          "sha": "24a93de4bf28",
+          "message": "Log dcrd's chain and indexer startup lines and map subsidy params once",
+          "author": "jzbz",
+          "date": "2026-09-25T08:35:36Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/24a93de4bf28e6d92b542cebc2157272ce2e4021"
+        },
+        {
+          "sha": "f62a4ae9a1ec",
+          "message": "Keep connmgr's permits and outbound groups inside the crate",
+          "author": "jzbz",
+          "date": "2026-09-25T08:29:14Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/f62a4ae9a1ec10cd5b598cf6f91e40b5eb7f93d4"
+        },
+        {
+          "sha": "de4cce2edd84",
+          "message": "Correct stale comments and stop logging a field-boundary read EOF",
+          "author": "jzbz",
+          "date": "2026-09-25T05:37:19Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/de4cce2edd84395a6127e86b496a64a2180c8762"
+        },
+        {
+          "sha": "3aadcb7542c2",
+          "message": "Bring the ledgers in line with the review fixes",
+          "author": "jzbz",
+          "date": "2026-09-25T05:17:39Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/3aadcb7542c27150f2b2cae7079da6a67a6390ab"
+        },
+        {
+          "sha": "3c9ff409cafa",
+          "message": "Harden fuzzing, CI, the test harness and certificate parity",
+          "author": "jzbz",
+          "date": "2026-09-24T19:47:08Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/3c9ff409cafa913e63acc22aaf841558f08707dd"
+        },
+        {
+          "sha": "d622c5ed9e1f",
+          "message": "Match dcrd's config, help, mining and helper behaviour in the node",
+          "author": "jzbz",
+          "date": "2026-09-24T19:43:52Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/d622c5ed9e1f2be785a7bd1c1ebfa0e3b9550be6"
+        },
+        {
+          "sha": "735c96f561f3",
+          "message": "Match dcrd in RPC plumbing, peer bookkeeping and rate-limit clocks",
+          "author": "jzbz",
+          "date": "2026-09-24T19:34:56Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/735c96f561f380382804db00c65931c385ded884"
+        },
+        {
+          "sha": "f09ea1681b26",
+          "message": "Match dcrd in chain, stake, index and template details and cut costs",
+          "author": "jzbz",
+          "date": "2026-09-24T19:23:56Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/f09ea1681b2634de4bc396ae859517bca75b92f9"
+        },
+        {
+          "sha": "98576393a30c",
+          "message": "Tighten codec, script and crypto parity and trim their hot paths",
+          "author": "jzbz",
+          "date": "2026-09-24T19:17:10Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/98576393a30ce482a3eba1a0f8e2bc115f6fd97c"
+        },
+        {
+          "sha": "f3316ff740bf",
+          "message": "Give the peer timer test room for runners that oversleep",
+          "author": "jzbz",
+          "date": "2026-09-24T04:38:21Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/f3316ff740bfe60de7803da31f25ae31a537c0e4"
+        },
+        {
+          "sha": "7a37b858b8fe",
+          "message": "Get CI passing again on Windows, rustdoc and typos",
+          "author": "jzbz",
+          "date": "2026-09-24T04:15:50Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/7a37b858b8fe97914bb94d3d6d20e4860180244a"
+        },
+        {
+          "sha": "d822552f3a75",
+          "message": "Mark zero-conf spends only in blocks that approve their parent",
+          "author": "jzbz",
+          "date": "2026-09-24T04:03:43Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/d822552f3a759bae141111a71f50321c5c5b2491"
+        },
+        {
+          "sha": "0564f78f6e6a",
+          "message": "Match dcrd's peer, RPC and daemon behaviour and bound what peers can cost",
+          "author": "jzbz",
+          "date": "2026-09-24T03:29:46Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/0564f78f6e6a094d87c95596e2d3ace971d0f24f"
+        },
+        {
+          "sha": "415cf0fccffa",
+          "message": "Bring chain state, rule errors and block costs in line with dcrd",
+          "author": "jzbz",
+          "date": "2026-09-24T03:28:06Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/415cf0fccffac34fb75352aaf3c11b63d056f092"
+        },
+        {
+          "sha": "153a38ebfd84",
+          "message": "Surface storage faults and recover the block store the way ffldb does",
+          "author": "jzbz",
+          "date": "2026-09-24T03:25:57Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/153a38ebfd849f851e65c4ed4cf858302b681e89"
+        },
+        {
+          "sha": "9b343c4d0514",
+          "message": "Match dcrd's decode errors, Go's JSON rules and dcrd's sig cache",
+          "author": "jzbz",
+          "date": "2026-09-24T03:24:25Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/9b343c4d05142017852d78b6cf85a51185c373dc"
+        },
+        {
+          "sha": "65fcb99bfeb8",
+          "message": "Resolve in-block utxos the way dcrd does",
+          "author": "jzbz",
+          "date": "2026-09-23T21:38:08Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/65fcb99bfeb810b315167090482d39cef8210140"
+        },
+        {
+          "sha": "91e49d57b198",
+          "message": "Build the test oracle in cargo's target directory, not the source tree",
+          "author": "jzbz",
+          "date": "2026-09-23T05:33:09Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/91e49d57b198df86ef11fb8e4ee5b711ca2369b6"
+        },
+        {
+          "sha": "b277ce4e0cad",
+          "message": "Move the actions that still ran on Node 20 to majors that run on Node 24",
+          "author": "jzbz",
+          "date": "2026-09-20T06:36:12Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/b277ce4e0cadac8f2b525876f8464c181768c230"
+        },
+        {
+          "sha": "068b26c093d2",
+          "message": "Serve TLS with a P-521 RPC key, as dcrd does",
+          "author": "jzbz",
+          "date": "2026-09-18T07:16:49Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/068b26c093d243ae651016eff5adf05cc62f3f56"
+        },
+        {
+          "sha": "92fdd5c9d00f",
+          "message": "Move every dependency to its newest release",
+          "author": "jzbz",
+          "date": "2026-09-18T07:10:35Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/92fdd5c9d00f99765d74c8d37387f47620b7e94d"
+        },
+        {
+          "sha": "d2bcb31dbcce",
+          "message": "Move to Rust 1.98.1 and make it the MSRV",
+          "author": "jzbz",
+          "date": "2026-09-15T08:25:56Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/d2bcb31dbcce3541bcad261ddda51e1fef7abdf9"
+        },
+        {
+          "sha": "c603e1be1b58",
+          "message": "Close the two loose ends left by the move to b9634e01",
+          "author": "jzbz",
+          "date": "2026-09-10T23:40:17Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/c603e1be1b585f427bbd6317d33f3dfcba2e0091"
+        },
+        {
+          "sha": "600ce425127a",
+          "message": "Reconcile the dependency ledger with the lock, and pin the BLAKE3 KATs",
+          "author": "jzbz",
+          "date": "2026-09-10T23:34:19Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/600ce425127a7ecb71bd4e3b80ffd3d75429484c"
+        },
+        {
+          "sha": "64d7c6f80c05",
+          "message": "Name the pins three accepted entries were relying on silently",
+          "author": "jzbz",
+          "date": "2026-09-10T20:19:29Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/64d7c6f80c05adb2bc2416f54295addc98fa1918"
+        },
+        {
+          "sha": "9f6945c0fa12",
+          "message": "Point the handshake-read citations at the reads they name",
+          "author": "jzbz",
+          "date": "2026-09-10T20:12:49Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/9f6945c0fa1207340bbb4e4b1c557c8144b80feb"
+        },
+        {
+          "sha": "d19ba9bab814",
+          "message": "Point the peer.go citations at the declarations they name",
+          "author": "jzbz",
+          "date": "2026-09-10T20:07:32Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/d19ba9bab814bfdd368b14eba793cf3c989d3aa5"
+        },
+        {
+          "sha": "bd79739d55f9",
+          "message": "Point the validate.go citations at the lines they describe",
+          "author": "jzbz",
+          "date": "2026-09-10T20:01:02Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/bd79739d55f9c553e6cf84b6643ada1c1a04798a"
+        },
+        {
+          "sha": "16cc80145e58",
+          "message": "Let the differential generators reach the boundaries they excluded",
+          "author": "jzbz",
+          "date": "2026-09-10T19:52:15Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/16cc80145e58d2949488f62f08b5c5c5e21eb87b"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/demarchy",
+      "count": 38,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "4d52f285170c",
+          "message": "build(deps): take mcp go-sdk v1.8.0",
+          "author": "karamble",
+          "date": "2026-09-27T12:39:54Z",
+          "url": "https://github.com/karamble/demarchy/commit/4d52f285170c2d9245a7b1836120fd00980ed259"
+        },
+        {
+          "sha": "87a0c89d1037",
+          "message": "feat(alerts): bound the free text, and pin what a reviewer reads",
+          "author": "karamble",
+          "date": "2026-09-22T14:46:52Z",
+          "url": "https://github.com/karamble/demarchy/commit/87a0c89d1037b29c1593bc7240a30f4e2f4394bd"
+        },
+        {
+          "sha": "62c935921531",
+          "message": "fix(mcp): follow the switch within a tick, off the fetch loop",
+          "author": "karamble",
+          "date": "2026-09-22T13:53:05Z",
+          "url": "https://github.com/karamble/demarchy/commit/62c9359215310e13734cacf2951e866bce4deb2d"
+        },
+        {
+          "sha": "00542d68f9d2",
+          "message": "feat(ipc): mcpOn, mcpOff and toggleMcp, through one writer",
+          "author": "karamble",
+          "date": "2026-09-22T13:39:11Z",
+          "url": "https://github.com/karamble/demarchy/commit/00542d68f9d2352a175bd32ac2fbe0116f91b112"
+        },
+        {
+          "sha": "3ff496405459",
+          "message": "fix(settings): read the mcp entry on every route into settings",
+          "author": "karamble",
+          "date": "2026-09-22T13:32:36Z",
+          "url": "https://github.com/karamble/demarchy/commit/3ff496405459ddb7f4a587a6b5798dfe78c6145b"
+        },
+        {
+          "sha": "824d23bc6471",
+          "message": "feat(settings): tabs, and a section for agent access",
+          "author": "karamble",
+          "date": "2026-09-22T13:30:29Z",
+          "url": "https://github.com/karamble/demarchy/commit/824d23bc6471dd88cc5733bba56f931a7b73ff01"
+        },
+        {
+          "sha": "b609e37a47c0",
+          "message": "feat(mcp): follow the setting, copy without leaking, print the fragment",
+          "author": "karamble",
+          "date": "2026-09-22T13:26:40Z",
+          "url": "https://github.com/karamble/demarchy/commit/b609e37a47c0dde000d2cd6e441bdb589945f0df"
+        },
+        {
+          "sha": "08404ba8e94f",
+          "message": "feat(mcp): serve the alerts board over MCP",
+          "author": "karamble",
+          "date": "2026-09-22T12:49:28Z",
+          "url": "https://github.com/karamble/demarchy/commit/08404ba8e94fe5feff258ac981939fc10ffcd815"
+        },
+        {
+          "sha": "2a986fd9e7ef",
+          "message": "build(go): pin the toolchain, then raise the floor to 1.26",
+          "author": "karamble",
+          "date": "2026-09-22T12:41:16Z",
+          "url": "https://github.com/karamble/demarchy/commit/2a986fd9e7ef43e491e3808cd0a8e2c2c88be53c"
+        },
+        {
+          "sha": "6790ba119f02",
+          "message": "feat(alerts): say when nothing is evaluating the board",
+          "author": "karamble",
+          "date": "2026-09-22T12:26:44Z",
+          "url": "https://github.com/karamble/demarchy/commit/6790ba119f02aff8cf3a1dacc6914ec956ceb07b"
+        },
+        {
+          "sha": "191ee07a2dc6",
+          "message": "fix(cmd): run the one-shots before the monitoring gate, and add the missing gates",
+          "author": "karamble",
+          "date": "2026-09-22T12:23:11Z",
+          "url": "https://github.com/karamble/demarchy/commit/191ee07a2dc6fe97b2669f1890125786079b314c"
+        },
+        {
+          "sha": "848ee4485e6e",
+          "message": "build(make): remove the pre-merge demarchy-setup binary on build",
+          "author": "karamble",
+          "date": "2026-09-22T11:54:23Z",
+          "url": "https://github.com/karamble/demarchy/commit/848ee4485e6eea5e4597e4ee36b0b91c412b308f"
+        },
+        {
+          "sha": "2b223a00a89e",
+          "message": "refactor(cmd): one binary instead of two",
+          "author": "karamble",
+          "date": "2026-09-22T11:53:36Z",
+          "url": "https://github.com/karamble/demarchy/commit/2b223a00a89e29853b5a1f8874188f4cc2e61d46"
+        },
+        {
+          "sha": "b49576f8716b",
+          "message": "test(guard): fail the build if the agent surface comes back",
+          "author": "karamble",
+          "date": "2026-09-22T11:39:19Z",
+          "url": "https://github.com/karamble/demarchy/commit/b49576f8716b2521579721271eaf00cd9470c5b8"
+        },
+        {
+          "sha": "d6d893fffadc",
+          "message": "feat(setup): drop the printed guide and the skill verb",
+          "author": "karamble",
+          "date": "2026-09-22T11:39:11Z",
+          "url": "https://github.com/karamble/demarchy/commit/d6d893fffadceba93326324426ba4673f2c93ccf"
+        },
+        {
+          "sha": "ad84656c3b05",
+          "message": "build(make): point the toolchain preflight at a FAQ instead of an install command",
+          "author": "karamble",
+          "date": "2026-09-22T11:21:10Z",
+          "url": "https://github.com/karamble/demarchy/commit/ad84656c3b052bc8859387282b74ef6a5e49555f"
+        },
+        {
+          "sha": "03931ca7a8e8",
+          "message": "chore(release): 0.2.0",
+          "author": "karamble",
+          "date": "2026-09-20T14:59:42Z",
+          "url": "https://github.com/karamble/demarchy/commit/03931ca7a8e863cf61d4ae940ee3f6a0b11e1299"
+        },
+        {
+          "sha": "c726fc4f74f8",
+          "message": "feat(panel): say when the helper is older than the source",
+          "author": "karamble",
+          "date": "2026-09-20T14:56:37Z",
+          "url": "https://github.com/karamble/demarchy/commit/c726fc4f74f8c79ff81eeffad0508a7c2d1293e4"
+        },
+        {
+          "sha": "812d9dfe97bd",
+          "message": "ci: drop the skill catalogue check",
+          "author": "karamble",
+          "date": "2026-09-09T21:18:48Z",
+          "url": "https://github.com/karamble/demarchy/commit/812d9dfe97bd5359f733ebac078cbb2922cd0ea0"
+        },
+        {
+          "sha": "05ba601b9e98",
+          "message": "feat(setup): print the alerts guide, never install it",
+          "author": "karamble",
+          "date": "2026-09-09T21:17:07Z",
+          "url": "https://github.com/karamble/demarchy/commit/05ba601b9e9805ba8475eb21950d037bab9a4227"
+        },
+        {
+          "sha": "929da760e5f9",
+          "message": "fix(panel): launch terminals detached, and offer to build",
+          "author": "karamble",
+          "date": "2026-09-09T21:16:50Z",
+          "url": "https://github.com/karamble/demarchy/commit/929da760e5f92dcf82c0e2e2d0399f448e7a5b40"
+        },
+        {
+          "sha": "befd665b31e9",
+          "message": "fix(test): stop the alarm fixtures rotting on the wall clock",
+          "author": "karamble",
+          "date": "2026-09-09T20:57:10Z",
+          "url": "https://github.com/karamble/demarchy/commit/befd665b31e933eb6c0cee146412cfb07e7ffaa2"
+        },
+        {
+          "sha": "c8c1b6a12f68",
+          "message": "fix(dcr): notice a widened grant without a restart",
+          "author": "karamble",
+          "date": "2026-09-09T20:50:38Z",
+          "url": "https://github.com/karamble/demarchy/commit/c8c1b6a12f68200c4d6305035ead95dceceff499"
+        },
+        {
+          "sha": "48fd14d5b6be",
+          "message": "test(dcr): run the persisted arm tests on the wall clock",
+          "author": "karamble",
+          "date": "2026-09-07T14:50:41Z",
+          "url": "https://github.com/karamble/demarchy/commit/48fd14d5b6be7b6ef24d10f0e483d91b85096852"
+        },
+        {
+          "sha": "bd14762daf28",
+          "message": "feat(br): fold attachments and invoices into icons in the message ring",
+          "author": "karamble",
+          "date": "2026-09-07T14:50:41Z",
+          "url": "https://github.com/karamble/demarchy/commit/bd14762daf287fed427b8a032b975f29ca95181b"
+        },
+        {
+          "sha": "8c03160e3f25",
+          "message": "Show the agent spend audit and the BRMCP bridge in the panel",
+          "author": "karamble",
+          "date": "2026-09-06T03:13:32Z",
+          "url": "https://github.com/karamble/demarchy/commit/8c03160e3f254803f806bafc4ad086a1922711ce"
+        },
+        {
+          "sha": "b747cd50fdb4",
+          "message": "Scroll the card when its content outgrows the screen",
+          "author": "karamble",
+          "date": "2026-09-06T02:16:00Z",
+          "url": "https://github.com/karamble/demarchy/commit/b747cd50fdb4c3f8d62baef9f791050e33682f46"
+        },
+        {
+          "sha": "6dfab3c43efe",
+          "message": "Show the DCRDEX spot beside the exchange feed and make it watchable",
+          "author": "karamble",
+          "date": "2026-09-06T01:55:59Z",
+          "url": "https://github.com/karamble/demarchy/commit/6dfab3c43efe9ab9100d0a962ca27b4c119a66e7"
+        },
+        {
+          "sha": "12fbc1c4f1cf",
+          "message": "Add the alerts board, its agent skill and --dry-run",
+          "author": "karamble",
+          "date": "2026-09-06T01:33:39Z",
+          "url": "https://github.com/karamble/demarchy/commit/12fbc1c4f1cf5230871bcf7b775152283eb9c685"
+        },
+        {
+          "sha": "c8cb1312f590",
+          "message": "Guard the unread fold against a snapshot without BR",
+          "author": "karamble",
+          "date": "2026-09-06T01:33:39Z",
+          "url": "https://github.com/karamble/demarchy/commit/c8cb1312f5906693b8269f426b829bd48c929c01"
+        },
+        {
+          "sha": "f8784d982c27",
+          "message": "Let a mesh name be an endpoint, listed like an address",
+          "author": "karamble",
+          "date": "2026-09-05T18:58:36Z",
+          "url": "https://github.com/karamble/demarchy/commit/f8784d982c277cd93d351641b71476402e9f8471"
+        },
+        {
+          "sha": "3ced87aa90ff",
+          "message": "Allow plain http to a WireGuard mesh, and fix the host it was checking",
+          "author": "karamble",
+          "date": "2026-09-05T16:33:10Z",
+          "url": "https://github.com/karamble/demarchy/commit/3ced87aa90ffa00e571a2a3fa1f2743ddd55c438"
+        },
+        {
+          "sha": "288a83b18d8c",
+          "message": "Show the newest chat messages, and count them",
+          "author": "karamble",
+          "date": "2026-09-05T13:02:47Z",
+          "url": "https://github.com/karamble/demarchy/commit/288a83b18d8c14f260072a2b586d08d7cbc295cd"
+        },
+        {
+          "sha": "71733dbf436c",
+          "message": "Let the keyboard reach the connection rows",
+          "author": "karamble",
+          "date": "2026-09-05T11:12:59Z",
+          "url": "https://github.com/karamble/demarchy/commit/71733dbf436ca55cf1b12baf2b33e4fcd2f767b5"
+        },
+        {
+          "sha": "75071318325f",
+          "message": "Apply connection changes without the running helper",
+          "author": "karamble",
+          "date": "2026-09-05T11:00:05Z",
+          "url": "https://github.com/karamble/demarchy/commit/75071318325f8d7b1a8d116875dd55e452ad1e97"
+        },
+        {
+          "sha": "bf9264bc7e77",
+          "message": "Report a failing connection, and let a switch escape one",
+          "author": "karamble",
+          "date": "2026-09-05T10:40:24Z",
+          "url": "https://github.com/karamble/demarchy/commit/bf9264bc7e77d5b8b4157f7daca3a6c49d13b684"
+        },
+        {
+          "sha": "ff2a97ba05c7",
+          "message": "Tell the user when the helpers are not built",
+          "author": "karamble",
+          "date": "2026-09-05T04:20:56Z",
+          "url": "https://github.com/karamble/demarchy/commit/ff2a97ba05c7130155f9d6e56c2b17f21e39bf1a"
+        },
+        {
+          "sha": "a7d4fb3bb4c6",
+          "message": "Decred staking, node, Lightning and Bison Relay status in the Omarchy bar",
+          "author": "karamble",
+          "date": "2026-09-05T04:10:00Z",
+          "url": "https://github.com/karamble/demarchy/commit/a7d4fb3bb4c6f1c1d3cc8a5f692055bdadc7c109"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/dcrgaming-sdk",
+      "count": 24,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "640768ad8ae0",
+          "message": "bridge: report a stake as spending while its payout waits in the mempool",
+          "author": "karamble",
+          "date": "2026-09-27T21:30:08Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/640768ad8ae06cba3c7a292d4935ce535d660657"
+        },
+        {
+          "sha": "a2f9ddc698f2",
+          "message": "bridge: apply a financial message as soon as what it waited for arrives",
+          "author": "karamble",
+          "date": "2026-09-27T19:20:34Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/a2f9ddc698f203f83dab12ff959c69f34bf8d5f8"
+        },
+        {
+          "sha": "841f22d8f182",
+          "message": "docs: describe hosting a bridge in a wallet app",
+          "author": "karamble",
+          "date": "2026-09-27T19:02:10Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/841f22d8f182071d9e80b9d6c71c0e2742ba0913"
+        },
+        {
+          "sha": "4ffa897e9833",
+          "message": "bridge: check the bridge against a host and a game",
+          "author": "karamble",
+          "date": "2026-09-27T19:02:10Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/4ffa897e983368091efdbe39acfed0f44faa2c68"
+        },
+        {
+          "sha": "5a7c7db0ed11",
+          "message": "bridge: let the host stop the bridge it started",
+          "author": "karamble",
+          "date": "2026-09-27T19:02:10Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/5a7c7db0ed112dbadf01230d8a738008d4fd9e3a"
+        },
+        {
+          "sha": "1f5730969dd9",
+          "message": "bridge: carry the gaming bridge a wallet app hosts",
+          "author": "karamble",
+          "date": "2026-09-27T18:21:19Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/1f5730969dd942d15e5289c119f13e215803b181"
+        },
+        {
+          "sha": "3bb027b1d020",
+          "message": "gamingpb: generate the bridge contract here",
+          "author": "karamble",
+          "date": "2026-09-27T16:32:54Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/3bb027b1d02030374633704d7d8ec36ccc97724a"
+        },
+        {
+          "sha": "06e1301f8496",
+          "message": "bridgetest: hold deposit states the way a lagging ledger would",
+          "author": "karamble",
+          "date": "2026-09-27T16:21:59Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/06e1301f84960f22874125bd3fd34bc108fe6467"
+        },
+        {
+          "sha": "df9ed9d68359",
+          "message": "runtime: report a table over once its payout is proposed",
+          "author": "karamble",
+          "date": "2026-09-27T16:21:59Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/df9ed9d68359232155df190f00fd54d7e0976c4b"
+        },
+        {
+          "sha": "403dc8465987",
+          "message": "wire: a frame payload is base64 only, without whitespace",
+          "author": "karamble",
+          "date": "2026-09-27T08:18:33Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/403dc846598739e4a26a88666c16c557d4b43991"
+        },
+        {
+          "sha": "8c2ce2183200",
+          "message": "runtime: give the bridge the seated roster once seats are drawn",
+          "author": "karamble",
+          "date": "2026-09-26T10:55:48Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/8c2ce2183200a20efb4483964b1a17791621a0b7"
+        },
+        {
+          "sha": "257d53df32bf",
+          "message": "ci: expect txscript v4.1.2 and wire v1.7.2",
+          "author": "karamble",
+          "date": "2026-09-26T10:22:28Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/257d53df32bf4033e1b7acbefb9bbaa961718f38"
+        },
+        {
+          "sha": "07745b262fa4",
+          "message": "bridgetest: offer dcrwallet's relay fee rules for test payouts",
+          "author": "karamble",
+          "date": "2026-09-26T10:17:14Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/07745b262fa41385a16cce29fcfa4752993064bb"
+        },
+        {
+          "sha": "72d5a596537a",
+          "message": "finance: take the payout fee rules from the caller and size refunds",
+          "author": "karamble",
+          "date": "2026-09-25T17:25:46Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/72d5a596537aab9b259ecea164a4b71815450f43"
+        },
+        {
+          "sha": "bd72465cbee7",
+          "message": "runtime: give up on a table nobody finished funding",
+          "author": "karamble",
+          "date": "2026-09-19T09:41:27Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/bd72465cbee7cd2491531cb2b9ffee3652b46d6c"
+        },
+        {
+          "sha": "384e644f0053",
+          "message": "docs: point at the example and the way in",
+          "author": "karamble",
+          "date": "2026-09-19T07:39:03Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/384e644f005397aaa543d0202c33e1c5ab238bfe"
+        },
+        {
+          "sha": "9adfeaf1f13e",
+          "message": "runtime: one call to open a game",
+          "author": "karamble",
+          "date": "2026-09-19T07:37:46Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/9adfeaf1f13e89610aa0506a4b508dbd411d38ba"
+        },
+        {
+          "sha": "688bd49525c6",
+          "message": "docs: diagram one table end to end",
+          "author": "karamble",
+          "date": "2026-09-18T22:20:06Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/688bd49525c683a79d836f2792caa2a18b5dea7c"
+        },
+        {
+          "sha": "708f07913c0e",
+          "message": "docs: describe the runtime as it is built",
+          "author": "karamble",
+          "date": "2026-09-18T22:12:37Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/708f07913c0edd8765a129ea7d8590264c0a10f6"
+        },
+        {
+          "sha": "52df101169da",
+          "message": "wire: share strict gaming frame recognition",
+          "author": "karamble",
+          "date": "2026-09-17T08:07:07Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/52df101169dad5fa2e70cefb25d5d9b9674b067f"
+        },
+        {
+          "sha": "f8e207516d78",
+          "message": "wire: make table state one-shot and durable",
+          "author": "karamble",
+          "date": "2026-09-17T00:40:41Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/f8e207516d78a121922864c3162ce521ac1e08c4"
+        },
+        {
+          "sha": "3e9479f36a1d",
+          "message": "runtime: publish BR state only on change",
+          "author": "karamble",
+          "date": "2026-09-16T22:47:54Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/3e9479f36a1d57442aef6b84b3a567cfbe29c3ae"
+        },
+        {
+          "sha": "7b05355a197c",
+          "message": "runtime: preserve paid seats through confirmation",
+          "author": "karamble",
+          "date": "2026-09-16T21:55:58Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/7b05355a197c4987bb7921c27743ea3a693d4994"
+        },
+        {
+          "sha": "c0abb4f8b077",
+          "message": "gaming: move financial authority to bridge",
+          "author": "karamble",
+          "date": "2026-09-16T19:10:12Z",
+          "url": "https://github.com/karamble/dcrgaming-sdk/commit/c0abb4f8b077ed2901bd76e907b73e70f9f34a6e"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/dcrgaming-stakewars",
+      "count": 22,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "ba0ea1fbf522",
+          "message": "tablelobby: take amounts and the supply ceiling from dcrutil",
+          "author": "karamble",
+          "date": "2026-09-28T10:49:32Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/ba0ea1fbf5222b3158435224548e9e86ec4084b1"
+        },
+        {
+          "sha": "cb788a23ce3f",
+          "message": "session: say when a finished match's payout is in the mempool",
+          "author": "karamble",
+          "date": "2026-09-27T21:31:56Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/cb788a23ce3fc9d9f9063e22d1867504d5b8d351"
+        },
+        {
+          "sha": "48751e814f47",
+          "message": "lobby: show a stake paid into the mempool on its seat",
+          "author": "karamble",
+          "date": "2026-09-27T21:31:49Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/48751e814f4796f97caf7eddb0f8ac0780c2ced6"
+        },
+        {
+          "sha": "580aac7bddc3",
+          "message": "lobby: show a finished match, its winner and payout, and close the table",
+          "author": "karamble",
+          "date": "2026-09-27T16:23:15Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/580aac7bddc3ae8de2132f38d539cbee4b3cbe37"
+        },
+        {
+          "sha": "7186e8ca63e1",
+          "message": "session: wait for the seating block before building the world",
+          "author": "karamble",
+          "date": "2026-09-27T16:22:44Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/7186e8ca63e117b48d84c3448544c3ddb0517773"
+        },
+        {
+          "sha": "babfc4417bec",
+          "message": "tests: settle payouts with dcrwallet's relay fee rules",
+          "author": "karamble",
+          "date": "2026-09-26T10:17:17Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/babfc4417beceeb3dd2251887141165d91913cbf"
+        },
+        {
+          "sha": "a18401a5aad5",
+          "message": "session: send the world agreement once per match",
+          "author": "karamble",
+          "date": "2026-09-26T10:00:01Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/a18401a5aad54aa075627ee85a1531de089f588d"
+        },
+        {
+          "sha": "8ba3dc4e6f8a",
+          "message": "Rename project to dcrgaming-stakewars and ignore build outputs",
+          "author": "karamble",
+          "date": "2026-09-23T09:01:55Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/8ba3dc4e6f8ae179c0abc6c6a2db3618e04b9bac"
+        },
+        {
+          "sha": "e96e310697c5",
+          "message": "session: say why a table closed",
+          "author": "karamble",
+          "date": "2026-09-19T09:41:32Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/e96e310697c557bdea9109131e299af243060dfc"
+        },
+        {
+          "sha": "ab2c953099ed",
+          "message": "simnet: report zero, mine while waiting, and name the payout",
+          "author": "karamble",
+          "date": "2026-09-19T08:31:15Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/ab2c953099edeb41a2980f63ceebefb24366b8da"
+        },
+        {
+          "sha": "2eb83df76428",
+          "message": "session: learn a payout landed from the chain, not a hook",
+          "author": "karamble",
+          "date": "2026-09-19T07:38:11Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/2eb83df764286d0afacbe214ab90ccdbede15866"
+        },
+        {
+          "sha": "2ae577eaa17c",
+          "message": "docs: describe the system as it is built",
+          "author": "karamble",
+          "date": "2026-09-18T22:12:20Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/2ae577eaa17c776fbec8d885d5b7167120b5e65d"
+        },
+        {
+          "sha": "e62dff69fb83",
+          "message": "simnet: repair the financial-authority harness",
+          "author": "karamble",
+          "date": "2026-09-18T21:36:13Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/e62dff69fb831d4448b5ddaee7e48ded46aaf731"
+        },
+        {
+          "sha": "8f05d83b2b15",
+          "message": "lobby: use the next block for seating",
+          "author": "karamble",
+          "date": "2026-09-17T08:09:45Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/8f05d83b2b15168f2db483aa569d559a4d3f3321"
+        },
+        {
+          "sha": "5fb1e422e12a",
+          "message": "app: reject duplicate profile windows before launch",
+          "author": "karamble",
+          "date": "2026-09-17T07:33:02Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/5fb1e422e12af33b96c16dd7c591c910384372be"
+        },
+        {
+          "sha": "ae1d1bf1243a",
+          "message": "session: wait for prior profile owner",
+          "author": "karamble",
+          "date": "2026-09-17T07:27:13Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/ae1d1bf1243a6ceb55709c5666f49f291663e7fa"
+        },
+        {
+          "sha": "5f80852300a7",
+          "message": "ui: connect bridge on startup and quit cleanly",
+          "author": "karamble",
+          "date": "2026-09-17T07:09:52Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/5f80852300a74b2552444ed518102eb1556116c8"
+        },
+        {
+          "sha": "6bdc42819057",
+          "message": "docs: record one-shot wire deployment",
+          "author": "karamble",
+          "date": "2026-09-17T00:48:56Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/6bdc428190575ab58645fbf36f98083c39a5b592"
+        },
+        {
+          "sha": "cf7f0981c43c",
+          "message": "session: adopt durable one-shot gaming wire",
+          "author": "karamble",
+          "date": "2026-09-17T00:41:05Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/cf7f0981c43ce2f98ca54cd6809710c6e920ab4a"
+        },
+        {
+          "sha": "eb7a864a9181",
+          "message": "session: stop periodic BR resync traffic",
+          "author": "karamble",
+          "date": "2026-09-16T22:48:07Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/eb7a864a9181dd49767f0b72f3647bab92e72eb8"
+        },
+        {
+          "sha": "1361e456b137",
+          "message": "lobby: show verified bond progress",
+          "author": "karamble",
+          "date": "2026-09-16T21:59:09Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/1361e456b137cedba8c0b75463a7357040ee49d7"
+        },
+        {
+          "sha": "99dceec0049d",
+          "message": "stakewars: build playable bridge-authority game",
+          "author": "karamble",
+          "date": "2026-09-16T19:11:44Z",
+          "url": "https://github.com/karamble/dcrgaming-stakewars/commit/99dceec0049d42b297db4d2ee93c1a88483482fe"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/brclientd",
+      "count": 21,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "dcfd48fd2579",
+          "message": "runtime: treat gaming frames as ordinary group messages",
+          "author": "karamble",
+          "date": "2026-09-27T13:45:31Z",
+          "url": "https://github.com/karamble/brclientd/commit/dcfd48fd2579e0a3a430dde627f50be1f1250ed0"
+        },
+        {
+          "sha": "d86ccbc6e87b",
+          "message": "runtime: gofmt the mcp client imports",
+          "author": "karamble",
+          "date": "2026-09-27T13:45:31Z",
+          "url": "https://github.com/karamble/brclientd/commit/d86ccbc6e87b9c8509f3418f1fb288427a505597"
+        },
+        {
+          "sha": "6a8fa12c3a3b",
+          "message": "deps: take mcp go-sdk v1.8.0",
+          "author": "karamble",
+          "date": "2026-09-27T12:39:53Z",
+          "url": "https://github.com/karamble/brclientd/commit/6a8fa12c3a3b54c7b93e4ed364bf277bbdf5d3a8"
+        },
+        {
+          "sha": "bb3eecf024ec",
+          "message": "runtime: attach the MCP bridge through brmcp's brclient",
+          "author": "karamble",
+          "date": "2026-09-27T12:26:21Z",
+          "url": "https://github.com/karamble/brclientd/commit/bb3eecf024ec117b1af7c6436283651ac0759ca5"
+        },
+        {
+          "sha": "323111f33761",
+          "message": "deps: take the gaming SDK that leaves prose after a frame header in chat",
+          "author": "karamble",
+          "date": "2026-09-27T08:19:06Z",
+          "url": "https://github.com/karamble/brclientd/commit/323111f33761195737f9aa289fe1ded2e71f04dc"
+        },
+        {
+          "sha": "4f7906f57fa8",
+          "message": "runtime: keep gaming frames with their sender's identity",
+          "author": "karamble",
+          "date": "2026-09-26T09:13:29Z",
+          "url": "https://github.com/karamble/brclientd/commit/4f7906f57fa818bc33b1fdd640bd9caf7da2d41a"
+        },
+        {
+          "sha": "7a26ea096dc3",
+          "message": "runtime: take only a finite positive price from Kraken",
+          "author": "karamble",
+          "date": "2026-09-26T07:37:18Z",
+          "url": "https://github.com/karamble/brclientd/commit/7a26ea096dc33235574244da86f5bb8296ddd309"
+        },
+        {
+          "sha": "cc918db78c77",
+          "message": "runtime: switch exchange rates on and off at runtime",
+          "author": "karamble",
+          "date": "2026-09-25T21:39:50Z",
+          "url": "https://github.com/karamble/brclientd/commit/cc918db78c776df8a66e159dd14c05baef353855"
+        },
+        {
+          "sha": "20b78d1e7ea9",
+          "message": "deps: update grpc to v1.84.0 and golang.org/x/text",
+          "author": "karamble",
+          "date": "2026-09-25T12:25:48Z",
+          "url": "https://github.com/karamble/brclientd/commit/20b78d1e7ea9cd492819141e27ec18557ed2c033"
+        },
+        {
+          "sha": "a804b56f5ed2",
+          "message": "runtime: send every outbound request through the Tor proxy when set",
+          "author": "karamble",
+          "date": "2026-09-25T10:09:19Z",
+          "url": "https://github.com/karamble/brclientd/commit/a804b56f5ed29753e9a3d4883772259d5881ccd1"
+        },
+        {
+          "sha": "f61dbac06812",
+          "message": "runtime: address a contact by its uid, never by a lookalike name",
+          "author": "karamble",
+          "date": "2026-09-25T09:25:21Z",
+          "url": "https://github.com/karamble/brclientd/commit/f61dbac068123c0186078c57cb3813ab13e3eb75"
+        },
+        {
+          "sha": "8cd1643bdc32",
+          "message": "runtime: name both publisher counts the same way",
+          "author": "karamble",
+          "date": "2026-09-18T14:14:35Z",
+          "url": "https://github.com/karamble/brclientd/commit/8cd1643bdc32a06ecb9f4255907c640fb1f11c3d"
+        },
+        {
+          "sha": "5d1d12ddd61a",
+          "message": "runtime: refuse a call join before its keys arrive",
+          "author": "karamble",
+          "date": "2026-09-18T13:49:39Z",
+          "url": "https://github.com/karamble/brclientd/commit/5d1d12ddd61aeea21b2f08f3cf4a577565df723e"
+        },
+        {
+          "sha": "8551007c05ff",
+          "message": "runtime: keep unanswered call invitations listable",
+          "author": "karamble",
+          "date": "2026-09-18T13:25:22Z",
+          "url": "https://github.com/karamble/brclientd/commit/8551007c05ff7e5d71c49388c9be36e33e372c1e"
+        },
+        {
+          "sha": "94037f13e911",
+          "message": "runtime: carry call audio on the random stream",
+          "author": "karamble",
+          "date": "2026-09-18T12:37:25Z",
+          "url": "https://github.com/karamble/brclientd/commit/94037f13e911aa33141ec7a57c5f27d1cc2a0cd0"
+        },
+        {
+          "sha": "1f276d8aaeb7",
+          "message": "runtime: keep gaming frames out of chat",
+          "author": "karamble",
+          "date": "2026-09-17T08:08:45Z",
+          "url": "https://github.com/karamble/brclientd/commit/1f276d8aaeb704857a3b41a92b908b4da82b3637"
+        },
+        {
+          "sha": "6f5e88d36cf2",
+          "message": "runtime: pick up the bridge's refusal logging",
+          "author": "karamble",
+          "date": "2026-09-07T14:25:31Z",
+          "url": "https://github.com/karamble/brclientd/commit/6f5e88d36cf2d2406d4036050b36b0a7b439955a"
+        },
+        {
+          "sha": "abe99a7ae08d",
+          "message": "runtime: return the bridge token only when it is minted",
+          "author": "karamble",
+          "date": "2026-09-07T13:25:07Z",
+          "url": "https://github.com/karamble/brclientd/commit/abe99a7ae08d7aad0f5256ad2ccf0921471cb7a4"
+        },
+        {
+          "sha": "4db5fac6ee00",
+          "message": "runtime: bind the Bison Relay ceilings to upstream",
+          "author": "karamble",
+          "date": "2026-09-07T03:53:24Z",
+          "url": "https://github.com/karamble/brclientd/commit/4db5fac6ee00ac914618d4ca5402f86b0ea3b1b7"
+        },
+        {
+          "sha": "c54f8671abce",
+          "message": "store: keep page and template embeds inside their directory",
+          "author": "karamble",
+          "date": "2026-09-05T12:24:44Z",
+          "url": "https://github.com/karamble/brclientd/commit/c54f8671abcea93f3bf5ddf7eea1ae9e33295978"
+        },
+        {
+          "sha": "3214935aae1d",
+          "message": "store: keep digital downloads inside the store directory",
+          "author": "karamble",
+          "date": "2026-09-03T21:20:14Z",
+          "url": "https://github.com/karamble/brclientd/commit/3214935aae1df0c8bd44c142aee88c9ee1693ea2"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/dcrgaming-42win",
+      "count": 11,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "9297cfdf40ba",
+          "message": "session: show a finished table as done",
+          "author": "karamble",
+          "date": "2026-09-28T13:39:01Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/9297cfdf40ba0381303387fbea7227dfd20f9b88"
+        },
+        {
+          "sha": "e8c3d5dda421",
+          "message": "session: reopen seated tables when the game starts",
+          "author": "karamble",
+          "date": "2026-09-28T11:20:13Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/e8c3d5dda42199a169043ce48f1b6de740a0f986"
+        },
+        {
+          "sha": "db63ba5be4e7",
+          "message": "session: show a table from the moment its invite is accepted",
+          "author": "karamble",
+          "date": "2026-09-28T11:19:56Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/db63ba5be4e7f2ffaec8bd69b260e3d2cf0a56a3"
+        },
+        {
+          "sha": "09cb558f4db7",
+          "message": "render: scale the screens up with the window",
+          "author": "karamble",
+          "date": "2026-09-28T11:19:56Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/09cb558f4db7b89b631828ff2425b55c3ae9faec"
+        },
+        {
+          "sha": "c8ad7b466201",
+          "message": "tablelobby: take amounts and the supply ceiling from dcrutil",
+          "author": "karamble",
+          "date": "2026-09-28T10:47:07Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/c8ad7b4662013c5d5c392fd49e252becae7d5dc0"
+        },
+        {
+          "sha": "661cdde754cd",
+          "message": "tests: settle payouts with dcrwallet's relay fee rules",
+          "author": "karamble",
+          "date": "2026-09-26T10:17:20Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/661cdde754cd825d5db047c3162161e7e72d170a"
+        },
+        {
+          "sha": "e7cca6478122",
+          "message": "session: state the rules once per table",
+          "author": "karamble",
+          "date": "2026-09-26T10:00:05Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/e7cca64781226090eeb46383fdd4f914756a2c2f"
+        },
+        {
+          "sha": "83a4c620e08b",
+          "message": "Polish FOUR2WIN UI and artwork; rename project to dcrgaming-42win",
+          "author": "karamble",
+          "date": "2026-09-23T09:01:55Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/83a4c620e08b39113b330cce1d484095f3d6b2b6"
+        },
+        {
+          "sha": "a026084b9ab4",
+          "message": "simnet: wait for the payout by its transaction id",
+          "author": "karamble",
+          "date": "2026-09-19T08:31:23Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/a026084b9ab44a57d2b7cf6d7fc6a9dfd6eceb10"
+        },
+        {
+          "sha": "c2147deebab9",
+          "message": "session: a stake that cannot be checked is not a stake that is gone",
+          "author": "karamble",
+          "date": "2026-09-19T07:38:24Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/c2147deebab9b6a77041fd1dac16491ae26ccc93"
+        },
+        {
+          "sha": "e1b565b805c1",
+          "message": "dcr4inarow: a four-in-a-row table played for Decred",
+          "author": "karamble",
+          "date": "2026-09-18T21:37:55Z",
+          "url": "https://github.com/karamble/dcrgaming-42win/commit/e1b565b805c1d1c8b9f849a234d6b3cc60b43ca6"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/brmcp",
+      "count": 10,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "4209af2b4d02",
+          "message": "go.mod: take mcp go-sdk v1.8.0",
+          "author": "karamble",
+          "date": "2026-09-27T12:40:03Z",
+          "url": "https://github.com/karamble/brmcp/commit/4209af2b4d02412fb2c2fd7e73c53dabe07ff4e4"
+        },
+        {
+          "sha": "39408b612b67",
+          "message": "directory: flip a signature bit so the tamper test always tampers",
+          "author": "karamble",
+          "date": "2026-09-27T12:40:03Z",
+          "url": "https://github.com/karamble/brmcp/commit/39408b612b6727b02a17be6d5f040a2629b9960d"
+        },
+        {
+          "sha": "98e5c37a0d7d",
+          "message": "docs: host the bridge through brclient and botkit",
+          "author": "karamble",
+          "date": "2026-09-27T12:24:47Z",
+          "url": "https://github.com/karamble/brmcp/commit/98e5c37a0d7d4fb6a2b1ae7f8cc36256d70e1cd4"
+        },
+        {
+          "sha": "0353b00e95c5",
+          "message": "go.mod: require go 1.25",
+          "author": "karamble",
+          "date": "2026-09-27T12:24:47Z",
+          "url": "https://github.com/karamble/brmcp/commit/0353b00e95c5dfa7c005c31edd8db85167e580e1"
+        },
+        {
+          "sha": "14844488d679",
+          "message": "all: log through decred/slog",
+          "author": "karamble",
+          "date": "2026-09-27T12:24:08Z",
+          "url": "https://github.com/karamble/brmcp/commit/14844488d6796e630103bb49adb9ecf7e13cafda"
+        },
+        {
+          "sha": "96601be28429",
+          "message": "brclient, botkit: attach the bridge to an embedded client or a clientrpc bot",
+          "author": "karamble",
+          "date": "2026-09-27T12:23:35Z",
+          "url": "https://github.com/karamble/brmcp/commit/96601be2842912eb83e72f6625ed99d3f674d93f"
+        },
+        {
+          "sha": "5d6598730b7e",
+          "message": "bridge: pay by bison relay tip through one shared tip payer",
+          "author": "karamble",
+          "date": "2026-09-27T12:22:59Z",
+          "url": "https://github.com/karamble/brmcp/commit/5d6598730b7e5d40e7097489405ad5682b87bb55"
+        },
+        {
+          "sha": "0597b66c3c20",
+          "message": "bridge: record refused payments in the spend log",
+          "author": "karamble",
+          "date": "2026-09-07T14:25:02Z",
+          "url": "https://github.com/karamble/brmcp/commit/0597b66c3c20a26ddfd8d8509db1a4ed3f4047ef"
+        },
+        {
+          "sha": "78fea1d8cec0",
+          "message": "bridge: keep only the hash of the bearer token",
+          "author": "karamble",
+          "date": "2026-09-07T13:17:33Z",
+          "url": "https://github.com/karamble/brmcp/commit/78fea1d8cec07320bb4df05a8fbd61a243340bae"
+        },
+        {
+          "sha": "74c4aa992a5f",
+          "message": "ci: run vet and the race suite on every push",
+          "author": "karamble",
+          "date": "2026-09-07T13:17:33Z",
+          "url": "https://github.com/karamble/brmcp/commit/74c4aa992a5f8774fb1b7b1fcf26598ab032a345"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/dcrgaming-orbitgolf",
+      "count": 10,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "dd0ab90c6a3b",
+          "message": "client: show a finished bridge match's result",
+          "author": "karamble",
+          "date": "2026-09-28T13:32:43Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/dd0ab90c6a3bdc3ce52f7ff1b66c4ee58e57e7e6"
+        },
+        {
+          "sha": "9fccffd360fb",
+          "message": "session: pay out a finished match by itself and show it done",
+          "author": "karamble",
+          "date": "2026-09-28T13:26:02Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/9fccffd360fba5aa3385df374e8f67392cad8675"
+        },
+        {
+          "sha": "4e2f462a2d3c",
+          "message": "client: follow a table from its invite and connect on mainnet",
+          "author": "karamble",
+          "date": "2026-09-28T12:02:41Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/4e2f462a2d3c2436a3a7abf45985e6c6b7a2a78a"
+        },
+        {
+          "sha": "f6a908e54115",
+          "message": "tablelobby: take amounts and the supply ceiling from dcrutil",
+          "author": "karamble",
+          "date": "2026-09-28T12:02:23Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/f6a908e541158fcdc971baa56517c6a8ca2c833c"
+        },
+        {
+          "sha": "7332a47db327",
+          "message": "ci: build against the current SDK and its pinned versions",
+          "author": "karamble",
+          "date": "2026-09-26T10:22:32Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/7332a47db32715e59c9c87396e162422e7e6884b"
+        },
+        {
+          "sha": "4c41f4d1e239",
+          "message": "tests: settle payouts with dcrwallet's relay fee rules",
+          "author": "karamble",
+          "date": "2026-09-26T10:17:23Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/4c41f4d1e23926beda5724cc4453fddb2c013086"
+        },
+        {
+          "sha": "03fde2d04065",
+          "message": "client: add a nine-hole scorecard, cup finishes and a practice ghost",
+          "author": "karamble",
+          "date": "2026-09-26T10:02:39Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/03fde2d0406557b5753d06993d83229f78a11901"
+        },
+        {
+          "sha": "2269439cc2c7",
+          "message": "session: state the rules once per table",
+          "author": "karamble",
+          "date": "2026-09-26T10:00:08Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/2269439cc2c76a73f09dc512c5025796774cdfdf"
+        },
+        {
+          "sha": "248838169532",
+          "message": "Extend courses with elevation, timed obstacles and ball-follow camera",
+          "author": "karamble",
+          "date": "2026-09-23T11:07:36Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/2488381695320b57636e3ef6c1e996bc53ccb473"
+        },
+        {
+          "sha": "2cba53e66e3f",
+          "message": "Add ORBIT GOLF prototype with deterministic simulation and bridge integration",
+          "author": "karamble",
+          "date": "2026-09-23T09:01:55Z",
+          "url": "https://github.com/karamble/dcrgaming-orbitgolf/commit/2cba53e66e3f9f7e3c665e8ce44040294d8ee955"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr-ts",
+      "count": 8,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "c32bafdc58fb",
+          "message": "Move the actions that still ran on Node 20 to majors that run on Node 24",
+          "author": "jzbz",
+          "date": "2026-09-20T06:36:22Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/c32bafdc58fb1ad401cd1527463f7d3dddbeea1d"
+        },
+        {
+          "sha": "9e3ed29e4280",
+          "message": "Release 0.3.0",
+          "author": "jzbz",
+          "date": "2026-09-08T17:47:35Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/9e3ed29e4280c13df2129af86d36022ca386baaa"
+        },
+        {
+          "sha": "3b0240fc4034",
+          "message": "Fix four regressions the guards introduced, found against published 0.2.1",
+          "author": "jzbz",
+          "date": "2026-09-08T17:46:11Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/3b0240fc40349f8ce6a2aa504ca08007759f7b2f"
+        },
+        {
+          "sha": "b4631eca2d43",
+          "message": "Judge an audit failure by its status, not by npm's catch-all message",
+          "author": "jzbz",
+          "date": "2026-09-04T06:48:58Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/b4631eca2d43ec84a7d7d7bbb040d930c4634c05"
+        },
+        {
+          "sha": "f16f2f27dcc6",
+          "message": "Tell an npm advisory apart from an unreachable audit endpoint",
+          "author": "jzbz",
+          "date": "2026-09-04T06:35:07Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/f16f2f27dcc6c764d5ce948dbf21768b01e485b5"
+        },
+        {
+          "sha": "eeace9ec8826",
+          "message": "Report a repeated signing index, and pin the one non-canonical address",
+          "author": "jzbz",
+          "date": "2026-09-04T06:10:41Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/eeace9ec88262966644f772cde174a2726a4cb58"
+        },
+        {
+          "sha": "60f7c8cc3d96",
+          "message": "Match a network by its prefixes, not by object identity",
+          "author": "jzbz",
+          "date": "2026-09-04T05:37:51Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/60f7c8cc3d96ab6ef6c15140ba7528f95a8df7a6"
+        },
+        {
+          "sha": "63fb0a7779a9",
+          "message": "Guard the boundaries where a wrong shape was answered rather than refused",
+          "author": "jzbz",
+          "date": "2026-09-04T05:19:37Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/63fb0a7779a9fd31eeba5ab30a312a09be6b76ae"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr.pw",
+      "count": 5,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "edabc42f9205",
+          "message": "Restore .nojekyll",
+          "author": "jzbz",
+          "date": "2026-09-23T10:16:09Z",
+          "url": "https://github.com/jzbz/dcr.pw/commit/edabc42f92053e25fba74ad10f248902f4926e31"
+        },
+        {
+          "sha": "43c97cfb0a00",
+          "message": "Remove the header GitHub link and .nojekyll",
+          "author": "jzbz",
+          "date": "2026-09-23T10:07:32Z",
+          "url": "https://github.com/jzbz/dcr.pw/commit/43c97cfb0a003427d081ae20732227824138d285"
+        },
+        {
+          "sha": "97358cb5d3a3",
+          "message": "Move stylesheet, scripts and images under assets/",
+          "author": "jzbz",
+          "date": "2026-09-23T06:21:40Z",
+          "url": "https://github.com/jzbz/dcr.pw/commit/97358cb5d3a3f7a71125d8f6484a6692f84e5260"
+        },
+        {
+          "sha": "ece92b6ebf47",
+          "message": "Self-host fonts, drop the old compose file, switch explorer link",
+          "author": "jzbz",
+          "date": "2026-09-23T06:19:02Z",
+          "url": "https://github.com/jzbz/dcr.pw/commit/ece92b6ebf478c429109a5329bbe0cc1be2424bc"
+        },
+        {
+          "sha": "a69e2b1d9efd",
+          "message": "Redesign header after Decred Pulse and fix audit findings",
+          "author": "jzbz",
+          "date": "2026-09-23T06:15:02Z",
+          "url": "https://github.com/jzbz/dcr.pw/commit/a69e2b1d9efd16494dcddec8cf15f67bf984d59d"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr-rs",
+      "count": 5,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "b01dcc23d61c",
+          "message": "Release 0.6.2, the first on crates.io",
+          "author": "jzbz",
+          "date": "2026-09-23T03:23:50Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/b01dcc23d61c3c5da0eaf05f251e275a0c2985c2"
+        },
+        {
+          "sha": "88fcc90deaf7",
+          "message": "Move checkout to the major that runs on Node 24",
+          "author": "jzbz",
+          "date": "2026-09-20T06:36:29Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/88fcc90deaf7a9aa16a42b29e3d8837e8e279b0d"
+        },
+        {
+          "sha": "171b06b58ba4",
+          "message": "Release 0.6.1",
+          "author": "jzbz",
+          "date": "2026-09-09T05:23:13Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/171b06b58ba40163678299fff94566602eb4d358"
+        },
+        {
+          "sha": "d2890b9a5228",
+          "message": "Wipe the decoded key slot in ExtPubKey::from_base58",
+          "author": "jzbz",
+          "date": "2026-09-04T04:40:21Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/d2890b9a522818a1252e31e20c6ec7b5a3c97c9b"
+        },
+        {
+          "sha": "f6637c1f76c5",
+          "message": "Wipe HMAC intermediates on every derivation exit",
+          "author": "jzbz",
+          "date": "2026-09-04T04:24:36Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/f6637c1f76c5068e349fe5aca319c918a92adfcf"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/karambles-umbrel",
+      "count": 3,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "0b50f4ec483b",
+          "message": "dcrpulse: rewrite the app description",
+          "author": "karamble",
+          "date": "2026-09-07T20:42:51Z",
+          "url": "https://github.com/karamble/karambles-umbrel/commit/0b50f4ec483b9c9beacabdcb11605304f8852e58"
+        },
+        {
+          "sha": "77a784eec349",
+          "message": "ci: lint the store against the official app store rules",
+          "author": "karamble",
+          "date": "2026-09-07T20:21:34Z",
+          "url": "https://github.com/karamble/karambles-umbrel/commit/77a784eec349f40c24d0c22a0a8ae980596c7400"
+        },
+        {
+          "sha": "4ae386df10f6",
+          "message": "dcrpulse: update to 2.0.0-rc9 (agent ports, data layout, backups)",
+          "author": "karamble",
+          "date": "2026-09-07T20:03:10Z",
+          "url": "https://github.com/karamble/karambles-umbrel/commit/4ae386df10f64c10ae9291f464afc7dec1d2afe5"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/paper.dcr.pw",
+      "count": 2,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "5e68713007f1",
+          "message": "Remove three no-ops, and make the wordlist invariant a test",
+          "author": "jzbz",
+          "date": "2026-09-10T19:27:13Z",
+          "url": "https://github.com/jzbz/paper.dcr.pw/commit/5e68713007f1c42e7f7d2028b9918afa1fc06b37"
+        },
+        {
+          "sha": "5d7c694ebf43",
+          "message": "Rebuild against dcr-ts 0.3.0",
+          "author": "jzbz",
+          "date": "2026-09-10T19:14:56Z",
+          "url": "https://github.com/jzbz/paper.dcr.pw/commit/5d7c694ebf4390a518b12bf43fe279815bc26a5d"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/braibot",
+      "count": 2,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "420183813215",
+          "message": "deps: take mcp go-sdk v1.8.0",
+          "author": "karamble",
+          "date": "2026-09-27T12:39:53Z",
+          "url": "https://github.com/karamble/braibot/commit/42018381321517e4f847831b0c714715153f0a9b"
+        },
+        {
+          "sha": "354c6bdc10ac",
+          "message": "mcp: pay and send through brmcp's botkit",
+          "author": "karamble",
+          "date": "2026-09-27T12:26:21Z",
+          "url": "https://github.com/karamble/braibot/commit/354c6bdc10acb927d59383f6168d0365a98bb3ff"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/dcr402",
+      "count": 1,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "5739b6650f1b",
+          "message": "deps: take mcp go-sdk v1.8.0",
+          "author": "karamble",
+          "date": "2026-09-27T12:42:33Z",
+          "url": "https://github.com/karamble/dcr402/commit/5739b6650f1bc198dbc5de7e5ea41acaf5220b46"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/brulse",
+      "count": 1,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "01dbc8476034",
+          "message": "feat: bind invite responses to bot and group identities",
+          "author": "karamble",
+          "date": "2026-09-24T19:58:40Z",
+          "url": "https://github.com/karamble/brulse/commit/01dbc84760343325927286f0f89cc9543cdadbb1"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "repo": "jzbz/dcr-rs",
+      "tag": "v0.6.2",
+      "name": "dcr-rs 0.6.2",
+      "prerelease": false,
+      "publishedAt": "2026-09-23T03:34:58Z",
+      "body": "The first release published to crates.io: [dcr-rs 0.6.2](https://crates.io/crates/dcr-rs/0.6.2). No API or behaviour change from 0.6.1; see [CHANGELOG.md](https://github.com/jzbz/dcr-rs/blob/v0.6.2/CHANGELOG.md).\n\n```toml\n[dependencies]\ndcr-rs = \"0.6\"\n```\n\n## Verifying the published crate\n\n`SHA256SUMS` covers the `.crate` that crates.io serves, and is signed with PGP key `252B 901C 8885 3CF9 F939  2559 2497 38C8 641C 3359`.\n\n```sh\ngpg --verify SHA256SUMS.asc SHA256SUMS\ncurl -sLO https://static.crates.io/crates/dcr-rs/dcr-rs-0.6.2.crate\nsha256sum -c SHA256SUMS\n```\n\nThe `.crate` records the commit it was packaged from (`b01dcc2`, this tag) in `.cargo_vcs_info.json`, and `cargo package --locked` at this tag with cargo 1.98.1 reproduces it byte for byte. Other cargo versions may differ in tar metadata while packaging identical file contents.\n\nThis library has **not** been independently audited. See [SECURITY.md](https://github.com/jzbz/dcr-rs/blob/v0.6.2/SECURITY.md).",
+      "url": "https://github.com/jzbz/dcr-rs/releases/tag/v0.6.2"
+    }
+  ],
+  "newRepos": [
+    {
+      "name": "karamble/demarchy",
+      "description": "Decred staking, node, Lightning and Bison Relay status in the Omarchy bar, read from dcrpulse over MCP",
+      "createdAt": "2026-09-05T04:10:47Z",
+      "url": "https://github.com/karamble/demarchy"
+    },
+    {
+      "name": "karamble/dcrgaming-stakewars",
+      "description": "StakeWars: trustless P2P artillery gaming for Decred",
+      "createdAt": "2026-09-16T19:11:23Z",
+      "url": "https://github.com/karamble/dcrgaming-stakewars"
+    },
+    {
+      "name": "karamble/dcrgaming-orbitgolf",
+      "description": "ORBIT GOLF — orbital mini-golf over the dcrgaming bridge",
+      "createdAt": "2026-09-23T08:39:06Z",
+      "url": "https://github.com/karamble/dcrgaming-orbitgolf"
+    },
+    {
+      "name": "karamble/dcrgaming-42win",
+      "description": "dcr4inarow: two-seat four-in-a-row played for Decred stakes",
+      "createdAt": "2026-09-18T21:38:32Z",
+      "url": "https://github.com/karamble/dcrgaming-42win"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "karamble",
+      "pullRequests": 0,
+      "commits": 183
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 1,
+      "commits": 60
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "matthawkins90",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "NotAFlightRisk",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "fedikan",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "yzxcj797",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

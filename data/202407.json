@@ -1,0 +1,1036 @@
+{
+  "month": "2024-07",
+  "from": "2024-07-01",
+  "to": "2024-07-31",
+  "harvestedAt": "2026-12-26T03:12:32Z",
+  "chain": {
+    "heightStart": 883034,
+    "heightEnd": 891999,
+    "blocks": 8966,
+    "transactions": 158699,
+    "ticketsBought": 44212,
+    "votes": 44496,
+    "revocations": 637,
+    "issuedDcr": 66341.89,
+    "supplyEndDcr": 16290355.23843708,
+    "feesDcr": 79.08,
+    "ticketPriceStartDcr": 239.74777842,
+    "ticketPriceEndDcr": 238.64372014,
+    "ticketPriceMinDcr": 238.64372014,
+    "ticketPriceMaxDcr": 253.25722368,
+    "ticketPoolStart": 41012,
+    "ticketPoolEnd": 40876,
+    "difficultyChangePct": 21.4
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 891648,
+      "date": "2024-07-30",
+      "amountDcr": 4017.3,
+      "txid": "8634a20b06d3d1f0b171a992c541b3a844b6b73e20fd0c2f3cef3aab5c4fe8d5",
+      "url": "https://data.dcr.pw/tx/8634a20b06d3d1f0b171a992c541b3a844b6b73e20fd0c2f3cef3aab5c4fe8d5"
+    },
+    {
+      "kind": "TSpend",
+      "height": 883872,
+      "date": "2024-07-03",
+      "amountDcr": 5841.3,
+      "txid": "ec75a48e1c7bfe2892e29c5725f10ce473fcd9a41c9989a2d2e2402e1b1a92ee",
+      "url": "https://data.dcr.pw/tx/ec75a48e1c7bfe2892e29c5725f10ce473fcd9a41c9989a2d2e2402e1b1a92ee"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "845522774e760d27",
+      "name": "Cypherpunk Times 2024-2025",
+      "author": "jp.santanna",
+      "domain": "marketing",
+      "amountUsd": 30000,
+      "event": "published",
+      "date": "2024-07-16",
+      "url": "https://proposals.decred.org/record/845522774e760d27",
+      "summary": "## What\nThis proposal seeks funding to continue the work of Cypherpunk Times content hub. This proposal will continue the focus on turning CT into a hub for multiple crypto projects and networks, treasury paid content must be about Decred or Decred-related.\n\n## Why\nThe CypherPunkTimes website has been up and running for over two years now. We understand that building a community takes time, but we're on the brink of achieving just that. Our community is growing steadily. In the last three months, since adopting a more aggressive strategy on our X (Twitter) account, we've gained over 130 followers. Our goal is to reach 400 followers by the end of August and 1,000 followers by the end of this new proposal.\nCypherpunk Times has become an important bridge between Decred and other projects like Firo, Digibyte, Dash, and Zcash. We recognize that engaging with these communities is an excellent way to promote Decred among market participants. Over time, we've built strong relationships with members from these communities and independent crypto investors.\n\nWe're confident that Cypherpunk Times will continue to be a hub for Cypherpunk culture, featuring articles and promoting the work being ..."
+    },
+    {
+      "token": "845522774e760d27",
+      "name": "Cypherpunk Times 2024-2025",
+      "author": "jp.santanna",
+      "domain": "marketing",
+      "amountUsd": 30000,
+      "event": "vote started",
+      "date": "2024-07-16",
+      "url": "https://proposals.decred.org/record/845522774e760d27",
+      "summary": "## What\nThis proposal seeks funding to continue the work of Cypherpunk Times content hub. This proposal will continue the focus on turning CT into a hub for multiple crypto projects and networks, treasury paid content must be about Decred or Decred-related.\n\n## Why\nThe CypherPunkTimes website has been up and running for over two years now. We understand that building a community takes time, but we're on the brink of achieving just that. Our community is growing steadily. In the last three months, since adopting a more aggressive strategy on our X (Twitter) account, we've gained over 130 followers. Our goal is to reach 400 followers by the end of August and 1,000 followers by the end of this new proposal.\nCypherpunk Times has become an important bridge between Decred and other projects like Firo, Digibyte, Dash, and Zcash. We recognize that engaging with these communities is an excellent way to promote Decred among market participants. Over time, we've built strong relationships with members from these communities and independent crypto investors.\n\nWe're confident that Cypherpunk Times will continue to be a hub for Cypherpunk culture, featuring articles and promoting the work being ..."
+    },
+    {
+      "token": "845522774e760d27",
+      "name": "Cypherpunk Times 2024-2025",
+      "author": "jp.santanna",
+      "domain": "marketing",
+      "amountUsd": 30000,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 2817,
+      "no": 6088,
+      "approvalPct": 31.6,
+      "turnoutPct": 21.9,
+      "quorumMet": true,
+      "date": "2024-07-24",
+      "url": "https://proposals.decred.org/record/845522774e760d27",
+      "summary": "## What\nThis proposal seeks funding to continue the work of Cypherpunk Times content hub. This proposal will continue the focus on turning CT into a hub for multiple crypto projects and networks, treasury paid content must be about Decred or Decred-related.\n\n## Why\nThe CypherPunkTimes website has been up and running for over two years now. We understand that building a community takes time, but we're on the brink of achieving just that. Our community is growing steadily. In the last three months, since adopting a more aggressive strategy on our X (Twitter) account, we've gained over 130 followers. Our goal is to reach 400 followers by the end of August and 1,000 followers by the end of this new proposal.\nCypherpunk Times has become an important bridge between Decred and other projects like Firo, Digibyte, Dash, and Zcash. We recognize that engaging with these communities is an excellent way to promote Decred among market participants. Over time, we've built strong relationships with members from these communities and independent crypto investors.\n\nWe're confident that Cypherpunk Times will continue to be a hub for Cypherpunk culture, featuring articles and promoting the work being ..."
+    },
+    {
+      "token": "5895e7004861c450",
+      "name": "Decred Gaming: Integrating Pong & RPS with Bison Relay Betting",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 13500,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 15813,
+      "no": 1022,
+      "approvalPct": 93.9,
+      "turnoutPct": 41.2,
+      "quorumMet": true,
+      "date": "2024-07-04",
+      "url": "https://proposals.decred.org/record/5895e7004861c450",
+      "summary": "## Introduction\n\nThis proposal aims to develop Decred-integrated games, starting with Pong and Rock-Paper-Scissors, featuring decentralized betting through Bison Relay. By leveraging Bison Relay's decentralized communication and secure payment handling, I will create a decentralized and non-custodial betting system, offering a novel gaming experience.\n\n## Who\n\n  - Victor Duarte (@vctt) - Decred contributor since 2017.\n\n## Why\n\nThe gaming industry is forecasted to reach US\\$455.30bn in 2024, and the online gambling market is projected to reach US$100.90bn this year. Cryptocurrencies are becoming an integral part of both industries through web3 projects. We can do better!\n\nBison Relay is a remarkable piece of technology with out-of-the-box payment and decentralized communication capabilities. We already have bots that can tip people, and paying tips to others can be done with two clicks. So, why not build a system where people can play games and gamble in a true P2P manner? This way, we can dip our toes in 2 billion-dollar industries while keeping Decred’s cypherpunk philosophy. I believe that success with these first two games will pave the way for more complex and engaging games in..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 590,
+      "title": "switch default mainnet port to 443",
+      "author": "dajohi",
+      "mergedAt": "2024-07-01T18:19:50Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/590"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 591,
+      "title": "brclient: update xsync dep",
+      "author": "dajohi",
+      "mergedAt": "2024-07-01T18:38:07Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/591"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 592,
+      "title": "build: bump deps",
+      "author": "dajohi",
+      "mergedAt": "2024-07-09T17:13:49Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/592"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 585,
+      "title": "add qr invites",
+      "author": "miki-totefu",
+      "mergedAt": "2024-07-15T12:02:47Z",
+      "body": "fix #364",
+      "url": "https://github.com/companyzero/bisonrelay/pull/585"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 586,
+      "title": "bruig: add quit app button to fatal error screen",
+      "author": "miki-totefu",
+      "mergedAt": "2024-07-15T12:02:55Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/586"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 588,
+      "title": "client: fix buggy autounsub from older clients",
+      "author": "miki-totefu",
+      "mergedAt": "2024-07-15T12:03:09Z",
+      "body": "@dhill",
+      "url": "https://github.com/companyzero/bisonrelay/pull/588"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 595,
+      "title": "bruig: Add tooltips to avatars",
+      "author": "alexlyp",
+      "mergedAt": "2024-07-15T15:08:40Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/595"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 596,
+      "title": "clients: improve key error onboarding ux",
+      "author": "miki-totefu",
+      "mergedAt": "2024-07-17T12:14:58Z",
+      "body": "show error when key not paid\n\nshow error when key already fetched",
+      "url": "https://github.com/companyzero/bisonrelay/pull/596"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 602,
+      "title": "bruig: fix avatar issues",
+      "author": "miki-totefu",
+      "mergedAt": "2024-07-17T15:33:17Z",
+      "body": "fix #593\nfix #594\nfix #598",
+      "url": "https://github.com/companyzero/bisonrelay/pull/602"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 604,
+      "title": "bruig: fix post issues",
+      "author": "miki-totefu",
+      "mergedAt": "2024-07-17T16:13:21Z",
+      "body": "fix #579\nfix #599\nfix #600",
+      "url": "https://github.com/companyzero/bisonrelay/pull/604"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 603,
+      "title": "brclient: add form field regexp",
+      "author": "alexlyp",
+      "mergedAt": "2024-07-18T15:33:34Z",
+      "body": "`txtinput` fields for pages that are given `regexp` and `regexpstr` arguments are now checked for correctness.  If any errors are shown then the submit button is now disabled until all errs are fixed.",
+      "url": "https://github.com/companyzero/bisonrelay/pull/603"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 609,
+      "title": "multiple gc fixes",
+      "author": "miki-totefu",
+      "mergedAt": "2024-07-18T15:48:26Z",
+      "body": "add list of gc invites to brclient and bruig\n\nlog some gc events to gc message history\n\nfix some bruig gc bugs",
+      "url": "https://github.com/companyzero/bisonrelay/pull/609"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 610,
+      "title": "add cancel download actions",
+      "author": "miki-totefu",
+      "mergedAt": "2024-07-22T18:30:34Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/610"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 611,
+      "title": "clients: add subscribe to all posts command",
+      "author": "miki-totefu",
+      "mergedAt": "2024-07-29T12:23:02Z",
+      "body": "fix #589",
+      "url": "https://github.com/companyzero/bisonrelay/pull/611"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 613,
+      "title": "bruig: First pass for validated Page forms",
+      "author": "alexlyp",
+      "mergedAt": "2024-07-29T12:26:45Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/613"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 558,
+      "title": "add the changes from v1.1.4 into the master branch",
+      "author": "dreacot",
+      "mergedAt": "2024-07-01T10:27:04Z",
+      "body": "This PR adds the changes from v1.1.4 into the master branch",
+      "url": "https://github.com/crypto-power/cryptopower/pull/558"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 419,
+      "title": "Implement `btc.Wallet` instead of `btc.BTCWallet`",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-07-01T10:35:24Z",
+      "body": "This PR implements the methods required by `dexbtc.CustomWallet` in https://github.com/ukane-philemon/dcrdex/tree/btc-node.\n\nThe new implementation gives Cryptopower btc and ltc wallets the flexibility of performing required wallet activities and avoiding potential issues that may arise with the use of `dexbtc.spvWallet` for external custom wallets.\n\nWhile `dexbtc.spvWallet` seems to be a perfect wrapper for external wallets, allowing external wallets to implement `dexbtc.Wallet` is more straightforward, less problematic and conforms to the existing pattern (See: `dexdcr.Wallet` implementation...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/419"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 544,
+      "title": "Upgrade dependencies to dcrd v2.0.2",
+      "author": "dmigwi",
+      "mergedAt": "2024-07-06T07:25:33Z",
+      "body": "closes #560 \n\n<strong>NOTE TO TESTERS: Testing this PR, upgrades your database which can no longer be downgraded.</strong>\n\nThis PR upgrades to `decred.org/dcrwallet/v4` that depends on `github.com/decred/dcrd v2.0.2`\n\nMore changes introduced as a result of the dependencies upgrade.:\n- Replace the client-server with peer-to-peer coin shuffle mixing\n- Replaces the deprecated AgendaChoice struct with the map[string]string]\n- Reuse the upstream VSPTicket methods introduced\n- Remove AddressReuse from wallet config\n- Upgrades the golang version to go 1.20 - (This was to fix some CI error documented...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/544"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 402,
+      "title": "Bump gioui version",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-07-06T09:21:17Z",
+      "body": "closes https://github.com/crypto-power/cryptopower/issues/173\n\nThis PR bumps the gioui version to version 0.7 and adds fixes for notable breaking changes.\n\n- Buttons now accept a `gtx layout.Context`: To pass `gtx` to action that need them, I have refactored and add gtx to `pg.HandleUserInteractions(gtx C)` and move `modal.Handle` (modals action handler)  to their `.Layout(gtx)` method. This conforms to the existing pattern we already follow in the codebase. \n\n- Most of the events and UI components in v0.7 have changed, the way events are handled has also changed\n\n - This is not an exhaustive ...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/402"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 564,
+      "title": "fetch exchange rate api should pick a working default",
+      "author": "vibros68",
+      "mergedAt": "2024-07-12T06:37:54Z",
+      "body": "Closes #551 \n\n* Fetch exchange rate option just fetchs the choosen exchange by user and up to 3 times for fetching rate. If all times is failed. So `none` option is choosen\n* This mr add change by fetch all other available exchange which is supported\n* This mr also remove support for bittrex since bittrex is no longer serving",
+      "url": "https://github.com/crypto-power/cryptopower/pull/564"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 568,
+      "title": "Multi: Update implementation of dex dcr `Wallet` interface",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-07-15T08:13:03Z",
+      "body": "This PR updates the \"replace\" dex package to use changes in https://github.com/decred/dcrdex/pull/2855 cuz it is more up to date and fixes a concurrent map write bug that came up during testing https://github.com/crypto-power/cryptopower/commit/a6c71536e204369e6c465e3508fa10ef7f29cc34. \n\n```\n\n2024-07-09 14:45:37.928 [INF] LTC: Current sync progress update is on block 2498000, target sync block is 3344058\n2024-07-09 14:45:38.788 [INF] BTC: Current sync progress update is on block 2837000, target sync block is 2867061\n2024-07-09 14:45:40.026 [INF] LTC: Processed 578 blocks in the last 10.03s (he...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/568"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 562,
+      "title": "replace select asset type dialog by dropdown, move select language to top right",
+      "author": "bugjt",
+      "mergedAt": "2024-07-17T22:04:27Z",
+      "body": "closes: #552 \nFix: \n- refactor dropdown component, change layout using op.defer\n- change wallet/account modalSelector in send/receive page to dropdown\n- change the back button arrow to the same style\n- move the language dropdown to the top right of the setup page\n- change the select asset dialog to dropdown on the setup page\n- Fix layout of some dropdown\n<img width=\"799\" alt=\"Screenshot 2024-07-02 at 04 45 10\" src=\"https://github.com/crypto-power/cryptopower/assets/89973752/9c5ad3ae-602c-4557-9a5b-728338f928b3\">\n<img width=\"453\" alt=\"Screenshot 2024-07-02 at 04 45 33\" src=\"https://github.com/c...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/562"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 569,
+      "title": "Update total balance, mixer and list wallet layout",
+      "author": "JustinBeBoy",
+      "mergedAt": "2024-07-18T06:58:36Z",
+      "body": "Close #547\nClose #555 \nClose #566\n\nThis PR:\n- Update total balance in home page when the wallets have new transaction\n- Don't allow user change mixer accounts when mixer is running\n- Update layout on list wallet page to fix can't scroll down\n- Clean some code",
+      "url": "https://github.com/crypto-power/cryptopower/pull/569"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 574,
+      "title": "fix unable focus on the destination address on the send page/modal",
+      "author": "bugjt",
+      "mergedAt": "2024-07-19T13:48:01Z",
+      "body": "This PR fixed unable focus on the destination address on the send page/modal\n![image](https://github.com/user-attachments/assets/c5a2a1bb-71f2-4f59-814c-c7a5b4f3a97e)",
+      "url": "https://github.com/crypto-power/cryptopower/pull/574"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 563,
+      "title": "Fix Inaccurate Sync Progress Report Tracking",
+      "author": "dmigwi",
+      "mergedAt": "2024-07-23T09:32:47Z",
+      "body": "Closes https://github.com/crypto-power/cryptopower/issues/472 #538 \n\nThis PR introduces the following changes:\n- `IsSyncShuttingDown()` is moved to the shared wallet implementation. It helps in tracking the time when sync shutdown process is in progress.\n- Two asset exported methods are introduced. `EnableSyncShuttingDown()` starts the sync shutdown tracking and `EndSyncShuttingDown()` ends the tracking.\n- Prompts the shutdown protocol to wait until all the `cancelFuncs` functions are all run.\n- Moves all the time formatting functionality with `ui/page` to `ui/utils/time_utils.go`.  Uses alias...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/563"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 585,
+      "title": "Update BTC dependencies",
+      "author": "dmigwi",
+      "mergedAt": "2024-07-23T10:00:36Z",
+      "body": "This updates the BTC dependencies supported by btcwallet.\n\nSo btcwallet doesn't have a tagged version that utilizes the new neutrino(v0.16.0). I have used the current btcwallet [master branch](https://github.com/btcsuite/btcwallet/commit/db3a4a2543bdc7ebc1e992b2f7fd01e4abd257a3) that imports the neutrino v0.16.0 and there seems to be an improvement on how rogue peers are punished as shown on the picture below.\n<img width=\"600\" alt=\"Screenshot 2024-07-22 at 16 20 09\" src=\"https://github.com/user-attachments/assets/fbb6befe-267c-444a-963e-34e36a8683a9\">\n\n```\nQuery(637) from peer 202.8.10.137:183...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/585"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 584,
+      "title": "Update welcome page",
+      "author": "bugjt",
+      "mergedAt": "2024-07-23T10:10:40Z",
+      "body": "Resolves: \nClosed: #553 \nClosed: #554 \n\nThis PR following changes:\n- Add back button at the top left of welcome page to go back to the previous step\n- Add cryptopower logo to the content of welcome page\n- Fix dropdown background not changed on dark theme\n- Add skip button for onboarding screen\n\n<img width=\"801\" alt=\"image\" src=\"https://github.com/user-attachments/assets/7b8729da-be6d-4267-9a91-de26ced17840\">\n<img width=\"799\" alt=\"image\" src=\"https://github.com/user-attachments/assets/63e925d4-7a67-403b-afd2-7395d917477c\">\n<img width=\"803\" alt=\"image\" src=\"https://github.com/user-attachments/as...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/584"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 583,
+      "title": "hide received tab / add account on watch-only wallet",
+      "author": "bugjt",
+      "mergedAt": "2024-07-23T14:54:17Z",
+      "body": "This PR resolved the issues: \nClosed: #580\nClosed: #582\nClosed: #578\nClosed: #579  \nClosed: #581 \n#557 \n\nThis PR following changes:\n- fix crash when click to received tab on watch only wallet\n- hide add account button on watch only wallet\n- fix crash when click to status proposal detail page\n- fix \"View on block explorer\" button in transaction detail page not work\n- fix \"copy\" button in \"View on block explorer\" modal not work\n- remove tempRightHead in proposal detail page\n- always set the watch-only wallet/account's spendable balance to zero\n- fix slide navigation buttons and warning on mixer ...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/583"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 586,
+      "title": "Implement BatchDB Interface in the BTC and LTC WalletData",
+      "author": "dmigwi",
+      "mergedAt": "2024-07-29T08:58:25Z",
+      "body": "Resolved the following error logs that occur during the wallet rescan:\n\n```\n2024-07-23 12:31:29.960 [ERR] B-NTR: Could not write filters to filterDB: need batch\n2024-07-23 12:34:48.790 [ERR] B-NTR: Could not write filters to filterDB: need batch\n2024-07-23 12:42:16.612 [ERR] B-NTR: Could not write filters to filterDB: need batch\n2024-07-23 12:46:23.675 [ERR] B-NTR: Could not write filters to filterDB: need batch\n2024-07-23 12:59:43.668 [ERR] B-NTR: Could not write filters to filterDB: need batch\n```\n\nImplementation of the [BatchDB interface](https://github.com/btcsuite/btcwallet/blob/db3a4a254...",
+      "url": "https://github.com/crypto-power/cryptopower/pull/586"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 600,
+      "title": "Enable auto-sync for new wallet on fresh install",
+      "author": "ademuanthony",
+      "mergedAt": "2024-07-29T12:13:19Z",
+      "body": "Closes #595 \n\nThis PR enables auto-sync for wallets created from the onboarding screen if it is the first wallet.",
+      "url": "https://github.com/crypto-power/cryptopower/pull/600"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 601,
+      "title": "Wallet settings page enhancement",
+      "author": "ademuanthony",
+      "mergedAt": "2024-07-29T12:29:19Z",
+      "body": "Closes #589 \n\nChanged \"Check wallet logs\" text to \"View Log\" and \"Check Statistics\" to \"View Info\" on the wallet settings\n\nFixed the inconsistency on row height in the general section of the wallet settings page\n<img width=\"734\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5bb3c05e-44e8-4803-bc52-0435fabcdd46\">",
+      "url": "https://github.com/crypto-power/cryptopower/pull/601"
+    },
+    {
+      "repo": "crypto-power/cryptopower",
+      "number": 605,
+      "title": "Removed wallet backup button and make the backup warning clickable",
+      "author": "ademuanthony",
+      "mergedAt": "2024-07-31T12:37:16Z",
+      "body": "Close #598 \n<img width=\"751\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1f4885b7-8119-46f5-9f85-c4bdb14b621a\">",
+      "url": "https://github.com/crypto-power/cryptopower/pull/605"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3400,
+      "title": "docker: Update image to golang:1.22.5-alpine3.20.",
+      "author": "davecgh",
+      "mergedAt": "2024-07-04T17:00:30Z",
+      "body": "This updates the docker image to golang:1.22.5-alpine3.20.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.22.5-alpine3.20\n1.22.5-alpine3.20: Pulling from library/golang\n...\nDigest: sha256:8c9183f715b0b4eca05b8b3dbf59766aaedb41ec07477b132ee2891ac0110a07\n...\n```",
+      "url": "https://github.com/decred/dcrd/pull/3400"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3401,
+      "title": "mixclient: Remove submit queue channel",
+      "author": "jrick",
+      "mergedAt": "2024-07-06T02:58:19Z",
+      "body": "The submit queue channel was not actually increasing any performance. (*peer).submit() would synchronously wait for all error results, and the call to (*Wallet).SubmitMixMessage was already synchronized by the mixpool mutex.\n\nFurthermore, this also fixes a deadlock that was observed after a mixing wallet with the RPC syncer mode reconnected to a restarted dcrd.  Pair request messages were being submitted onto the channel with the client mutex held in (*Client).Dicemix.  However, handleSubmitQueue had already exited and the client had not yet been restarted after dcrd reconnect, and was unable ...",
+      "url": "https://github.com/decred/dcrd/pull/3401"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3403,
+      "title": "mixpool: Reject KEs submitted too early",
+      "author": "jrick",
+      "mergedAt": "2024-07-08T17:33:54Z",
+      "url": "https://github.com/decred/dcrd/pull/3403"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3404,
+      "title": "mixclient: Use newest (fewest-PR) KEs to form alt sessions",
+      "author": "jrick",
+      "mergedAt": "2024-07-09T01:59:50Z",
+      "body": "The alternate session forming only incrementally removes PRs from the currently considered PR set.  Even if a PR by a responsive peer is known, if it was removed due to not passing the majority checks earlier, it will never be used by our peers during this epoch.  With that in mind, we should only use the most recent KEs with the lowest referenced PR counts when trying to form an alternate session, as the additional PRs from earlier KEs will never be reconsidered by that KE's identity.",
+      "url": "https://github.com/decred/dcrd/pull/3404"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3402,
+      "title": "addrmgr: Increase test coverage.",
+      "author": "matthawkins90",
+      "mergedAt": "2024-07-10T17:05:34Z",
+      "labels": [
+        "test coverage"
+      ],
+      "body": "This PR is the first of more changes coming to Addrmgr.\n\nHowever, in an attempt to create smaller PRs that are easier to review, this PR is simply increasing test coverage for the module without making any other changes.\n\nThe first commit has zero additions or subtractions--it's simply a reorganization to make the testfile easier to read and work on.\n\nThere are still multiple functions that don't have 100% test coverage, but in general those are unhittable cases. The only functions that I'm planning to increase coverage on (in a future PR) are `AddressCache` and `newAddressFromString`. Everyth...",
+      "url": "https://github.com/decred/dcrd/pull/3402"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3405,
+      "title": "addrmgr: Prepare v3.",
+      "author": "matthawkins90",
+      "mergedAt": "2024-07-10T17:10:24Z",
+      "body": "Upcoming changes to the addrmgr module will include breaking changes to the public API. Therefore, this commit follows the process for introducing major API changes, which consists of:\n\n- Bump the major version in the go.mod of the addrmgr module\n- Update all imports in the repo to use the new major version as necessary\n- Tidy all modules in the repository to ensure they are updated to use the latest versions",
+      "url": "https://github.com/decred/dcrd/pull/3405"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3408,
+      "title": "txscript: Fix minor typo.",
+      "author": "matthawkins90",
+      "mergedAt": "2024-07-17T06:08:48Z",
+      "body": "Just fixing a typo.",
+      "url": "https://github.com/decred/dcrd/pull/3408"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3406,
+      "title": "addrmgr: Track network types and remove TorV2 support",
+      "author": "matthawkins90",
+      "mergedAt": "2024-07-20T21:08:22Z",
+      "body": "This heavily references the work started in #2627. However, the work will be broken out into smaller chunks. Ultimately, the goal in the near future is to refactor Addrmgr to remove TorV2 support, and add support for TorV3. However, this PR doesn't include any TorV3 work yet.\n\nThe first commit enables tracking of address types, and includes several function refactors to improve readability. The new types are defined in `network.go`, and then constructed in `netaddress.go`. The rest of the changes propagate outward from there.\n\nThe second commit removes TorV2 support.\n\nThe third commit adds new...",
+      "url": "https://github.com/decred/dcrd/pull/3406"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3407,
+      "title": "blake256: Full redesign.",
+      "author": "davecgh",
+      "mergedAt": "2024-07-22T17:15:49Z",
+      "labels": [
+        "optimization"
+      ],
+      "body": "The current `blake256` implementation has served well enough over the years, however, the underlying implementation it was based on has a few less than desirable qualities.  For example, it was not designed in a way that is conducive to avoiding memory allocations nor exposing new functionality because it only returns a standard library interface.  In addition, the core compression code is not very well optimized, particularly for smaller input sizes which are extremely common.\n\nConsequently, this consists of a series of commits which rewrite the package from scratch to address the shortcoming...",
+      "url": "https://github.com/decred/dcrd/pull/3407"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3410,
+      "title": "server: Refactor serverPeer OnInv handler",
+      "author": "jrick",
+      "mergedAt": "2024-07-23T20:01:50Z",
+      "labels": [
+        "optimization"
+      ],
+      "body": "There is no reason that a copy of the inventory message needs to be created\nwhen running in blocksonly mode.\n\nWhile here, use a switch statement to check for tx and mix messages when we\nare running in blocksonly mode.",
+      "url": "https://github.com/decred/dcrd/pull/3410"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3411,
+      "title": "server: Make per-peer inv relay handler a server method",
+      "author": "jrick",
+      "mergedAt": "2024-07-29T17:51:00Z",
+      "body": "Future changes will relay inventory to specific peers.  This is a small amount of refactoring to prepare for that change.",
+      "url": "https://github.com/decred/dcrd/pull/3411"
+    },
+    {
+      "repo": "decred/dcrdevdocs",
+      "number": 110,
+      "title": "docker: Add -y to apt install.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-01T14:47:52Z",
+      "body": "This will automatically accept any questions asked by apt and prevent the build from failing.",
+      "url": "https://github.com/decred/dcrdevdocs/pull/110"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2852,
+      "title": "dgb: change min rpc version",
+      "author": "buck54321",
+      "mergedAt": "2024-07-08T14:20:02Z",
+      "url": "https://github.com/decred/dcrdex/pull/2852"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2849,
+      "title": "multi: bump server to v1. purge v0 code",
+      "author": "buck54321",
+      "mergedAt": "2024-07-08T14:21:12Z",
+      "body": "In preparation for v1, removes deprecated code. This bumps the server version.\n\n- **This change effectively revokes legacy accounts. Legacy users will have to post a strength-1 bond to remain at the same trading tier. Server operators may choose to distribute pre-paid bonds to legacy user's upon request.**\n\nWe properly fail and show primitive messaging when trying to connect to a v0 server, but the UI is not great. This isn't that PR though.",
+      "url": "https://github.com/decred/dcrdex/pull/2849"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2850,
+      "title": "fiatrates: translate name for weth for coinpaprika",
+      "author": "buck54321",
+      "mergedAt": "2024-07-08T14:21:55Z",
+      "url": "https://github.com/decred/dcrdex/pull/2850"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2851,
+      "title": "admin: add api endpoint for retrieving failed matches for a user",
+      "author": "buck54321",
+      "mergedAt": "2024-07-09T12:42:49Z",
+      "url": "https://github.com/decred/dcrdex/pull/2851"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2813,
+      "title": "client/dcr,btc: Ensure balance and wallet transaction results synced",
+      "author": "martonp",
+      "mergedAt": "2024-07-09T12:45:48Z",
+      "body": "This PR ensures that a caller is able to call WalletTransaction and get a result with `Confirmed == true` if and only if the effects of the transaction can be seen in the available balance. This is important for market makers to be able to accurately track balances.",
+      "url": "https://github.com/decred/dcrdex/pull/2813"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2847,
+      "title": "server/btc: use external fee rates",
+      "author": "buck54321",
+      "mergedAt": "2024-07-09T13:02:52Z",
+      "body": "Replaces #2638, which was never merged to the release branch\nSteps on #2769. Does not replace that work, but offers some patterns that I think are useful and should be adapted to Tatanka.\n\nEnables external fee rate estimation for Bitcoin. `estimatesmartfee` is not always the best estimate and requires priming. We retain `estimatesmartfee` as a backup. \n\n- Sources have rank / priority\n- Sources have customizable refresh times\n- Registered APIs for Tatum and Blockdaemon are available via a new configuration file format option\n- A composite score is calculated based on the the valid scores from t...",
+      "url": "https://github.com/decred/dcrdex/pull/2847"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2862,
+      "title": "mm: Fix Arb-MM CEX VWAP bug",
+      "author": "martonp",
+      "mergedAt": "2024-07-11T18:56:00Z",
+      "body": "The VWAP call to the CEX was checking the wrong side of the market.",
+      "url": "https://github.com/decred/dcrdex/pull/2862"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2861,
+      "title": "mixing: Unlock wallets first.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-07-11T20:24:47Z",
+      "body": "closes #2856",
+      "url": "https://github.com/decred/dcrdex/pull/2861"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2860,
+      "title": "ui: wallet sorting. usd market volume, update tx ages",
+      "author": "buck54321",
+      "mergedAt": "2024-07-11T20:25:05Z",
+      "body": "Just a few last ui tweeks to get in before v1.\n\n- Sort wallets by USD balance\n- Market volume at the top of /markets will be in USD if we have a fiat rate\n- Update tx ages in tx history on /wallets\n- Unconfirmed txs will be listed with \"Mempool\" instead of \"Pending\" in the age column",
+      "url": "https://github.com/decred/dcrdex/pull/2860"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2865,
+      "title": "app: Incorrect allocated amount displayed for base swap fees",
+      "author": "martonp",
+      "mergedAt": "2024-07-15T13:28:58Z",
+      "body": "The conversion factor for the base asset was being used in stead of the conversion factor for the base fee asset.",
+      "url": "https://github.com/decred/dcrdex/pull/2865"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2866,
+      "title": "mm: Fix multi split option related bugs",
+      "author": "martonp",
+      "mergedAt": "2024-07-15T13:30:32Z",
+      "body": "The multi split option was not available on BTC clones. Also, the multi split buffer option was available on base assets, but it should only be available for quote assets.",
+      "url": "https://github.com/decred/dcrdex/pull/2866"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2854,
+      "title": "mm: Oracle token errors",
+      "author": "martonp",
+      "mergedAt": "2024-07-15T13:32:36Z",
+      "body": "The symbols used to look up token rates included the network, causing errors. This diff updates this so that only the token symbol is used.\n\nCloses #2831",
+      "url": "https://github.com/decred/dcrdex/pull/2854"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2870,
+      "title": "app: Tx history token tx row fix",
+      "author": "martonp",
+      "mergedAt": "2024-07-15T14:18:47Z",
+      "body": "In the tx history for a parent asset, the rows involving a token were displaying the parent's asset symbol instead of the token's.",
+      "url": "https://github.com/decred/dcrdex/pull/2870"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2869,
+      "title": "app: Fix polygon coin explorer",
+      "author": "martonp",
+      "mergedAt": "2024-07-15T15:38:36Z",
+      "body": "Polygon coin explorer was not working properly.",
+      "url": "https://github.com/decred/dcrdex/pull/2869"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2801,
+      "title": "core: Make wallet connection synchronous",
+      "author": "martonp",
+      "mergedAt": "2024-07-15T17:10:57Z",
+      "body": "Two wallet connections running in parallel was causing a panic.\n\nThere were parallel calls to `xcWallet.Connect` happening in `core.refundExpiredBonds` and `core.connectWallets`. The second connect was timing out, causing the panic in #2793.\n\nResolves: #2793",
+      "url": "https://github.com/decred/dcrdex/pull/2801"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2867,
+      "title": "eth,polygon: Fix default provider bugs",
+      "author": "martonp",
+      "mergedAt": "2024-07-15T17:14:07Z",
+      "body": "- On some providers, unsubcribing from header notifications was hanging. Added a timeout to avoid this.\n- When reconfiguring, all default providers were required to connect. This is updated to only require all providers to connect if they are user configured.\n- The button saying to configure an RPC provider on the wallets page had no action attached to it. Clicking it now displays the reconfigure popup.",
+      "url": "https://github.com/decred/dcrdex/pull/2867"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2859,
+      "title": "asset/dcr: Skip starting mixer during initial sync",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-07-15T17:15:37Z",
+      "body": "Closes https://github.com/decred/dcrdex/issues/2845.\n\nAlso resolves @JoeGruffins concerns here https://github.com/decred/dcrdex/issues/2856#issuecomment-2208171213",
+      "url": "https://github.com/decred/dcrdex/pull/2859"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2858,
+      "title": "mm: Event log improvements",
+      "author": "martonp",
+      "mergedAt": "2024-07-18T16:02:25Z",
+      "body": "```\nmm: Update pending event logs after run ends\n\nWhen a market making run is ended, all orders and cancelled, but some of\nthese orders, deposits, and withdrawals may still be processing. This diff\nupdates  `MarketMaker.RunLogs` to check whether or not there are pending\nevents in the logs, and if so, update them with the latest state. The final\nbalance of the bot must also be updated to get correct P/L, so some\nrefactoring is done to simplify this. The `MarketMakingOverview` and\n`MarketMakingEvents` are all updated to contain a `BalanceEffects` field.\nWhen a pending event is updated, the final...",
+      "url": "https://github.com/decred/dcrdex/pull/2858"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2871,
+      "title": "mm: make txdb a connector. normalize marketwithhost json tags",
+      "author": "buck54321",
+      "mergedAt": "2024-07-18T16:31:17Z",
+      "body": "Some followup to #2858",
+      "url": "https://github.com/decred/dcrdex/pull/2871"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2863,
+      "title": "mm: allocate for redemptions when fee asset mismatch",
+      "author": "buck54321",
+      "mergedAt": "2024-07-18T19:34:26Z",
+      "body": "We weren't properly reserving redemption fees for evm assets when the counter-asset didn't share a fee asset.",
+      "url": "https://github.com/decred/dcrdex/pull/2863"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2805,
+      "title": "webserver: Fix manage peer view",
+      "author": "ukane-philemon",
+      "mergedAt": "2024-07-18T19:54:48Z",
+      "body": "Closes #2802 \n\nEDIT: I think it might be better to separate user added peers from discovered peers cuz having the Remove col empty doesn't look great, wdy think @buck54321?\n\n<img width=\"541\" alt=\"Screenshot 2024-06-21 at 3 39 55 PM\" src=\"https://github.com/decred/dcrdex/assets/57448127/05415ea7-23fb-4287-9d8d-eee103a1eb16\">",
+      "url": "https://github.com/decred/dcrdex/pull/2805"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2838,
+      "title": "electrum: Use wallet version 4.5.5 and up.",
+      "author": "JoeGruffins",
+      "mergedAt": "2024-07-22T13:03:59Z",
+      "body": "closes  #2837",
+      "url": "https://github.com/decred/dcrdex/pull/2838"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2872,
+      "title": "mm: disable firo and zec on binance global",
+      "author": "buck54321",
+      "mergedAt": "2024-07-22T13:04:13Z",
+      "body": "Firo and Zcash on use special addresses on binance global. We haven't implemented them yet.",
+      "url": "https://github.com/decred/dcrdex/pull/2872"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2873,
+      "title": "mm: read-lock for deposit reading",
+      "author": "buck54321",
+      "mergedAt": "2024-07-22T15:08:34Z",
+      "url": "https://github.com/decred/dcrdex/pull/2873"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2874,
+      "title": "move master to v1-pre and update min node versions",
+      "author": "buck54321",
+      "mergedAt": "2024-07-22T15:08:51Z",
+      "url": "https://github.com/decred/dcrdex/pull/2874"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2875,
+      "title": "mm: Audit mutexes",
+      "author": "martonp",
+      "mergedAt": "2024-07-24T13:46:34Z",
+      "body": "Fixes of mutex use in market making code.",
+      "url": "https://github.com/decred/dcrdex/pull/2875"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2878,
+      "title": "docs: update client install doc for Dash and Firo",
+      "author": "dev-warrior777",
+      "mergedAt": "2024-07-24T13:50:41Z",
+      "body": "Update Client Installation and Configuration to provide links to Dash v20.1.1, Firo v0.14.13.3 and Electrum-Firo v4.1.5.5",
+      "url": "https://github.com/decred/dcrdex/pull/2878"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2877,
+      "title": "mm: consistent uiconfig mintransfer",
+      "author": "buck54321",
+      "mergedAt": "2024-07-24T14:13:31Z",
+      "url": "https://github.com/decred/dcrdex/pull/2877"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2876,
+      "title": "mm: Basic MM basis only determined by oracles",
+      "author": "martonp",
+      "mergedAt": "2024-07-24T14:30:23Z",
+      "body": "Using the market mid-gap, especially on low liquidity markets causes problems. Options to do this are removed.",
+      "url": "https://github.com/decred/dcrdex/pull/2876"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2879,
+      "title": "mm: remove experimental flag. a couple other mm things",
+      "author": "buck54321",
+      "mergedAt": "2024-07-24T17:01:56Z",
+      "body": "- Remove experimental flag. MM for everybody.\n- Fix bug just introduced in #2877 with transfer units\n- Try to connect to cexes on startup but ignore errors",
+      "url": "https://github.com/decred/dcrdex/pull/2879"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2880,
+      "title": "server/btc: fix input sizes for order funding validation",
+      "author": "buck54321",
+      "mergedAt": "2024-07-24T20:16:00Z",
+      "url": "https://github.com/decred/dcrdex/pull/2880"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2881,
+      "title": "app: enable printing user object in production",
+      "author": "buck54321",
+      "mergedAt": "2024-07-24T20:20:47Z",
+      "url": "https://github.com/decred/dcrdex/pull/2881"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2882,
+      "title": "undelete and deprecate experimental flag",
+      "author": "buck54321",
+      "mergedAt": "2024-07-30T12:27:37Z",
+      "body": "I swear I've learned this lesson a hundred times before, but here we are. \n\n#2879 should have deprecated the flag, not removed.",
+      "url": "https://github.com/decred/dcrdex/pull/2882"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2890,
+      "title": "mmui: only specify rebalance config for arb bots",
+      "author": "buck54321",
+      "mergedAt": "2024-07-30T12:28:03Z",
+      "body": "Probably closes #2888. Check it out if you have time, @JoeGruffins.",
+      "url": "https://github.com/decred/dcrdex/pull/2890"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2886,
+      "title": "mm: Fix testbinance balance updates",
+      "author": "martonp",
+      "mergedAt": "2024-07-30T12:38:15Z",
+      "body": "Balances on testbinance were not being updated due to orders being placed and filled.",
+      "url": "https://github.com/decred/dcrdex/pull/2886"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2892,
+      "title": "mmui: Fix allocation display bug",
+      "author": "martonp",
+      "mergedAt": "2024-07-30T12:38:40Z",
+      "body": "The total allocation displayed did not properly reflect the order reserves.",
+      "url": "https://github.com/decred/dcrdex/pull/2892"
+    },
+    {
+      "repo": "decred/dcrdocs",
+      "number": 1242,
+      "title": "docker: Add -y to apt install.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-01T14:46:10Z",
+      "body": "This will automatically accept any questions asked by apt and prevent the build from failing.",
+      "url": "https://github.com/decred/dcrdocs/pull/1242"
+    },
+    {
+      "repo": "decred/dcrdocs",
+      "number": 1243,
+      "title": "Replace broken links.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-02T07:49:04Z",
+      "url": "https://github.com/decred/dcrdocs/pull/1243"
+    },
+    {
+      "repo": "decred/dcrlnlpd",
+      "number": 20,
+      "title": "build: update deps",
+      "author": "dajohi",
+      "mergedAt": "2024-07-01T19:05:03Z",
+      "url": "https://github.com/decred/dcrlnlpd/pull/20"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2392,
+      "title": "Update to latest mixing module",
+      "author": "jrick",
+      "mergedAt": "2024-07-08T17:55:01Z",
+      "body": "This includes a fix for a potential deadlock when reconnecting to dcrd in RPC sync mode.",
+      "url": "https://github.com/decred/dcrwallet/pull/2392"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2393,
+      "title": "vsp: Prevent nil pointer dereference.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-09T13:36:44Z",
+      "body": "Previously was checking if fp == nil and then attempting to access fp.",
+      "url": "https://github.com/decred/dcrwallet/pull/2393"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2394,
+      "title": "wallet: Remove unused ctx from makeTicketSummary.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-10T17:02:24Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2394"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2396,
+      "title": "Update to latest vspd modules.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-17T13:37:19Z",
+      "body": "types/v3 removes the deprecated \"revoked\" field from /vspinfo response (not used by dcrwallet).",
+      "url": "https://github.com/decred/dcrwallet/pull/2396"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1183,
+      "title": "Remove Bittrex",
+      "author": "jzbz",
+      "mergedAt": "2024-07-08T09:25:11Z",
+      "url": "https://github.com/decred/dcrweb/pull/1183"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1184,
+      "title": "Change twitter.com to x.com",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-08T13:50:28Z",
+      "body": "Closes #1182",
+      "url": "https://github.com/decred/dcrweb/pull/1184"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1181,
+      "title": "exchanges: Add BasicSwap.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-08T13:50:44Z",
+      "body": "Closes #1180",
+      "url": "https://github.com/decred/dcrweb/pull/1181"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 483,
+      "title": "Use tagged types/v3 and update some other dependencies.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-08T13:52:13Z",
+      "url": "https://github.com/decred/vspd/pull/483"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 484,
+      "title": "Use latest golangci-lint release and update linter list.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-08T13:52:44Z",
+      "url": "https://github.com/decred/vspd/pull/484"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 486,
+      "title": "v3tool: Continue if a ticket already has paid fee.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-17T09:20:35Z",
+      "body": "v3tool will now attempt to register all tickets with the VSP rather than immediately exiting if one of the tickets already has a paid fee.",
+      "url": "https://github.com/decred/vspd/pull/486"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 485,
+      "title": "main: Use tagged client/v4.",
+      "author": "jholdstock",
+      "mergedAt": "2024-07-24T15:46:47Z",
+      "url": "https://github.com/decred/vspd/pull/485"
+    }
+  ],
+  "commits": [],
+  "releases": [],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "buck54321",
+      "pullRequests": 17,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 14,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 12,
+      "commits": 0
+    },
+    {
+      "login": "miki-totefu",
+      "pullRequests": 9,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 6,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 5,
+      "commits": 0
+    },
+    {
+      "login": "bugjt",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "dmigwi",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "matthawkins90",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "ademuanthony",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "alexlyp",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "JustinBeBoy",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dev-warrior777",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dreacot",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "vibros68",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

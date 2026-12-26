@@ -1,0 +1,2103 @@
+{
+  "month": "2026-07",
+  "from": "2026-07-01",
+  "to": "2026-07-31",
+  "harvestedAt": "2026-12-26T03:14:12Z",
+  "chain": {
+    "heightStart": 1093436,
+    "heightEnd": 1102290,
+    "blocks": 8855,
+    "transactions": 152608,
+    "ticketsBought": 44735,
+    "votes": 43457,
+    "revocations": 1107,
+    "issuedDcr": 46097.63,
+    "supplyEndDcr": 17602120.50969559,
+    "feesDcr": 71.74,
+    "ticketPriceStartDcr": 275.04509162,
+    "ticketPriceEndDcr": 269.42465925,
+    "ticketPriceMinDcr": 265.38371517,
+    "ticketPriceMaxDcr": 279.99464828,
+    "ticketPoolStart": 40709,
+    "ticketPoolEnd": 40807,
+    "difficultyChangePct": -29.9
+  },
+  "treasury": [],
+  "proposals": [
+    {
+      "token": "e04c9b11d88f6320",
+      "name": "DCRDEX mobile apps rollout",
+      "author": "peter_zen",
+      "domain": "development",
+      "amountUsd": 6500,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 4587,
+      "no": 4566,
+      "approvalPct": 50.1,
+      "turnoutPct": 22.4,
+      "quorumMet": true,
+      "date": "2026-07-06",
+      "url": "https://proposals.decred.org/record/e04c9b11d88f6320",
+      "summary": "# DCRDEX mobile apps rollout\n\nThe Android companion app initial implementation work (Android only proof of concept) has been completed [earlier](https://github.com/decred/dcrdex/pull/2715), but the app has not yet been fully rolled out. With DCRDEX now being published in the Umbrel App Store, it's now easier for less technical users to run a DEX client in an always-on manner, and access to the instance from mobile devices is a useful feature that has been requested. This proposal seeks funding for the remaining development work to release a fully functional app with cross platform support.\n\n## Scope of work\n\n### Android app\n\n- fix known bugs ([#3583](https://github.com/decred/dcrdex/issues/3583))\n- run end-to-end QA, implement existing change requests\n- add local network discovery — mobile devices connected to the same network can discover DEX client using mDNS\n\n### Tor / onion pairing\n\n- maintain and harden the Tor hidden service introduced in the PoC\n- add support for Umbrel's built-in Tor relay support\n- improve the QR-code pairing and authentication UX (desktop-side settings dialog; add session handling and token revocation)\n\n### General UI work\n\n- mobile layout optimizations: ..."
+    },
+    {
+      "token": "748c2601feb6c639",
+      "name": "Decred Pulse 2.0: the full Decred stack in one self-hosted app",
+      "author": "karamble",
+      "domain": "development",
+      "amountUsd": 52000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 9496,
+      "no": 2417,
+      "approvalPct": 79.7,
+      "turnoutPct": 29.2,
+      "quorumMet": true,
+      "date": "2026-07-06",
+      "url": "https://proposals.decred.org/record/748c2601feb6c639",
+      "summary": "**Proposal type:** Retroactive funding + small release follow-through\n\n**Total requested:** **$52,000 USD**\n\n## Summary\n\ndcrpulse is an open-source, self-hosted web dashboard that runs and manages the **entire Decred stack (dcrd, dcrwallet, dcrlnd / Lightning, Bison Relay, and DCRDEX) as one coordinated, Dockerized application**. It is **substantially complete and daily-driven today**, built and open-sourced under ISC. This proposal seeks **retroactive funding for that completed work**, plus a small, well-scoped **review-and-release** follow-through (including a 12-month maintenance window) to get it to a tagged, app-store-distributable\nrelease.\n\n## What dcrpulse is\n\nOne self-hosted dashboard (a single Go binary with an embedded, themeable, mobile-first React/TypeScript frontend) orchestrating six services: dcrd, dcrwallet, dcrlnd, brclientd, dcrdex, and the dashboard. It turns \"operate six daemons and learn six tools\" into \"deploy one stack, use one dashboard,\" and it packages for Umbrel/CasaOS so non-technical users can install it like any other app. The whole stack can optionally route its traffic over Tor with a single runtime toggle, for users who want network-level privacy. O..."
+    },
+    {
+      "token": "f8a9c3c3c03a2f36",
+      "name": "Decred Rediscovered: Retroactive Funding for Completed Refresh Work",
+      "author": "darthschmitty",
+      "domain": "marketing",
+      "amountUsd": 55000,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 4091,
+      "no": 6562,
+      "approvalPct": 38.4,
+      "turnoutPct": 26.1,
+      "quorumMet": true,
+      "date": "2026-07-06",
+      "url": "https://proposals.decred.org/record/f8a9c3c3c03a2f36",
+      "summary": "## Summary\n\nThis proposal requests **$55,000 USD** in retroactive funding for the completed Decred refresh work.\n\nThe work is complete, public, and reviewable. It includes creative direction, narrative strategy, copywriting, web implementation, preview deployments, PR submissions, and a public creative archive for the Decred and Bison Relay refresh.\n\nThis request is **$5,000 below** the previously communicated **$60,000** budget ceiling.\n\nThis proposal does **not** request upfront funding, does **not** create an ongoing contract, does **not** change the development roadmap, and does **not** include the previously discussed **Creative Engine**, which has been descoped.\n\n## Review Links\n\nOriginal proposal records:\n\n- https://proposals.decred.org/record/c0eb75c\n- https://proposals.decred.org/record/c3ec28a\n\nDecred.org refresh:\n\n- Preview: https://heartfelt-crisp-66e982.netlify.app/\n- PR: https://github.com/decred/dcrweb/pull/1238\n\nBison Relay refresh:\n\n- Preview: https://endearing-kleicha-b2d9f3.netlify.app/\n- PR: https://github.com/companyzero/bisonrelay-web/pull/29\n\nCreative archive / dump:\n\n- https://github.com/decred/dcrdesign/issues/270\n\nJamie Holdstock reviewed the final code an..."
+    },
+    {
+      "token": "8b1a640753852e17",
+      "name": "Bug Bounty Program 2026 H2",
+      "author": "jholdstock",
+      "domain": "development",
+      "amountUsd": 111000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 14632,
+      "no": 866,
+      "approvalPct": 94.4,
+      "turnoutPct": 37.9,
+      "quorumMet": true,
+      "date": "2026-07-06",
+      "url": "https://proposals.decred.org/record/8b1a640753852e17",
+      "summary": "## What\n\nThis is a renewal proposal to continue the operation of the Decred bug bounty program for the second half of 2026.\nThis is necessary because the operating budget of $5,000 approved for 2026 in the [previous proposal](https://proposals.decred.org/record/c97c5f4) has been exhausted ahead of schedule.\n\n## Why\n\nThe primary cause of the budget being spent early was the proliferation of AI-generated bug reports which flooded the program with a volume of submissions far exceeding anything seen in previous years.\nThis led to the accumulation of [a backlog of reports](https://bounty.decred.org/2026/04/program-delays/).\nAt first the backlog seemed manageable, but the rate of incoming reports [continued to increase](https://bounty.decred.org/2026/05/bounty-program-hiatus/) and it became clear that keeping up would require something more than just working harder on triage.\n\nThis has become a common problem in the software industry and many projects have chosen to abandon their bounty program as a result.\nThere have however been a number of high severity issues which have been identified and fixed thanks to this program, so we believe it is still worth running albeit with additional sp..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "decred/dcrbounty",
+      "number": 125,
+      "title": "Link to new site.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-15T20:31:09Z",
+      "body": "Proposal has passed and https://bug-report.decred.org has been flipped to mainnet. Ready to go.",
+      "url": "https://github.com/decred/dcrbounty/pull/125"
+    },
+    {
+      "repo": "decred/dcrbounty",
+      "number": 126,
+      "title": "Numbered rules.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-31T04:41:41Z",
+      "body": "Ensure all rules are numbered so they may be easily referenced in comms with reporters.",
+      "url": "https://github.com/decred/dcrbounty/pull/126"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3695,
+      "title": "connmgr: Overhaul to use wrapped conns plus ctx.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-01T02:30:31Z",
+      "body": "~~**This requires #3692**.~~\n\nThe existing connection manager code was written well before contexts were introduced.  Further, due to the old async model that has now been converted to a synchronous model, it is based around connection requests that have their state atomically updated asynchronously as various things happen.\n\nWhile it has undoubtedly worked well enough for over a decade, it has always been a challenge to add new functionality to it and requires the use of a lot of less than ideal and highly outdated techniques such as polling for state changes.  It is also rather brittle in te...",
+      "url": "https://github.com/decred/dcrd/pull/3695"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3719,
+      "title": "rpcserver: Add tests for mixing RPC messages/handlers.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-02T07:04:15Z",
+      "url": "https://github.com/decred/dcrd/pull/3719"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3722,
+      "title": "secp256k1: Fix Reset comment for linter.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-04T05:06:39Z",
+      "url": "https://github.com/decred/dcrd/pull/3722"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3723,
+      "title": "edwards: Run tests in parallel.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-05T05:04:35Z",
+      "body": "On my system with a i7-10750H CPU these changes reduce the total runtime for the edwards package tests from ~9.3s to ~1.7s.\n\nThe second commit deliberately does not use `t.Run` as that would lead to an additional 50 lines of output when running `go test -v`.",
+      "url": "https://github.com/decred/dcrd/pull/3723"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3721,
+      "title": "docs: Remove Go report card badge from README.md.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-05T05:32:10Z",
+      "body": "This removes the Go report card badge from the `README.md` since the service is no longer available.",
+      "url": "https://github.com/decred/dcrd/pull/3721"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3711,
+      "title": "secp256k1: Refactor constant time selection function.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-06T04:00:56Z",
+      "body": "~~**This requires #3708**.~~\n\nThis introduces a new function for selecting between two uint64s in constant time and modifies code that manually performs the selection to make use of the function to improve readability along with tests to ensure proper functionality.  The function gets inlined, so there is no loss of performance.\n\nThe order of the condition is also reversed to match the typical hardware intrinsic which also resembles the ternary operator.\n\nIt also separates out the various other functions for comparing in constant time to a separate file since they are no longer limited to only...",
+      "url": "https://github.com/decred/dcrd/pull/3711"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3714,
+      "title": "secp256k1: Reduce allocations.",
+      "author": "allocz",
+      "mergedAt": "2026-07-06T22:57:50Z",
+      "body": "With the support of [vinteum](https://vinteum.org) I'm working in performance optimizations on btcd. This PR addresses reduction of allocations for modulo inverse calculations and also public key parsing, as stated in the benchmarks below.\n\nReduce modulo inverse allocations:\n\n```\ngoos: linux\ngoarch: amd64\npkg: github.com/decred/dcrd/dcrec/secp256k1/v4\ncpu: Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz\n                    │ /tmp/modinversebefore │    /tmp/modinverseafter     │\n                    │        sec/op         │   sec/op     vs base        │\nModNScalarInverse-8             444.4n ± 0%   3...",
+      "url": "https://github.com/decred/dcrd/pull/3714"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3727,
+      "title": "mining: Use synctest to speed up test execution",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-07T05:58:30Z",
+      "body": "This bumps the go version to 1.25 in order to use testing/synctest to rewrite the waitGroup tests in the internal/mining module. This removes the need to do time.After and dramatically speeds up test execution.\n\nOn my system with a i7-10750H CPU this reduces the total runtime for the mining package tests from ~2.00s to ~0.02s.",
+      "url": "https://github.com/decred/dcrd/pull/3727"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3712,
+      "title": "secp256k1: Misc cleanup and modernize.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-08T03:35:24Z",
+      "body": "~~**This requires #3711**.~~\n\nThis consists of a series of commits that perform some light cleanup and modernization of the secp256k1 code.\n\nThe following is a high level overview of the changes:\n\n- Update comments to use modern documentation links when referencing other methods and symbols\n- Updates tests to consistently make use of the helper methods that parse hex and panic if they represent invalid values\n  - Introduce new helpers that allow overflow in addition to those that don't to provide stronger assertions\n- Removes a few field tests that aren't actually testing anything related to t...",
+      "url": "https://github.com/decred/dcrd/pull/3712"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3713,
+      "title": "secp25k61: Polish field64 comments.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-08T03:39:38Z",
+      "body": "~~**This requires #3712**.~~\n\nThis adds a bunch of comments to the recently added `FieldVal64` code and polishes some of the existing ones to make everything more consistent with the 10x26 field and provide mathematical justification for things such as bounds on the number of reductions and overflow prevention.\n\nWhile some of them are repetitive, it helps ensure they aren't lost if the old field implementation is ever removed in favor of the new field implementation.\n\nIt also updates the 10x26 field rationale to account for modern Go additions and the new field.\n\nFinally, it reorders a some of...",
+      "url": "https://github.com/decred/dcrd/pull/3713"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3710,
+      "title": "secp256k1: Add additional field64 benchmarks.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-08T03:44:25Z",
+      "body": "~~**This requires #3713**.~~\n\nThis adds some additional benchmarks for the new `FieldVal64` type and performs a bit of light cleanup while here.",
+      "url": "https://github.com/decred/dcrd/pull/3710"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3725,
+      "title": "rpcclient: Start v9 module dev cycle.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-08T04:13:44Z",
+      "body": "Upcoming changes constitute breaking public API changes to the `rpcclient` module, therefore, this follows the process for introducing major API breaks which consists of:\n\n- Bump the major version in the go.mod of the affected module if not already done since the last release tag\n- Add a replacement to the go.mod in the main module if not already done since the last release tag\n- Update all imports in the repo to use the new major version as necessary\n- Make necessary modifications to allow all other modules to use the new version in the same commit\n- Repeat the process for any other modules t...",
+      "url": "https://github.com/decred/dcrd/pull/3725"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3726,
+      "title": "rpc/jsonrpc/types: Start v5 module dev cycle.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-08T04:34:03Z",
+      "body": "Rebased on #3725\n\nUpcoming changes constitute breaking public API changes to the `rpc/jsonrpc/types` module, therefore, this follows the process for introducing major API breaks which consists of:\n\n- Bump the major version in the go.mod of the affected module if not already done since the last release tag\n- Add a replacement to the go.mod in the main module if not already done since the last release tag\n- Update all imports in the repo to use the new major version as necessary\n- Make necessary modifications to allow all other modules to use the new version in the same commit\n- Repeat the proce...",
+      "url": "https://github.com/decred/dcrd/pull/3726"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3696,
+      "title": "connmgr: Support whitelisting.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-13T07:18:54Z",
+      "body": "~~**This requires #3695**.~~\n\nCurrently the whitelisting logic happens in the server which makes it inaccessible to the connection manager.\n\nIn order to pave the way for supporting various connection-related logic that currently happens in the server, but ideally should be happening in the connection manager, this adds basic support for whitelisting CIDR prefixes to the connection manager.\n\nThe connection manager config struct now accepts a slice of prefixes and a new method named `IsWhitelisted` is added.\n\nIn a separate commit, it modifies the server to pass in the parsed whitelist entries to...",
+      "url": "https://github.com/decred/dcrd/pull/3696"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3697,
+      "title": "connmgr: Limit total overall normal connections.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-13T07:23:40Z",
+      "body": "**This requires ~~#3695~~ and #3696**.\n\nThe current overall total connection limits are enforced by the server rather than the connection manager.  This is not ideal for many reasons, but one of the most important consequences is that it makes DoS attacks easier.  Another example of some less than ideal behavior that it allows is that some rare combinations of events can lead to temporary extra connection churn.\n\nIt is much more robust and natural to perform the limiting in the connection manager itself via semaphores.  That approach not only significantly hardens the server against DoS attack...",
+      "url": "https://github.com/decred/dcrd/pull/3697"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3698,
+      "title": "connmgr: Limit max connections per host.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-13T07:27:37Z",
+      "body": "**This requires #3697**.\n\nSimilar to the recent total normal connection limiting, the current per-host connection limits are enforced by the server.  For similar reasons, it is much more robust and natural to perform the limiting early in the connection manager.\n\nWith that in mind, this implements the per-host connection limiting in the connection manager and removes the relevant current limiting for it from the server.  The limiting is applied to inbound, outbound, and persistent connections.\n\nThe new limiting is handled early in both the inbound and outbound paths now which allows it to take...",
+      "url": "https://github.com/decred/dcrd/pull/3698"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3699,
+      "title": "connmgr: Misc test cleanup and modernization.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-13T07:30:50Z",
+      "body": "**This requires #3698**.\n\nThis consists of a few commits to modernize and do some light cleanup the connection manager tests.\n\n- Separate code related to mock addresses, connections, and listeners to its own file\n- Use `t.Cleanup` to wait for clean shutdown and assert final state correctness\n- Make variable names in tests consistent with the implementation code\n- Only close once in double close tests\n- Use error return from `Connect` for dial timeout detection",
+      "url": "https://github.com/decred/dcrd/pull/3699"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3700,
+      "title": "connmgr: Implement exponential backoff with jitter.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-13T07:33:31Z",
+      "body": "**This requires #3699**.\n\nThe current code uses a simple deterministic linear backoff with a maximum capacity.  While it works well enough, it has a big downside in  that all of the attempts will tend to coalesce over time.  This is especially true during a network outage since all connections will drop at the same time.\n\nAlso, exponential backoffs are preferred over linear to reduce the retry frequency more quickly and give the remote more time to come back online.\n\nThis addresses both of those points by changing the linear backoff for persistent peers to use an exponential backoff with jitte...",
+      "url": "https://github.com/decred/dcrd/pull/3700"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3701,
+      "title": "connmgr: Limit auto outbounds per group.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-13T07:36:24Z",
+      "body": "**This requires #3700**.\n\nSimilar to other recent PRs in regards to limiting, the current code that limits automatic outbound peers to strongly prefer network groups that are not already connected is enforced by the server.\n\nSimilar to the previous cases, enforcement after the fact by the server is not ideal for various reasons.  One notable limitation with the current code is that it s not possible for it to be aware of pending attempts which significantly raises the probability of connecting to more than one early on before many addresses have been discovered.\n\nPerforming the limiting and tr...",
+      "url": "https://github.com/decred/dcrd/pull/3701"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3733,
+      "title": "mixclient: Reduce test peers from 10 to 5.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-14T05:07:46Z",
+      "body": "This reduces the amount of CPU intensive cryptography executed by tests without changing the validity or coverage of the tests.\n\nOn my system with a i7-10750H CPU this reduces the runtime of each invocation of testDisruption by around 2 seconds.",
+      "url": "https://github.com/decred/dcrd/pull/3733"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3702,
+      "title": "connmgr: Add inbound rate limiting and anti-flood.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-14T17:01:18Z",
+      "body": "~~**This requires #3701**.~~\n\nThe current code leans heavily on sysadmins to provide traffic shaping via their OS firewalls.  While the OS is typically an ideal place to implement the vast majority of such policies, most users are not sysadmins and are very unlikely to have strong knowledge of what constitute good traffic patterns and general connection needs of the network.\n\nAllowing `dcrd` to handle the vast majority of it with a reasonable default configuration will alleviate the need of any additional OS-level configuration for the vast majority of users and cases.  It also means that `dcr...",
+      "url": "https://github.com/decred/dcrd/pull/3702"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3586,
+      "title": "rpcclient: Authorization header is only needed by AuthTypeBasic",
+      "author": "dajohi",
+      "mergedAt": "2026-07-14T22:49:49Z",
+      "url": "https://github.com/decred/dcrd/pull/3586"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3718,
+      "title": "secp256k1: Use full field range in rand tests.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-14T22:55:02Z",
+      "body": "This updates a few of the tests to use the entire range of the field for random values in tests as opposed to limiting them to the curve order subset.",
+      "url": "https://github.com/decred/dcrd/pull/3718"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3730,
+      "title": "secp256k1: Add field64 proofs.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-15T00:17:12Z",
+      "body": "This adds formal verification proofs of the arithmetic in the new field64 implementation using the Z3 theorem prover along with a new directory to house all such proofs and an associated README.md to describe its contents.\n\nIt includes formal proofs for the following:\n\n- 512-bit multiplication with saturated 64-bit limbs\n- 512-bit squaring with saturated 64-bit limbs\n- 512-bit modular reduction over the field prime saturated 64-bit limbs\n\n---\n\nTheorem prover output:\n\n```\n$ python internal/proofs/mul512_4x64_prover.py\ndiscarded carry 0 != 0: unsat\ndiscarded carry 1 != 0: unsat\ndiscarded carry 2...",
+      "url": "https://github.com/decred/dcrd/pull/3730"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3716,
+      "title": "secp256k1: Add field mulbyx methods.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-15T21:09:55Z",
+      "body": "~~**This requires #3710**.~~\n\nThis adds new `MulBy2`, `MulBy3`, `MulBy4`, and `MulBy8` methods to `FieldVal` so the API is more consistent with the new `FieldVal64` type and pave the way for eventually being able to select the backend field.\n\nUnlike the `FieldVal64` implementations where the specialized methods provide a speed advantage, the `FieldVal` implementations simply defer to `MulInt` since it is faster due to the fact it doesn't immediately reduce or do carry propagation.\n\nIt also includes benchmarks and tests for the new methods as well as a new benchmark for `MulInt` for comparison.",
+      "url": "https://github.com/decred/dcrd/pull/3716"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3717,
+      "title": "secp256k1: Use new field mulbyx methods.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-15T21:13:32Z",
+      "body": "**This requires #3716**.\n\nThis updates the code to make use of the new specialized `MulBy2`, `MulBy3`, `MulBy4`, and `MulBy8` methods instead of `MulInt` in the curve equations.\n\nThis will ultimately ensure the faster specialized methods on the 64-bit field implementation are used when it is used as the underlying field.",
+      "url": "https://github.com/decred/dcrd/pull/3717"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3735,
+      "title": "multi: Use blake256.NewHasher256 instead of New",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-16T03:35:56Z",
+      "body": "Callers should prefer NewHasher256 over New since it returns a concrete type that has more functionality and allows avoiding additional allocations.",
+      "url": "https://github.com/decred/dcrd/pull/3735"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3736,
+      "title": "multi: Use builtin min and max.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-16T05:08:52Z",
+      "body": "min and max functions were added to the builtin package in go 1.21 so don't need to be re-implemented.",
+      "url": "https://github.com/decred/dcrd/pull/3736"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3737,
+      "title": "secp256k1: Add pt add/double variant benchmarks.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-22T07:08:34Z",
+      "body": "This adds some additional benchmarks for the specialized point addition and point doubling variants.",
+      "url": "https://github.com/decred/dcrd/pull/3737"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3738,
+      "title": "secp256k1: Field64 API parity.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-22T07:13:19Z",
+      "body": "This modifies the new FieldVal64 type have API parity with the existing FieldVal type with the goal of ultimately allowing the backend to be dynamically replaced.",
+      "url": "https://github.com/decred/dcrd/pull/3738"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3739,
+      "title": "secp256k1: Update README.md.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-22T07:17:00Z",
+      "body": "This updates the `secp256k1` project README to more accurately reflect the current status, improve flow, and better describe the engineering practices.",
+      "url": "https://github.com/decred/dcrd/pull/3739"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3743,
+      "title": "wire: Clarify some payload size names.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-23T06:39:27Z",
+      "body": "Some of the constants in the package are misleadingly prefixed \"max\" despite describing the exact size of a field rather than the upper bound.\n\nmaxInvVectPayload is renamed to clear this up, but MaxCFHeaderPayload and MaxBlockHeaderPayload are exported so these just have their comments updated to avoid a module major version bump.",
+      "url": "https://github.com/decred/dcrd/pull/3743"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3745,
+      "title": "wire: Rename assertion and remove return.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-23T07:07:31Z",
+      "body": "Rename expectedSerializationEqual so it has the \"assert\" prefix, a common naming pattern in this repo. Tag it with t.Helper() so test failures arising from this func have more helpful error messages. Also remove the bool returned by the func because it was unused/unnecessary.",
+      "url": "https://github.com/decred/dcrd/pull/3745"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3741,
+      "title": "chaincfg: Add dcr-seed.jz.bz mainnet seeder.",
+      "author": "jzbz",
+      "mergedAt": "2026-07-23T22:32:10Z",
+      "body": "This adds dcr-seed.jz.bz to the mainnet HTTPS seeders list. It's running the official dcrseeder and is currently serving addresses at https://dcr-seed.jz.bz/api/addrs.",
+      "url": "https://github.com/decred/dcrd/pull/3741"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3748,
+      "title": "main: Add python bytecode cache to .gitignore.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-25T04:03:34Z",
+      "body": "Useful since adding formal proofs of secp256k1 implemented in Python.",
+      "url": "https://github.com/decred/dcrd/pull/3748"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3744,
+      "title": "wire: Add tests for MsgGetMiningState.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-25T06:35:23Z",
+      "body": "MsgGetMiningState is the only non-mixing wire message which did not have an accompanying test file. The tests added in this commit copy from the existing tests for message types with no message body.",
+      "url": "https://github.com/decred/dcrd/pull/3744"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3746,
+      "title": "wire: Add SerializeSize to Message interface",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-25T15:18:05Z",
+      "body": "**Based on #3744** \n\nAdd SerializeSize to the Message interface, and add an implementation of SerializeSize to every message which was missing one. Also update the tests of every message so that SerializeSize is exercised at least once.",
+      "url": "https://github.com/decred/dcrd/pull/3746"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3742,
+      "title": "secp256k1: Add formal functional field redux proof.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-26T03:03:01Z",
+      "body": "The existing formal proof for the 4x64 field reduction establishes the intermediate bounds and verifies that no carries are discarded.\n\nThis extends it to include a full end-to-end functional correctness proof that shows the implementation computes the correct reduction modulo the field prime for all 512-bit inputs.\n\nIt also contains several commits leading up to the main one to perform a bit of light cleanup to correct and tighten some comments, significantly improve the readability for all of the proofs by introducing new helpers and compacting them, ensure any proof failures throw an assert...",
+      "url": "https://github.com/decred/dcrd/pull/3742"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3734,
+      "title": "secp256k1: Optimize 4x64 field via MULX/ADX.",
+      "author": "valery-osheter-cb",
+      "mergedAt": "2026-07-26T04:14:59Z",
+      "body": "## Summary\n- Add amd64 MULX/ADX assembly for FieldVal64 mul/square\n- Split portable 512-bit primitives into `field64_generic.go` behind a `purego || !amd64` build tag.\n- Add self-contained CPUID detection for MULX/ADX in `field64_amd64.go`.",
+      "url": "https://github.com/decred/dcrd/pull/3734"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3751,
+      "title": "peer: Add a write deadline for message sends",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-28T04:05:44Z",
+      "body": "Set a write deadline before each message write and disconnect peers who exceed this deadline. The deadline is a base timeout plus an allowance proportional to the message size so that larger messages are afforded proportionally more time and well-behaved peers on slower links are not disconnected.\n\n## Note for review\n\nThe limits added in this PR have been set somewhat arbitrarily and are worth scrutiny:\n\n- 20 second base allowance\n- 1 additional second allowed per 256 KiB of message size",
+      "url": "https://github.com/decred/dcrd/pull/3751"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3724,
+      "title": "blockchain: Reduce size of UTXOCache in tests.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-28T04:14:25Z",
+      "body": "On my system with a i7-10750H CPU this reduces the total runtime for the blockchain package tests from ~28.0s to ~6.1s.\n\nBeing honest I'm not 100% sure why this works, I just noticed on a profile that a huge amount of time was spent in `UtxoCache.flush` and so fiddled with the param to see what would change.",
+      "url": "https://github.com/decred/dcrd/pull/3724"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3755,
+      "title": "wire: Always use accurate SerializeSize.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-28T05:11:51Z",
+      "body": "Since SerializeSize was implemented for every wire message there is no longer any case where the size is not known, so the fallback to 64 bytes is not necessary.",
+      "url": "https://github.com/decred/dcrd/pull/3755"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3750,
+      "title": "secp256k1: Direct byte clears.",
+      "author": "davecgh",
+      "mergedAt": "2026-07-29T00:20:15Z",
+      "body": "The current implementation either clears fixed-size buffers by copying a zeroed array over them, looping over each entry and setting it zero, or manually setting each entry to 0.  All of these approaches work as intended, but a cleaner and more efficent approach is to simply set it equal to the zero value of an array of the appropriate size.\n\nThis package requires a minimum of Go 1.17 and so all supported versions of the Go compiler recognize this pattern and compile it to efficient memory-clearing instructions.\n\nWhile Go does not guarantee constant time operations, inspection of the generated...",
+      "url": "https://github.com/decred/dcrd/pull/3750"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3759,
+      "title": "addrmgr: Treat ORCHIDv2 addresses as unroutable. ",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-31T06:00:34Z",
+      "body": "Add detection and filtering of IPv6 ORCHIDv2 addresses as defined by RFC7343 (2001:20::/28). These addresses are overlay routable cryptographic hash identifiers and should not be treated as routable peer addresses.",
+      "url": "https://github.com/decred/dcrd/pull/3759"
+    },
+    {
+      "repo": "decred/go-socks",
+      "number": 7,
+      "title": "Modernize",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-17T11:32:57Z",
+      "url": "https://github.com/decred/go-socks/pull/7"
+    },
+    {
+      "repo": "decred/go-socks",
+      "number": 8,
+      "title": "Properly report bound addresses when using Tor",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-20T15:31:48Z",
+      "body": "I noticed when using dcrd over Tor that `getpeerinfo` would return malformed `addrlocal` values. Tracked that down to a bug which is fixed in the first commit. Then every address was reported as \"0.0.0.0:0\" which is fixed by the second commit.",
+      "url": "https://github.com/decred/go-socks/pull/8"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 519,
+      "title": "Remove Go report card badge from README.md.",
+      "author": "jholdstock",
+      "mergedAt": "2026-07-04T04:56:17Z",
+      "body": "This removes the Go report card badge from the README.md since the service is no longer available.",
+      "url": "https://github.com/decred/vspd/pull/519"
+    },
+    {
+      "repo": "jzbz/dcrd-mainnet",
+      "number": 6,
+      "title": "ci: bump docker/build-push-action from 6 to 7",
+      "author": "dependabot[bot]",
+      "mergedAt": "2026-07-31T00:47:42Z",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "body": "Bumps [docker/build-push-action](https://github.com/docker/build-push-action) from 6 to 7.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a href=\"https://github.com/docker/build-push-action/releases\">docker/build-push-action's releases</a>.</em></p>\n<blockquote>\n<h2>v7.0.0</h2>\n<ul>\n<li>Node 24 as default runtime (requires <a href=\"https://github.com/actions/runner/releases/tag/v2.327.1\">Actions Runner v2.327.1</a> or later) by <a href=\"https://github.com/crazy-max\"><code>@​crazy-max</code></a> in <a href=\"https://redirect.github.com/docker/build-push-action/pull/1470\">docker/...",
+      "url": "https://github.com/jzbz/dcrd-mainnet/pull/6"
+    },
+    {
+      "repo": "jzbz/dcrd-mainnet",
+      "number": 7,
+      "title": "ci: bump docker/setup-qemu-action from 3 to 4",
+      "author": "dependabot[bot]",
+      "mergedAt": "2026-07-31T00:48:13Z",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "body": "Bumps [docker/setup-qemu-action](https://github.com/docker/setup-qemu-action) from 3 to 4.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a href=\"https://github.com/docker/setup-qemu-action/releases\">docker/setup-qemu-action's releases</a>.</em></p>\n<blockquote>\n<h2>v4.0.0</h2>\n<ul>\n<li>Node 24 as default runtime (requires <a href=\"https://github.com/actions/runner/releases/tag/v2.327.1\">Actions Runner v2.327.1</a> or later) by <a href=\"https://github.com/crazy-max\"><code>@​crazy-max</code></a> in <a href=\"https://redirect.github.com/docker/setup-qemu-action/pull/245\">docker/s...",
+      "url": "https://github.com/jzbz/dcrd-mainnet/pull/7"
+    },
+    {
+      "repo": "jzbz/dcrd-mainnet",
+      "number": 8,
+      "title": "ci: bump actions/checkout from 6 to 7",
+      "author": "dependabot[bot]",
+      "mergedAt": "2026-07-31T00:48:25Z",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "body": "Bumps [actions/checkout](https://github.com/actions/checkout) from 6 to 7.\n<details>\n<summary>Release notes</summary>\n<p><em>Sourced from <a href=\"https://github.com/actions/checkout/releases\">actions/checkout's releases</a>.</em></p>\n<blockquote>\n<h2>v7.0.0</h2>\n<h2>What's Changed</h2>\n<ul>\n<li>block checking out fork pr for pull_request_target and workflow_run by <a href=\"https://github.com/aiqiaoy\"><code>@​aiqiaoy</code></a> in <a href=\"https://redirect.github.com/actions/checkout/pull/2454\">actions/checkout#2454</a></li>\n<li>Bump actions/publish-immutable-action from 0.0.3 to 0.0.4 in the ...",
+      "url": "https://github.com/jzbz/dcrd-mainnet/pull/8"
+    },
+    {
+      "repo": "karamble/brclientd",
+      "number": 2,
+      "title": "Expose Bison Relay behavior and tuning settings",
+      "author": "karamble",
+      "mergedAt": "2026-07-01T14:52:03Z",
+      "body": "Persists the Bison Relay client's behavior settings (idle contact auto-removal, auto-subscribe to posts, auto-handshake interval, group chat invite expiration, RTDT chat tracking, send receive receipts) and advanced tuning (compression level, reconnect delay, GCMQ timings, tip-retry delays, key-exchange mediation thresholds) in settings.json, applies them when the client is constructed in place of the hardcoded values, and exposes a consolidated /settings/behavior endpoint that reports saved + effective values and accepts partial updates. Changes take effect on the next daemon restart; default...",
+      "url": "https://github.com/karamble/brclientd/pull/2"
+    },
+    {
+      "repo": "karamble/brmcp",
+      "number": 2,
+      "title": "Add brmcpdir, a verifying directory of tool providers",
+      "author": "karamble",
+      "mergedAt": "2026-07-06T11:20:58Z",
+      "body": "A yellow-pages directory for brmcp providers, speaking nothing but MCP over the existing envelope - no new wire surface.\n\n- register, my_status, search, get_provider, list_categories, policy, and get_snapshot are ordinary tools; the register result is the funding invoice and tips fund verification\n- listings are proof-of-service: the directory crawls tools/list first-hand and executes a provider-nominated paid test call (same-callKey retry, budget-capped) before an operator approves; renewals re-verify and skip review; expiry is the garbage collector\n- ed25519-signed snapshots (the payload byt...",
+      "url": "https://github.com/karamble/brmcp/pull/2"
+    },
+    {
+      "repo": "karamble/brmcp",
+      "number": 4,
+      "title": "Let the directory introduce callers to listed providers",
+      "author": "karamble",
+      "mergedAt": "2026-07-06T12:44:36Z",
+      "body": "Adds the push path for reaching a found provider: the free introduce tool sends the caller a Bison Relay KX suggestion toward a listed provider, and accepting it completes the transitive exchange through the directory as mediator.\n\n- introduce only targets live-verified listings and refuses unknown uids, pending registrations, and self-introductions; the existing per-caller rate limit bounds abuse\n- a Suggester seam on the directory config carries the capability; a directory without one answers with a clear refusal\n- cmd/brmcpdir implements the suggester against brclientd's /contacts/suggest-k...",
+      "url": "https://github.com/karamble/brmcp/pull/4"
+    },
+    {
+      "repo": "karamble/brmcp",
+      "number": 6,
+      "title": "Conform tool results and price metadata to the MCP spec",
+      "author": "karamble",
+      "mergedAt": "2026-07-06T21:52:23Z",
+      "body": "- pending_registrations and leads wrap their lists in objects ({registrations}, {leads}) - structured content must be an object, and strict clients reject bare arrays; the rule is documented on AddTool where tool authors look\n- AddTool always advertises brmcp/priceAtoms, including zero, so free tools read as free instead of dynamically priced and price-ceiling searches include them\n- cmd/brmcpdir logs the directory name with defaults applied via the new Service.Name\n\nCloses #5",
+      "url": "https://github.com/karamble/brmcp/pull/6"
+    },
+    {
+      "repo": "karamble/brmcp",
+      "number": 8,
+      "title": "Skip re-registering while a listing is fresh",
+      "author": "karamble",
+      "mergedAt": "2026-07-06T22:19:13Z",
+      "body": "Proactive Register now reads my_status first and leaves a live listing alone until it is within a week of expiry; only then, or when not listed at all, does it register and fund. The check fails open - a my_status error falls through to the normal register path. Covered by fabric tests for both the skip (no registration, no spend, no re-verification) and the near-expiry renewal to auto-promotion; documented in DIRECTORY.md.\n\nCloses #7",
+      "url": "https://github.com/karamble/brmcp/pull/8"
+    },
+    {
+      "repo": "karamble/brmcp",
+      "number": 10,
+      "title": "Reply to plain chat with agent connection help",
+      "author": "karamble",
+      "mergedAt": "2026-07-06T23:00:10Z",
+      "body": "Plain (non-envelope) private messages now get one orientation reply per sender per hour: what the directory is, the live listing count, the uid to add to a bridge allowlist, and the full local bridge endpoint to point an agent at. The identity in the text is read at connect time and the count per reply, so the message stays truthful; envelope traffic is untouched, and the per-sender throttle makes reply loops between auto-responders impossible.\n\nCloses #9",
+      "url": "https://github.com/karamble/brmcp/pull/10"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "jzbz/dcroxide",
+      "count": 271,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "72c2e0f60566",
+          "message": "Correct three comments that upstream movement made false",
+          "author": "jzbz",
+          "date": "2026-07-31T06:21:13Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/72c2e0f605660ce8b029fb368d13024db600d16c"
+        },
+        {
+          "sha": "7c670fe004c8",
+          "message": "Follow dcrd's size-scaled peer write deadline; re-pin to 29f17894",
+          "author": "jzbz",
+          "date": "2026-07-28T19:54:54Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/7c670fe004c874a12ed4dfd2dd71c53d0b29706e"
+        },
+        {
+          "sha": "057be432df40",
+          "message": "Let a queued getwork give up when its request is cancelled",
+          "author": "jzbz",
+          "date": "2026-07-27T23:05:20Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/057be432df4088306f4ab7e1a3bd74057c7de3f0"
+        },
+        {
+          "sha": "cea6a5ad5961",
+          "message": "Make the mining-mode gate atomic by signature, settle two divergences",
+          "author": "jzbz",
+          "date": "2026-07-27T22:18:27Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/cea6a5ad5961f97efc0935027bfeea84b117d9a3"
+        },
+        {
+          "sha": "52de488dd58c",
+          "message": "Take the chain lock off the utxo set walk, and fix the snapshot pair",
+          "author": "jzbz",
+          "date": "2026-07-27T22:03:59Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/52de488dd58cb78273bbcd7a7800597fba903bd1"
+        },
+        {
+          "sha": "3b327888265e",
+          "message": "Port the mixpool expiry fix, restore the ban-score vectors, trim the scan",
+          "author": "jzbz",
+          "date": "2026-07-27T20:56:48Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/3b327888265e0d7a56f2360dc73f66892ee4401c"
+        },
+        {
+          "sha": "e5e92bc821fb",
+          "message": "Give the RPC server dcrd's per-field locks",
+          "author": "jzbz",
+          "date": "2026-07-27T20:22:15Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/e5e92bc821fb5a559da0ff89ba574f0baf41a322"
+        },
+        {
+          "sha": "ad0f133dd542",
+          "message": "Make redb's page cache configurable; it was never sized at all",
+          "author": "jzbz",
+          "date": "2026-07-27T02:46:30Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/ad0f133dd542e169270c5d24c5b13ab293ec78b7"
+        },
+        {
+          "sha": "bb4f634db379",
+          "message": "Answer exists-address queries off the index mutex, open the table once",
+          "author": "jzbz",
+          "date": "2026-07-26T19:21:35Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/bb4f634db379e088ffd6807f1be1f917a7b5ef90"
+        },
+        {
+          "sha": "404e06875d83",
+          "message": "Correct the storage measurements: fill, free pages, and dcrd's codec",
+          "author": "jzbz",
+          "date": "2026-07-26T07:42:34Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/404e06875d8364ff8e579bc0102243c5a6a945ab"
+        },
+        {
+          "sha": "294b24a2a842",
+          "message": "Bring the documentation up to the measured state",
+          "author": "jzbz",
+          "date": "2026-07-26T05:31:50Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/294b24a2a84243429e53b3ef450555394d6606ff"
+        },
+        {
+          "sha": "3895609a0e18",
+          "message": "Add a dist profile for release artifacts",
+          "author": "jzbz",
+          "date": "2026-07-26T02:43:07Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/3895609a0e18cd9ece181b2d1cb4434efc84fba7"
+        },
+        {
+          "sha": "820f025d8237",
+          "message": "Report seeder results the way dcrd does",
+          "author": "jzbz",
+          "date": "2026-07-25T19:03:19Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/820f025d8237c00852070e888d77ffa513687eff"
+        },
+        {
+          "sha": "a4d4ac6a3d04",
+          "message": "One log timezone per process, and log peer connects",
+          "author": "jzbz",
+          "date": "2026-07-25T18:49:42Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/a4d4ac6a3d04f777f784bbad54d85075326cc90d"
+        },
+        {
+          "sha": "978854774084",
+          "message": "Advertise the real chain tip in the version message",
+          "author": "jzbz",
+          "date": "2026-07-25T17:47:30Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/978854774084456470999105fbdeec4f422f956e"
+        },
+        {
+          "sha": "fbabff016e74",
+          "message": "Stop claiming the coarse RPC server lock is dcrd's behaviour",
+          "author": "jzbz",
+          "date": "2026-07-25T05:20:52Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/fbabff016e743e9c3e71abe7466c9f6a68f24c28"
+        },
+        {
+          "sha": "9854bd6b01a5",
+          "message": "Finish the rename: DCROXIDE_* env vars and the last sample paths",
+          "author": "jzbz",
+          "date": "2026-07-25T05:15:18Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/9854bd6b01a5ef167963b61668fdbf865c130391"
+        },
+        {
+          "sha": "da24afff5d8b",
+          "message": "Record the websocket notification pipeline as dcrd parity",
+          "author": "jzbz",
+          "date": "2026-07-25T04:59:14Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/da24afff5d8bfede36bf452ddd32254b7e08e59d"
+        },
+        {
+          "sha": "3eb49121e2d8",
+          "message": "Slice the RPC read, and stop regenerating a half-present cert pair",
+          "author": "jzbz",
+          "date": "2026-07-25T04:44:42Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/3eb49121e2d84012c0587812949a79f68bc2ba77"
+        },
+        {
+          "sha": "0eb82294a122",
+          "message": "Fix two Windows-only defects the CI runs exposed",
+          "author": "jzbz",
+          "date": "2026-07-25T04:22:01Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/0eb82294a122f46a4b19b86b275e7237590c14cf"
+        },
+        {
+          "sha": "94711b8d5f4d",
+          "message": "Rewrite the dbCache overlay as layered snapshots",
+          "author": "jzbz",
+          "date": "2026-07-25T03:32:09Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/94711b8d5f4de40d1177f7cc344ff9a261bfaa9a"
+        },
+        {
+          "sha": "809c4c2a7af1",
+          "message": "Take dcroxide's own name and directory, and abort on panic",
+          "author": "jzbz",
+          "date": "2026-07-25T03:16:42Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/809c4c2a7af1bbb8dc58433c9aa815ce77dfdcda"
+        },
+        {
+          "sha": "58e1383b074d",
+          "message": "Seed the CSPRNGs from the OS, bound the pools, document the campaign",
+          "author": "jzbz",
+          "date": "2026-07-25T01:31:49Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/58e1383b074d68a70b773e3ade1230c4f2e81993"
+        },
+        {
+          "sha": "88ab12b3149e",
+          "message": "Close the RPC surface: auth, admission, panics, and secret files",
+          "author": "jzbz",
+          "date": "2026-07-25T01:26:50Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/88ab12b3149eeda4591e6d3bc6313b0385ad862e"
+        },
+        {
+          "sha": "855c4da6ca84",
+          "message": "Bound the peer message path: stall deadlines, getdata, queues, writes",
+          "author": "jzbz",
+          "date": "2026-07-25T01:24:19Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/855c4da6ca843a0ea957c740d3b93dd67f203a39"
+        },
+        {
+          "sha": "48d939fa0b28",
+          "message": "Tier-3 batch: decode capacity hints, sighash prealloc, drain trims",
+          "author": "jzbz",
+          "date": "2026-07-24T21:13:22Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/48d939fa0b2819dbddac046671c05b4fed42b54f"
+        },
+        {
+          "sha": "0ba37f1d7264",
+          "message": "Port dcrd's SigCache and batch the UTXO backend's per-block reads",
+          "author": "jzbz",
+          "date": "2026-07-24T19:43:31Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/0ba37f1d7264749909c4e69ce705ea89a19d2ae6"
+        },
+        {
+          "sha": "392953459a41",
+          "message": "Hash each transaction once per block and Arc the notification blocks",
+          "author": "jzbz",
+          "date": "2026-07-24T18:35:30Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/392953459a41c78058948b0221bc382eefe0ee23"
+        },
+        {
+          "sha": "2c2ccf38a5cb",
+          "message": "Validate block scripts on dcrd's worker pool",
+          "author": "jzbz",
+          "date": "2026-07-24T17:59:38Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/2c2ccf38a5cb333a8b5c8cbd712a1357e66687a2"
+        },
+        {
+          "sha": "e5c6b57e3778",
+          "message": "Borrow the transaction in the script engine instead of cloning per input",
+          "author": "jzbz",
+          "date": "2026-07-24T17:50:50Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/e5c6b57e37788b8bcf2262c1eae10b08d6ec516c"
+        },
+        {
+          "sha": "a2110e8d9bac",
+          "message": "Port ffldb's metadata write cache: one durable flush per window",
+          "author": "jzbz",
+          "date": "2026-07-24T16:58:37Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/a2110e8d9bac208667ec329db7feb748d2812495"
+        },
+        {
+          "sha": "d6f6b1b63a72",
+          "message": "Add the dcroxide-bench replay harness and tune the release profile",
+          "author": "jzbz",
+          "date": "2026-07-24T06:38:30Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/d6f6b1b63a722d6e4e120999d842c59b14238b55"
+        },
+        {
+          "sha": "fd62d01a693c",
+          "message": "Port dcrd's sync-status logging: progresslog + netsync SYNC lines",
+          "author": "jzbz",
+          "date": "2026-07-19T06:17:59Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/fd62d01a693c66376331728c22866facb8c169ec"
+        },
+        {
+          "sha": "e362edf629e6",
+          "message": "Close the dcrd 2.2 campaign: 2.2.0-pre, master oracle, netip whitelists",
+          "author": "jzbz",
+          "date": "2026-07-18T19:15:08Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/e362edf629e671b7e7f22856a3a44d572ca36843"
+        },
+        {
+          "sha": "e06812e1a575",
+          "message": "Port the dcrd 2.2 rpcserver delta and wire the live ban flow",
+          "author": "jzbz",
+          "date": "2026-07-18T17:53:48Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/e06812e1a575f7f9b5649c8c629dd5efd12b0058"
+        },
+        {
+          "sha": "b19bdee721e2",
+          "message": "Render stakebase script and final state errors as plain hex",
+          "author": "jzbz",
+          "date": "2026-07-18T17:37:34Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/b19bdee721e29738b9acbfaf1cda102a44bdd967"
+        },
+        {
+          "sha": "eb4337683619",
+          "message": "Restore dcrd parity for chain rule-error messages",
+          "author": "jzbz",
+          "date": "2026-07-18T17:22:09Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/eb4337683619ba9f4c3a357ac8547b40aae58c2d"
+        },
+        {
+          "sha": "b749c3babd80",
+          "message": "Port the dcrd 2.2 consensus delta across validation and treasury",
+          "author": "jzbz",
+          "date": "2026-07-18T16:38:37Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/b749c3babd8085b5f5e3d8099663268320906030"
+        },
+        {
+          "sha": "5720482c221c",
+          "message": "Rewrite the connection manager to dcrd 2.2's internal/connmgr",
+          "author": "jzbz",
+          "date": "2026-07-18T05:57:26Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/5720482c221cb503788b571207bc484ea6d6661c"
+        },
+        {
+          "sha": "534bcf23ee01",
+          "message": "Port dcrd 2.2's internal/ratelimit token bucket",
+          "author": "jzbz",
+          "date": "2026-07-18T03:44:20Z",
+          "url": "https://github.com/jzbz/dcroxide/commit/534bcf23ee01f23f50ba93e98ed1641af6c2b4d2"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/dcrpulse",
+      "count": 59,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "64686ea35741",
+          "message": "Name the missing write scope in agent grant denials",
+          "author": "karamble",
+          "date": "2026-07-31T15:49:04Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/64686ea357418483ae3d71f3097a979f2627787a"
+        },
+        {
+          "sha": "af0f219a31b0",
+          "message": "Log agent activity through a rotated dashboard log",
+          "author": "karamble",
+          "date": "2026-07-31T15:48:36Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/af0f219a31b0b3482c0764775d5830622b70cb68"
+        },
+        {
+          "sha": "7b3482fd4a21",
+          "message": "Upgrade go-sdk to v1.7.0 and speak both MCP wires",
+          "author": "karamble",
+          "date": "2026-07-31T15:47:43Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/7b3482fd4a21657817129e8debdb9312c26816da"
+        },
+        {
+          "sha": "6473ae9431e5",
+          "message": "dashboard: steady the agent grant form",
+          "author": "karamble",
+          "date": "2026-07-31T03:34:20Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/6473ae9431e5c18d9eb90233e77d46373f9c8c7a"
+        },
+        {
+          "sha": "2259bcc86c91",
+          "message": "mcp: keep the daily spend window across a grant edit",
+          "author": "karamble",
+          "date": "2026-07-31T03:34:20Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/2259bcc86c91f3673c2200a6a91b54dd2ea68272"
+        },
+        {
+          "sha": "4e2db16a0efd",
+          "message": "mcp: keep the agent server down until the app password is set",
+          "author": "karamble",
+          "date": "2026-07-31T03:25:44Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/4e2db16a0efd4ed4361e6bd9f1f4d4a81555a630"
+        },
+        {
+          "sha": "4d82892f1690",
+          "message": "dashboard: clarify the agent grant form",
+          "author": "karamble",
+          "date": "2026-07-31T03:20:20Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/4d82892f169080012c94b58be05b4eaffe8e9169"
+        },
+        {
+          "sha": "25cf9fb818cc",
+          "message": "dashboard: require the app password for agent settings",
+          "author": "karamble",
+          "date": "2026-07-31T03:20:20Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/25cf9fb818ccd07412117fc6bb359cfbfbaceed9"
+        },
+        {
+          "sha": "15ff5da15f21",
+          "message": "mcp: enforce agent grants on the amount actually spent",
+          "author": "karamble",
+          "date": "2026-07-31T03:20:11Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/15ff5da15f216ac0fe9bdc5979ded5355fc70e6a"
+        },
+        {
+          "sha": "e3080b7d2d3f",
+          "message": "Recognize dcrlnd invoice prefixes in order payment extraction",
+          "author": "karamble",
+          "date": "2026-07-21T21:24:02Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/e3080b7d2d3f9880d438825459a516636dcf4995"
+        },
+        {
+          "sha": "3fff02e71074",
+          "message": "Add embed and page read tools, history filters, and page image import",
+          "author": "karamble",
+          "date": "2026-07-09T10:38:50Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/3fff02e71074195f8297570db2899913b939d05f"
+        },
+        {
+          "sha": "4050e455d832",
+          "message": "Show Bison Relay MCP settings under the Bison Relay tab only",
+          "author": "karamble",
+          "date": "2026-07-05T21:07:14Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/4050e455d832a22f77eb369abab30800be6d3ca7"
+        },
+        {
+          "sha": "0988cdd52ce5",
+          "message": "Ignore generated web build artifacts",
+          "author": "karamble",
+          "date": "2026-07-05T21:07:14Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/0988cdd52ce505c3990317d57b3ab8ccab3123f6"
+        },
+        {
+          "sha": "a9122599d625",
+          "message": "Add contact resolver and avatar tools and slim the contacts listing",
+          "author": "karamble",
+          "date": "2026-07-05T12:00:00Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/a9122599d6253262c7607acafcadcea2c91cef8e"
+        },
+        {
+          "sha": "7cf666dde33d",
+          "message": "Configure MCP network exposure per service",
+          "author": "karamble",
+          "date": "2026-07-03T20:11:55Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/7cf666dde33d700cdff1b9baec18624f21bf69bc"
+        },
+        {
+          "sha": "bdf9418b6d8d",
+          "message": "Show a connectable host in the MCP endpoint hints and add a connect-help modal",
+          "author": "karamble",
+          "date": "2026-07-03T00:34:57Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/bdf9418b6d8da2d90d6fa8cad725b7b7616d13a3"
+        },
+        {
+          "sha": "1daf3503eca2",
+          "message": "Add BR-MCP agent access settings",
+          "author": "karamble",
+          "date": "2026-07-02T11:44:28Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/1daf3503eca2d76c2e6f5a5cc5b6d11a07fa16ee"
+        },
+        {
+          "sha": "75ee0dd90a16",
+          "message": "Document the new agent tools and cover them in the test harness",
+          "author": "karamble",
+          "date": "2026-07-01T13:22:04Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/75ee0dd90a16ebfab71854ca2c441ec9732aacac"
+        },
+        {
+          "sha": "3aa6119d0244",
+          "message": "Add Bison Relay download, notification, and storefront media tools for AI agents",
+          "author": "karamble",
+          "date": "2026-07-01T13:22:04Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/3aa6119d024423792c9d32ee4067263add4a3f6c"
+        },
+        {
+          "sha": "a77833434524",
+          "message": "Add proposal trickle-voting tools for AI agents",
+          "author": "karamble",
+          "date": "2026-07-01T13:22:04Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/a7783343452466395eec4a8dc9671c0d8d63d8f8"
+        },
+        {
+          "sha": "692abbcb7a66",
+          "message": "Add offline-signing and broadcast tools for AI agents",
+          "author": "karamble",
+          "date": "2026-07-01T13:22:04Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/692abbcb7a661dbef2cb4c92f7159e58d73779b2"
+        },
+        {
+          "sha": "35466c625609",
+          "message": "dashboard: apply gofmt",
+          "author": "karamble",
+          "date": "2026-07-31T01:29:48Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/35466c62560957381fa4d479e89baddbcdfae4ec"
+        },
+        {
+          "sha": "62cb5d349d20",
+          "message": "wallet: rework the account unlock lifecycle",
+          "author": "karamble",
+          "date": "2026-07-31T01:18:21Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/62cb5d349d2009ca7f6abd4df67686ec9e5410bc"
+        },
+        {
+          "sha": "8893723dbef9",
+          "message": "dashboard: answer only to known host names",
+          "author": "karamble",
+          "date": "2026-07-31T00:42:47Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/8893723dbef930b14c182cc8d8c785280fe81496"
+        },
+        {
+          "sha": "753ad199d64d",
+          "message": "lightning: validate the liquidity provider address",
+          "author": "karamble",
+          "date": "2026-07-31T00:39:06Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/753ad199d64d69e9c511d418f849fca6a45fd9f9"
+        },
+        {
+          "sha": "5d8026764548",
+          "message": "dcrdex: keep the Decred wallet's RPC settings in sync",
+          "author": "karamble",
+          "date": "2026-07-27T02:08:21Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/5d802676454801b2d9c3db00d7ec1d68e81d932a"
+        },
+        {
+          "sha": "39356e120e86",
+          "message": "bisonrelay: clear local group chat history",
+          "author": "karamble",
+          "date": "2026-07-26T21:27:53Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/39356e120e868a847392816a26f632c4378934f2"
+        },
+        {
+          "sha": "4f197bebe9dc",
+          "message": "bisonrelay: render Lightning pay chips in chat messages",
+          "author": "karamble",
+          "date": "2026-07-21T21:22:59Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/4f197bebe9dc8c93ae7d7a3fa6ce11a423984d2f"
+        },
+        {
+          "sha": "7e65f9b9393a",
+          "message": "lightning: default the channels list filter to open",
+          "author": "karamble",
+          "date": "2026-07-21T17:20:49Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/7e65f9b9393a74d8111af07cbbe1d6463f9d2361"
+        },
+        {
+          "sha": "75fefe44faec",
+          "message": "bisonrelay: show payment outcomes in the AI agent spend log",
+          "author": "karamble",
+          "date": "2026-07-20T16:16:03Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/75fefe44faec5d54331831e9d0c80df7506767cc"
+        },
+        {
+          "sha": "398dd5882ab7",
+          "message": "dex: link wallet transactions to per-asset block explorers",
+          "author": "karamble",
+          "date": "2026-07-19T23:37:40Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/398dd5882ab714c521f25df98e85b1a8994fa91b"
+        },
+        {
+          "sha": "cf525e1c24ca",
+          "message": "lightning: host an onion service and offer Tor channel opens",
+          "author": "karamble",
+          "date": "2026-07-19T15:02:19Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/cf525e1c24ca07bd65198fcc78f59d7f15c2bc9f"
+        },
+        {
+          "sha": "7937632a6453",
+          "message": "lightning: surface autopilot node scores and expand the top-nodes list",
+          "author": "karamble",
+          "date": "2026-07-19T14:11:32Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/7937632a6453740708da916e056a06f82f9442b8"
+        },
+        {
+          "sha": "97e63426b8e9",
+          "message": "lightning: show the peer's node alias in the channels list",
+          "author": "karamble",
+          "date": "2026-07-19T13:39:53Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/97e63426b8e9f6f469219f4ee613d87dd9b19fcc"
+        },
+        {
+          "sha": "4dee4d4d7534",
+          "message": "lightning: show your channel balance under nodes in the top-nodes list",
+          "author": "karamble",
+          "date": "2026-07-19T13:31:46Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/4dee4d4d753427f533c0daebdd54123eecc64c16"
+        },
+        {
+          "sha": "3ef1fabe7210",
+          "message": "lightning: open channels to top nodes from the network stats table",
+          "author": "karamble",
+          "date": "2026-07-19T12:40:27Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/3ef1fabe7210dfcb89411bbd2350a8809d226ef7"
+        },
+        {
+          "sha": "2b73c12895fe",
+          "message": "bison relay: render pages in a monospace, line-tight view",
+          "author": "karamble",
+          "date": "2026-07-19T00:54:29Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/2b73c12895fe3e14089864c0768a3688bd109a0f"
+        },
+        {
+          "sha": "66b9c633c689",
+          "message": "lightning: match dcrlnd's default routing fee limit when paying invoices",
+          "author": "karamble",
+          "date": "2026-07-18T21:21:55Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/66b9c633c689a224ae65bdbe18c0bcfa920ab65e"
+        },
+        {
+          "sha": "0eacbf3bad1b",
+          "message": "bison relay: pay lnpay:// invoices from page content",
+          "author": "karamble",
+          "date": "2026-07-18T20:03:26Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/0eacbf3bad1b1889fdd0935d1f96a90fe3a0d3e5"
+        },
+        {
+          "sha": "2c92acd66ace",
+          "message": "Show Tor logs in the settings log viewer",
+          "author": "karamble",
+          "date": "2026-07-11T14:57:44Z",
+          "url": "https://github.com/karamble/dcrpulse/commit/2c92acd66aceefbdd0d64f1728baa109f7d2f55d"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/brmcp",
+      "count": 22,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "9e168ca9373e",
+          "message": "Upgrade go-sdk to v1.7.0 and speak both MCP wires",
+          "author": "karamble",
+          "date": "2026-07-31T13:10:55Z",
+          "url": "https://github.com/karamble/brmcp/commit/9e168ca9373ed9716abead03e0a08d5c61f1db23"
+        },
+        {
+          "sha": "3a3e08ce83f7",
+          "message": "Sequence diagram for the payment loop in the README",
+          "author": "karamble",
+          "date": "2026-07-21T23:53:01Z",
+          "url": "https://github.com/karamble/brmcp/commit/3a3e08ce83f7b445c6b7fc1ec8c9c436644d04a2"
+        },
+        {
+          "sha": "3a7fee55dda5",
+          "message": "Illustrate the agent-to-service path in the README",
+          "author": "karamble",
+          "date": "2026-07-21T23:50:00Z",
+          "url": "https://github.com/karamble/brmcp/commit/3a7fee55dda5d7aa89168b86880c71c144523c06"
+        },
+        {
+          "sha": "d3f5384afbbf",
+          "message": "server: OnPM and OnTipReceived host hooks",
+          "author": "karamble",
+          "date": "2026-07-21T20:33:29Z",
+          "url": "https://github.com/karamble/brmcp/commit/d3f5384afbbf122697dc70921ecec4b0a0aaf21a"
+        },
+        {
+          "sha": "9f1a6431c44a",
+          "message": "Track payment outcomes in the bridge spend log",
+          "author": "karamble",
+          "date": "2026-07-20T16:06:39Z",
+          "url": "https://github.com/karamble/brmcp/commit/9f1a6431c44a50d80e4f77fbfc963db2b9ac7f37"
+        },
+        {
+          "sha": "5d36b3e5d5fc",
+          "message": "Reply to plain chat with agent connection help",
+          "author": "karamble",
+          "date": "2026-07-06T23:00:10Z",
+          "url": "https://github.com/karamble/brmcp/commit/5d36b3e5d5fce5d3eb8bb5b32fef47f245d8dae2"
+        },
+        {
+          "sha": "61502343ed2e",
+          "message": "Skip re-registering while a listing is fresh",
+          "author": "karamble",
+          "date": "2026-07-06T22:19:12Z",
+          "url": "https://github.com/karamble/brmcp/commit/61502343ed2e8efd41627546c94f33c240a2cb0a"
+        },
+        {
+          "sha": "55f4e050994c",
+          "message": "Conform tool results and price metadata to the MCP spec",
+          "author": "karamble",
+          "date": "2026-07-06T21:52:23Z",
+          "url": "https://github.com/karamble/brmcp/commit/55f4e050994c3dca54d91099d14fc5fc811171d7"
+        },
+        {
+          "sha": "3683c70fe681",
+          "message": "Let the directory introduce callers to listed providers",
+          "author": "karamble",
+          "date": "2026-07-06T12:44:35Z",
+          "url": "https://github.com/karamble/brmcp/commit/3683c70fe6817bfcac2a422a6f9d80db8aa32000"
+        },
+        {
+          "sha": "4d8ea24079b1",
+          "message": "Add brmcpdir, a verifying directory of tool providers",
+          "author": "karamble",
+          "date": "2026-07-06T11:20:58Z",
+          "url": "https://github.com/karamble/brmcp/commit/4d8ea24079b160b0bf30face0854856151765012"
+        },
+        {
+          "sha": "2c2b1000425c",
+          "message": "Fold the hardening tests into the package test suites",
+          "author": "karamble",
+          "date": "2026-07-05T11:32:30Z",
+          "url": "https://github.com/karamble/brmcp/commit/2c2b1000425c5c8f16793d75d53d21abda0065eb"
+        },
+        {
+          "sha": "7fae6aa256b1",
+          "message": "Collect the documentation under docs and add the whitepaper",
+          "author": "karamble",
+          "date": "2026-07-05T11:30:19Z",
+          "url": "https://github.com/karamble/brmcp/commit/7fae6aa256b1a842ad5f7dbc6bfe5f4d0261a2b3"
+        },
+        {
+          "sha": "67ccdc965e78",
+          "message": "Credit each received tip once",
+          "author": "karamble",
+          "date": "2026-07-05T11:20:44Z",
+          "url": "https://github.com/karamble/brmcp/commit/67ccdc965e78149c5fe1e3f500879146b9c55d24"
+        },
+        {
+          "sha": "bc4b67e72b2f",
+          "message": "Journal paid-call claims across restarts",
+          "author": "karamble",
+          "date": "2026-07-05T11:20:23Z",
+          "url": "https://github.com/karamble/brmcp/commit/bc4b67e72b2f0890a99bcf2dab0454301cf34b5b"
+        },
+        {
+          "sha": "6faa80f84a71",
+          "message": "Bound session state and record spend when payment starts",
+          "author": "karamble",
+          "date": "2026-07-05T10:33:51Z",
+          "url": "https://github.com/karamble/brmcp/commit/6faa80f84a7175eef807b837da5943196ad56fd4"
+        },
+        {
+          "sha": "25428bb21992",
+          "message": "Add the client bridge package",
+          "author": "karamble",
+          "date": "2026-07-05T10:26:04Z",
+          "url": "https://github.com/karamble/brmcp/commit/25428bb21992adbb0762ee7671e330ad13333d5c"
+        },
+        {
+          "sha": "6d0d13b4c903",
+          "message": "Open the ledger only when no billing backend is supplied",
+          "author": "karamble",
+          "date": "2026-07-05T10:11:55Z",
+          "url": "https://github.com/karamble/brmcp/commit/6d0d13b4c90327d794822152acfc989e6c78ecfc"
+        },
+        {
+          "sha": "33a22a3cde04",
+          "message": "Restructure the module into role packages",
+          "author": "karamble",
+          "date": "2026-07-05T10:10:43Z",
+          "url": "https://github.com/karamble/brmcp/commit/33a22a3cde04a67a91a583350ecea1ef5bcefb6c"
+        },
+        {
+          "sha": "25a82c8ce828",
+          "message": "Execute each tool call at most once per caller key",
+          "author": "karamble",
+          "date": "2026-07-02T21:11:20Z",
+          "url": "https://github.com/karamble/brmcp/commit/25a82c8ce828925732e08373cb2399c7e6d4d772"
+        },
+        {
+          "sha": "db3d98c90b61",
+          "message": "Settle payments with Bison Relay's native tip flow",
+          "author": "karamble",
+          "date": "2026-07-02T14:15:20Z",
+          "url": "https://github.com/karamble/brmcp/commit/db3d98c90b61516199558936e17a6e9f09fc2b3a"
+        },
+        {
+          "sha": "9e315d4b19a7",
+          "message": "Let tool handlers see the amount charged for the call",
+          "author": "karamble",
+          "date": "2026-07-02T11:42:23Z",
+          "url": "https://github.com/karamble/brmcp/commit/9e315d4b19a77a896b3a133039b559d4ffab4066"
+        },
+        {
+          "sha": "9edd3ebd193b",
+          "message": "Implement MCP over Bison Relay",
+          "author": "karamble",
+          "date": "2026-07-02T10:20:58Z",
+          "url": "https://github.com/karamble/brmcp/commit/9edd3ebd193b84e0ddfb8daec057b1eb80306921"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/brclientd",
+      "count": 22,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "c75fe652915d",
+          "message": "Track brmcp master for the dual-wire MCP bridge",
+          "author": "karamble",
+          "date": "2026-07-31T13:15:16Z",
+          "url": "https://github.com/karamble/brclientd/commit/c75fe652915dcfaa314f72aa4d660d06b3bbdc29"
+        },
+        {
+          "sha": "532092e957c0",
+          "message": "Page chat history after filtering, not before",
+          "author": "karamble",
+          "date": "2026-07-29T22:03:03Z",
+          "url": "https://github.com/karamble/brclientd/commit/532092e957c0cef74ad1c2e899e531f17a9415bd"
+        },
+        {
+          "sha": "90ab4b6a6253",
+          "message": "Clear a group chat's local history",
+          "author": "karamble",
+          "date": "2026-07-26T21:30:16Z",
+          "url": "https://github.com/karamble/brclientd/commit/90ab4b6a62535052ba634280c34c356bd2bc20fb"
+        },
+        {
+          "sha": "a2bd8b933ce7",
+          "message": "Record tip outcomes on the MCP bridge spend log",
+          "author": "karamble",
+          "date": "2026-07-20T16:16:07Z",
+          "url": "https://github.com/karamble/brclientd/commit/a2bd8b933ce76f39cfd326acb7c7d35b7ed2beae"
+        },
+        {
+          "sha": "8e5be90d465e",
+          "message": "Let a docked service host resources and mint LN invoices",
+          "author": "karamble",
+          "date": "2026-07-18T10:28:12Z",
+          "url": "https://github.com/karamble/brclientd/commit/8e5be90d465eab88bf71d707b86214b2bef10add"
+        },
+        {
+          "sha": "b2b327d22444",
+          "message": "Keep the test relay's paid RVs under its temp root",
+          "author": "karamble",
+          "date": "2026-07-09T14:22:57Z",
+          "url": "https://github.com/karamble/brclientd/commit/b2b327d22444508796f23978d6c5141bf43f5681"
+        },
+        {
+          "sha": "8a64b332de5d",
+          "message": "Add an end-to-end harness running two daemons against a local relay",
+          "author": "karamble",
+          "date": "2026-07-09T14:20:20Z",
+          "url": "https://github.com/karamble/brclientd/commit/8a64b332de5d2bf53a6d912c6b36b7631e02a186"
+        },
+        {
+          "sha": "d499ae8670b2",
+          "message": "Support a free payment scheme and direct relay connections",
+          "author": "karamble",
+          "date": "2026-07-09T14:20:20Z",
+          "url": "https://github.com/karamble/brclientd/commit/d499ae8670b2a1918e4fe27660f2b3728e01831a"
+        },
+        {
+          "sha": "bd0786b5bfcd",
+          "message": "Add a runner for the upstream end-to-end suite",
+          "author": "karamble",
+          "date": "2026-07-09T14:20:20Z",
+          "url": "https://github.com/karamble/brclientd/commit/bd0786b5bfcd1560d01ae3c7cdde3a9d92dc6882"
+        },
+        {
+          "sha": "226151427076",
+          "message": "Let hosted pages reuse received chat embeds",
+          "author": "karamble",
+          "date": "2026-07-09T10:38:41Z",
+          "url": "https://github.com/karamble/brclientd/commit/22615142707696772ad2cb2973476ce70be5ed4f"
+        },
+        {
+          "sha": "ee32339b979f",
+          "message": "Update brmcp",
+          "author": "karamble",
+          "date": "2026-07-05T11:22:23Z",
+          "url": "https://github.com/karamble/brclientd/commit/ee32339b979f459487caed433d7e19df04d63e22"
+        },
+        {
+          "sha": "22d6dffae178",
+          "message": "Adopt the brmcp bridge package",
+          "author": "karamble",
+          "date": "2026-07-05T10:44:38Z",
+          "url": "https://github.com/karamble/brclientd/commit/22d6dffae1786157aa0cb0241bdaa8c6cd08aa74"
+        },
+        {
+          "sha": "21da2789bc22",
+          "message": "Document the MCP surfaces in the RPC glossary",
+          "author": "karamble",
+          "date": "2026-07-03T22:03:26Z",
+          "url": "https://github.com/karamble/brclientd/commit/21da2789bc2251cd61359c85ad71a8eb5b6d1e8b"
+        },
+        {
+          "sha": "f18856ccd895",
+          "message": "Document the MCP listener option in the sample config",
+          "author": "karamble",
+          "date": "2026-07-03T21:31:25Z",
+          "url": "https://github.com/karamble/brclientd/commit/f18856ccd89588156a59a6fe5c1fd9a9badc47e0"
+        },
+        {
+          "sha": "51d06929ca99",
+          "message": "Move the MCP listener address into the config file",
+          "author": "karamble",
+          "date": "2026-07-03T19:51:04Z",
+          "url": "https://github.com/karamble/brclientd/commit/51d06929ca993810daf63fbf0417aa49d78c06df"
+        },
+        {
+          "sha": "6bb3a5a55a88",
+          "message": "Reuse one idempotency key across tool call retries",
+          "author": "karamble",
+          "date": "2026-07-02T21:12:12Z",
+          "url": "https://github.com/karamble/brclientd/commit/6bb3a5a55a880d95948a9305b4f0e02a3fdc0c40"
+        },
+        {
+          "sha": "bfa59c9d3399",
+          "message": "Hide MCP protocol frames from chat",
+          "author": "karamble",
+          "date": "2026-07-02T15:16:56Z",
+          "url": "https://github.com/karamble/brclientd/commit/bfa59c9d33991891232e6ba5ce84cf5451323cc7"
+        },
+        {
+          "sha": "d21277046d22",
+          "message": "Settle MCP tool payments through the Bison Relay tip flow",
+          "author": "karamble",
+          "date": "2026-07-02T15:16:56Z",
+          "url": "https://github.com/karamble/brclientd/commit/d21277046d22fb8dd0d51904629070291374fe21"
+        },
+        {
+          "sha": "010add3bba80",
+          "message": "Bridge MCP agents to services hosted on Bison Relay",
+          "author": "karamble",
+          "date": "2026-07-02T11:44:14Z",
+          "url": "https://github.com/karamble/brclientd/commit/010add3bba80b46bc4e2fbf50ac709af006f7bad"
+        },
+        {
+          "sha": "f2e0715087a8",
+          "message": "Add documentation and rework the README",
+          "author": "karamble",
+          "date": "2026-07-03T22:00:05Z",
+          "url": "https://github.com/karamble/brclientd/commit/f2e0715087a83fd285381bd2be549b3aba1ef7bd"
+        },
+        {
+          "sha": "cdc33d139a3e",
+          "message": "Write a documented default config file on first run",
+          "author": "karamble",
+          "date": "2026-07-03T21:30:11Z",
+          "url": "https://github.com/karamble/brclientd/commit/cdc33d139a3ef070e2b6311a86a6dcc6f7e9b5c1"
+        },
+        {
+          "sha": "c214bc9d0122",
+          "message": "Expose Bison Relay behavior and tuning settings (#2)",
+          "author": "karamble",
+          "date": "2026-07-01T14:52:03Z",
+          "url": "https://github.com/karamble/brclientd/commit/c214bc9d012237297b3ae7c0381fbae1b30c5881"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/braibot",
+      "count": 18,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "4b039c5cd6be",
+          "message": "Remove deprecated fal models star-vector and luma-dream-machine",
+          "author": "karamble",
+          "date": "2026-07-12T20:23:34Z",
+          "url": "https://github.com/karamble/braibot/commit/4b039c5cd6be5faf1e2cadf25f5c5dd511d64dae"
+        },
+        {
+          "sha": "ca84be645ab7",
+          "message": "Add operator admin tools to the MCP surface",
+          "author": "karamble",
+          "date": "2026-07-08T09:33:42Z",
+          "url": "https://github.com/karamble/braibot/commit/ca84be645ab7f580bb2ec06d0d94b172136d7f9b"
+        },
+        {
+          "sha": "d78d0a5c9eb6",
+          "message": "Update satfetch",
+          "author": "karamble",
+          "date": "2026-07-07T20:33:24Z",
+          "url": "https://github.com/karamble/braibot/commit/d78d0a5c9eb6160392bea9e62ae272de872ce321"
+        },
+        {
+          "sha": "6ba25b58bdc7",
+          "message": "Default satellite images to jpeg",
+          "author": "karamble",
+          "date": "2026-07-07T13:55:14Z",
+          "url": "https://github.com/karamble/braibot/commit/6ba25b58bdc7149305851b7a98298e04be371b2a"
+        },
+        {
+          "sha": "c41bca298712",
+          "message": "Add satellite imagery tools for AI agents",
+          "author": "karamble",
+          "date": "2026-07-07T13:07:01Z",
+          "url": "https://github.com/karamble/braibot/commit/c41bca298712177cfbccf9dd88cf9cf97261e9bb"
+        },
+        {
+          "sha": "e44725216aa2",
+          "message": "Update brmcp",
+          "author": "karamble",
+          "date": "2026-07-06T22:19:54Z",
+          "url": "https://github.com/karamble/braibot/commit/e44725216aa27571cc516a2f9a35f1d120acf301"
+        },
+        {
+          "sha": "657a2d198e4e",
+          "message": "Update brmcp",
+          "author": "karamble",
+          "date": "2026-07-06T22:15:45Z",
+          "url": "https://github.com/karamble/braibot/commit/657a2d198e4e9728cd190e2dcebd62228cd71fb4"
+        },
+        {
+          "sha": "5edb1308a5ae",
+          "message": "Register the bot's tools at brmcpdir directories",
+          "author": "karamble",
+          "date": "2026-07-06T21:34:26Z",
+          "url": "https://github.com/karamble/braibot/commit/5edb1308a5ae38a012a092ec5d203dd6cc7e44a3"
+        },
+        {
+          "sha": "ce5d09e3929a",
+          "message": "Deduplicate tip credits",
+          "author": "karamble",
+          "date": "2026-07-05T11:21:56Z",
+          "url": "https://github.com/karamble/braibot/commit/ce5d09e3929a84ec8fe303dd35a2025e905c3a27"
+        },
+        {
+          "sha": "73387635276d",
+          "message": "Update to the restructured brmcp module",
+          "author": "karamble",
+          "date": "2026-07-05T10:44:36Z",
+          "url": "https://github.com/karamble/braibot/commit/73387635276dd1d3b049f8cc6501e12284a26234"
+        },
+        {
+          "sha": "cc8b05b01c20",
+          "message": "Update the MCP harness for call deduplication",
+          "author": "karamble",
+          "date": "2026-07-02T21:12:29Z",
+          "url": "https://github.com/karamble/braibot/commit/cc8b05b01c20887d8f5990dd229aa97b18248082"
+        },
+        {
+          "sha": "6159cad12943",
+          "message": "Add stock market tools for AI agents",
+          "author": "karamble",
+          "date": "2026-07-02T17:15:18Z",
+          "url": "https://github.com/karamble/braibot/commit/6159cad129436450a41e560e8d747a44c7707052"
+        },
+        {
+          "sha": "6d305434de9e",
+          "message": "Complete the speech text caps and pricing help text",
+          "author": "karamble",
+          "date": "2026-07-02T16:02:03Z",
+          "url": "https://github.com/karamble/braibot/commit/6d305434de9ecb8f8a842f46716231d0b2066db8"
+        },
+        {
+          "sha": "f72bb7c91ae1",
+          "message": "Price every model for margin and bound costly request options",
+          "author": "karamble",
+          "date": "2026-07-02T15:57:17Z",
+          "url": "https://github.com/karamble/braibot/commit/f72bb7c91ae1f63c1753225bc9d8b33e916c4835"
+        },
+        {
+          "sha": "b0a19163c707",
+          "message": "Drop the Lightning node settings for MCP payments",
+          "author": "karamble",
+          "date": "2026-07-02T15:17:11Z",
+          "url": "https://github.com/karamble/braibot/commit/b0a19163c707352add03f29a8a57f25f8b284371"
+        },
+        {
+          "sha": "e74fa2f343f1",
+          "message": "Serve the generation tools to MCP agents over Bison Relay",
+          "author": "karamble",
+          "date": "2026-07-02T11:43:30Z",
+          "url": "https://github.com/karamble/braibot/commit/e74fa2f343f1144602164c0d9d68c6d3e7ee071e"
+        },
+        {
+          "sha": "f6528db78c19",
+          "message": "fix veo2 duration format to fal.ai s-suffixed enum",
+          "author": "karamble",
+          "date": "2026-07-01T20:12:20Z",
+          "url": "https://github.com/karamble/braibot/commit/f6528db78c195afbd09b0a65058f8e12a5fed996"
+        },
+        {
+          "sha": "e378d6da542e",
+          "message": "add nano-banana-2 + seedance-2.0-fast-image models; fix fal.ai endpoint paths and stale enums",
+          "author": "karamble",
+          "date": "2026-07-01T20:01:48Z",
+          "url": "https://github.com/karamble/braibot/commit/e378d6da542e45a4111d81f6314774aafd9fb41b"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/402sellerkit",
+      "count": 12,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "c1533b150acd",
+          "message": "seam: MCPSite + ChallengeMCP/VerifyMCP - endpoint-URL wire, per-tool bind",
+          "author": "karamble",
+          "date": "2026-07-15T01:35:23Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/c1533b150acdadf56f153fd547b0760304a8fd0a"
+        },
+        {
+          "sha": "b27bd8453255",
+          "message": "Complete the seam: per-call composer + SQL seenrefs in core, PerCallRail on dcr402/x402usdc/fake, dual-method variable top-up on dcr402 (lightning + onchain), reference services exercise all three shapes",
+          "author": "karamble",
+          "date": "2026-07-13T18:33:55Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/b27bd8453255ed8b76e6f519b413134169c371a4"
+        },
+        {
+          "sha": "a3eaa0dad5c0",
+          "message": "Add GitHub Actions CI, prepared for public release",
+          "author": "karamble",
+          "date": "2026-07-12T23:41:28Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/a3eaa0dad5c09433e4b3146dab08597572277e60"
+        },
+        {
+          "sha": "72edb5116ff7",
+          "message": "Add dcr402 NewWithBackend + a full offline 402->settle test",
+          "author": "karamble",
+          "date": "2026-07-12T23:30:53Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/72edb5116ff7b467fd4c54192df23f2c2c56451e"
+        },
+        {
+          "sha": "d594e0ee2962",
+          "message": "Wire dcr402svc: a reference Lightning service settling in-process",
+          "author": "karamble",
+          "date": "2026-07-12T23:06:43Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/d594e0ee29620f71bd9cd8496abd40c4c60ff701"
+        },
+        {
+          "sha": "8cbca4b0e1ca",
+          "message": "Wire x402svc: a reference USDC service against a self-hosted facilitator",
+          "author": "karamble",
+          "date": "2026-07-12T23:00:42Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/8cbca4b0e1ca9dea214b85cec8689572a97dd703"
+        },
+        {
+          "sha": "b47a73eb8f81",
+          "message": "Build the facilitator verify/settle/supported client in core",
+          "author": "karamble",
+          "date": "2026-07-12T22:49:55Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/b47a73eb8f81d7a89e710c46dd2228f34ae1eab1"
+        },
+        {
+          "sha": "b04800e033b1",
+          "message": "Build the discovery bazaar submit client in core",
+          "author": "karamble",
+          "date": "2026-07-12T22:46:02Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/b04800e033b192cafb2a5558b911f2094674a7fd"
+        },
+        {
+          "sha": "0db086fbdf83",
+          "message": "Extract the shared dual-envelope merge into present/challenge",
+          "author": "karamble",
+          "date": "2026-07-12T22:39:22Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/0db086fbdf8375e6098a36ff0fe25567253c21a7"
+        },
+        {
+          "sha": "fdb585fb72d3",
+          "message": "Build the x402usdc rail wrapping the x402-foundation SDK",
+          "author": "karamble",
+          "date": "2026-07-12T22:30:31Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/fdb585fb72d33aa92cea6ea47c4ee8290e2fb95a"
+        },
+        {
+          "sha": "fec3ba7b913f",
+          "message": "Build the real dcr402 rail wrapping dcr402/lib",
+          "author": "karamble",
+          "date": "2026-07-12T22:22:04Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/fec3ba7b913f2bb007c456c2e39207cb6fc38fa4"
+        },
+        {
+          "sha": "0e6cd75f5d73",
+          "message": "Scaffold 402sellerkit: seam, prices, fake rail, and the reference service",
+          "author": "karamble",
+          "date": "2026-07-12T22:08:31Z",
+          "url": "https://github.com/karamble/402sellerkit/commit/0e6cd75f5d731b211bac07b11cee918977fdea2b"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr-ts",
+      "count": 11,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "487917104fdb",
+          "message": "Use vitest 3.2.7, not 4, so the audit fix does not cost Node 18",
+          "author": "jzbz",
+          "date": "2026-07-31T05:35:05Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/487917104fdb31bb341d5da42470c3fce2631318"
+        },
+        {
+          "sha": "89ee8abfd509",
+          "message": "Throw typed errors, and fix the CI audit failure",
+          "author": "jzbz",
+          "date": "2026-07-31T05:30:37Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/89ee8abfd50924d0676eae09d32c794b434c2a4b"
+        },
+        {
+          "sha": "b219755b690e",
+          "message": "Decode pay-to-pubkey addresses for all three signature suites, fix packaging",
+          "author": "jzbz",
+          "date": "2026-07-31T05:18:58Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/b219755b690e523bb2e6fb61aeecf2ad7a131b31"
+        },
+        {
+          "sha": "8242518e93c4",
+          "message": "Fix the regressions a second audit found, and correct two false claims",
+          "author": "jzbz",
+          "date": "2026-07-31T05:10:10Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/8242518e93c467957e702886796d1728222d9751"
+        },
+        {
+          "sha": "42e849ed30a0",
+          "message": "Fix two regressions the derivation and memoization changes introduced",
+          "author": "jzbz",
+          "date": "2026-07-30T04:35:40Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/42e849ed30a0a181e6279aa6b8607d47e0816fe7"
+        },
+        {
+          "sha": "fae12d0855ed",
+          "message": "Optimize the hot paths, with every change measured",
+          "author": "jzbz",
+          "date": "2026-07-30T03:54:52Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/fae12d0855ed1777640503d55699f770d2bf9e3e"
+        },
+        {
+          "sha": "9abfc7493652",
+          "message": "Add the consensus guards and input bounds dcrd applies",
+          "author": "jzbz",
+          "date": "2026-07-30T03:42:19Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/9abfc7493652490902d1c92df38c2b5e4aaf8f6a"
+        },
+        {
+          "sha": "351e1946bda2",
+          "message": "Fix Buffer aliasing, unvalidated public keys, a wrong sentinel and non-minimal pushes",
+          "author": "jzbz",
+          "date": "2026-07-30T03:25:01Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/351e1946bda2b7ecdf8f2a43346d94f98a06909f"
+        },
+        {
+          "sha": "33317c5b91e8",
+          "message": "Derive hardened children the Decred way, not strict BIP32",
+          "author": "jzbz",
+          "date": "2026-07-30T03:15:21Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/33317c5b91e863a9c27b3237f66ec1a1fe4f73a7"
+        },
+        {
+          "sha": "b0adcca51007",
+          "message": "Resync vectorgen with the fixture and pin the untested surfaces",
+          "author": "jzbz",
+          "date": "2026-07-30T03:07:36Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/b0adcca5100712317a127b5d7130bcd13f135f44"
+        },
+        {
+          "sha": "10b4c5e2536f",
+          "message": "Initial commit: dcr-ts, Decred primitives for TypeScript",
+          "author": "jzbz",
+          "date": "2026-07-07T12:20:28Z",
+          "url": "https://github.com/jzbz/dcr-ts/commit/10b4c5e2536f44cd979d53d039301a3c428b3039"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/dcr-rs",
+      "count": 9,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "39015c46a8f5",
+          "message": "hd: never strip the master key's leading zeros",
+          "author": "jzbz",
+          "date": "2026-07-31T06:04:49Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/39015c46a8f53b2150529d4772ca9b7843ee8c65"
+        },
+        {
+          "sha": "5f9490669c49",
+          "message": "hd: match dcrd's hardened derivation; prove input ownership at review",
+          "author": "jzbz",
+          "date": "2026-07-30T02:48:26Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/5f9490669c499ddc2bb8f3133892f680f9a723d3"
+        },
+        {
+          "sha": "9db45797ffd4",
+          "message": "airgap: format version 3 -- byte-string CBOR, prefix-only funding txs",
+          "author": "jzbz",
+          "date": "2026-07-30T02:15:48Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/9db45797ffd41ac5af3576c6d3b05036ec0272bb"
+        },
+        {
+          "sha": "89932d47685e",
+          "message": "Fix airgap review overflow, tighten tx parsing, cut signing to O(N)",
+          "author": "jzbz",
+          "date": "2026-07-30T02:05:41Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/89932d47685ea40d8617ca36ad17ad9e43aff4a2"
+        },
+        {
+          "sha": "14b624a5d8b0",
+          "message": "airgap: format version 2 -- verify input amounts, prove change ownership",
+          "author": "jzbz",
+          "date": "2026-07-30T01:18:33Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/14b624a5d8b0683e17560a73e29f2b78971c0db0"
+        },
+        {
+          "sha": "fd32c1a16827",
+          "message": "Fix rustfmt violation in fp_compat test",
+          "author": "jzbz",
+          "date": "2026-07-03T11:22:25Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/fd32c1a16827692c5a751f26a174ae8f3b609899"
+        },
+        {
+          "sha": "e87d4569883b",
+          "message": "Airgap: optional account_fp + structural validate()",
+          "author": "jzbz",
+          "date": "2026-07-03T11:10:59Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/e87d4569883bfd589ffbd95592e5e2a5d0c744fa"
+        },
+        {
+          "sha": "c8d25078ba07",
+          "message": "Harden key hygiene, amount checks, and signer validation",
+          "author": "jzbz",
+          "date": "2026-07-03T09:56:28Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/c8d25078ba07f9fe01f9718d2ee2195906f7c5b2"
+        },
+        {
+          "sha": "9f3902adc3ee",
+          "message": "Initial release: Decred primitives library",
+          "author": "jzbz",
+          "date": "2026-07-02T15:08:50Z",
+          "url": "https://github.com/jzbz/dcr-rs/commit/9f3902adc3ee5a1962a479d8bece3028be81fef9"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/paper.dcr.pw",
+      "count": 4,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "28916e3ee884",
+          "message": "Rebuild against dcr-ts with the hardened-derivation fix",
+          "author": "jzbz",
+          "date": "2026-07-31T05:49:07Z",
+          "url": "https://github.com/jzbz/paper.dcr.pw/commit/28916e3ee884b53951ecef84af82fbe0671a0d3c"
+        },
+        {
+          "sha": "c4946b553ef9",
+          "message": "Fix startup self-test to expect the corrected WIF",
+          "author": "jzbz",
+          "date": "2026-07-07T13:10:08Z",
+          "url": "https://github.com/jzbz/paper.dcr.pw/commit/c4946b553ef90acb98c98891d914a3d47503d50b"
+        },
+        {
+          "sha": "81904dc99340",
+          "message": "Back the paper-wallet key engine with dcr-ts",
+          "author": "jzbz",
+          "date": "2026-07-07T13:03:25Z",
+          "url": "https://github.com/jzbz/paper.dcr.pw/commit/81904dc9934065e6473acb194a753e7380551135"
+        },
+        {
+          "sha": "e526e0f7accd",
+          "message": "Harden for production: self-test, CSP, and UI fixes",
+          "author": "jzbz",
+          "date": "2026-07-02T06:23:11Z",
+          "url": "https://github.com/jzbz/paper.dcr.pw/commit/e526e0f7accdaf07dd5f035d50a29ddadf540015"
+        }
+      ]
+    },
+    {
+      "repo": "karamble/dcr402",
+      "count": 3,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "f4a8559d89e1",
+          "message": "mcp: advertise the seller endpoint URL; bazaar catalogs (url, toolName)",
+          "author": "karamble",
+          "date": "2026-07-15T01:34:45Z",
+          "url": "https://github.com/karamble/dcr402/commit/f4a8559d89e15251a5f9145809ead98820005107"
+        },
+        {
+          "sha": "ad586526bc5d",
+          "message": "bazaar: add Docker image and compose for self-hosting",
+          "author": "karamble",
+          "date": "2026-07-14T14:22:35Z",
+          "url": "https://github.com/karamble/dcr402/commit/ad586526bc5d670dcbccceead649194150f45ee2"
+        },
+        {
+          "sha": "30a0f8f0cd42",
+          "message": "Initial release",
+          "author": "karamble",
+          "date": "2026-07-14T13:59:05Z",
+          "url": "https://github.com/karamble/dcr402/commit/30a0f8f0cd4298c7b435e7c1089c75f60c008994"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/decrediton-flatpak",
+      "count": 2,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "d69c056548fb",
+          "message": "Add margin and rounded corners to icon per Flathub quality guidelines",
+          "author": "jzbz",
+          "date": "2026-07-02T06:18:30Z",
+          "url": "https://github.com/jzbz/decrediton-flatpak/commit/d69c056548fb6f07d23e1c8d5640c6c5ea96f16a"
+        },
+        {
+          "sha": "c8c7ee9f29d4",
+          "message": "Enable Trezor USB access and tighten sandbox for Flathub",
+          "author": "jzbz",
+          "date": "2026-07-02T06:10:21Z",
+          "url": "https://github.com/jzbz/decrediton-flatpak/commit/c8c7ee9f29d41261f2ebe0101088bb60151b7ac5"
+        }
+      ]
+    },
+    {
+      "repo": "jzbz/decred.zip",
+      "count": 1,
+      "authors": [
+        "jzbz"
+      ],
+      "shown": [
+        {
+          "sha": "cbbf633becb4",
+          "message": "Add paper.dcr.pw paper wallet generator",
+          "author": "jzbz",
+          "date": "2026-07-07T12:36:52Z",
+          "url": "https://github.com/jzbz/decred.zip/commit/cbbf633becb4e6deb16493317711c81067ffa1b1"
+        }
+      ]
+    }
+  ],
+  "releases": [],
+  "newRepos": [
+    {
+      "name": "jzbz/dcroxide",
+      "description": "A from-scratch Rust implementation of the Decred full-node daemon",
+      "createdAt": "2026-07-07T12:04:15Z",
+      "url": "https://github.com/jzbz/dcroxide"
+    },
+    {
+      "name": "jzbz/dcr-rs",
+      "description": "Decred (DCR) primitives for Rust",
+      "createdAt": "2026-07-02T14:52:52Z",
+      "url": "https://github.com/jzbz/dcr-rs"
+    },
+    {
+      "name": "jzbz/dcr-ts",
+      "description": "Decred (DCR) primitives for TypeScript",
+      "createdAt": "2026-07-07T12:02:25Z",
+      "url": "https://github.com/jzbz/dcr-ts"
+    },
+    {
+      "name": "karamble/dcr402",
+      "description": "Decred payment rail for HTTP APIs and MCP servers: L402 mechanics inside the x402 v2 envelope",
+      "createdAt": "2026-07-10T21:33:17Z",
+      "url": "https://github.com/karamble/dcr402"
+    },
+    {
+      "name": "karamble/402sellerkit",
+      "description": "Reusable multi-rail x402/L402/dcr402 seller framework",
+      "createdAt": "2026-07-12T23:48:13Z",
+      "url": "https://github.com/karamble/402sellerkit"
+    },
+    {
+      "name": "karamble/brmcp",
+      "description": "Model Context Protocol over Bison Relay",
+      "createdAt": "2026-07-02T10:21:00Z",
+      "url": "https://github.com/karamble/brmcp"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "karamble",
+      "pullRequests": 6,
+      "commits": 117
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 1,
+      "commits": 67
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 23,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 22,
+      "commits": 0
+    },
+    {
+      "login": "allocz",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "valery-osheter-cb",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

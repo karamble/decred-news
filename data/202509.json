@@ -1,0 +1,603 @@
+{
+  "month": "2025-09",
+  "from": "2025-09-01",
+  "to": "2025-09-30",
+  "harvestedAt": "2026-12-26T03:13:30Z",
+  "chain": {
+    "heightStart": 1006090,
+    "heightEnd": 1014732,
+    "blocks": 8643,
+    "transactions": 157331,
+    "ticketsBought": 44589,
+    "votes": 43162,
+    "revocations": 347,
+    "issuedDcr": 52707.25,
+    "supplyEndDcr": 17109001.86616567,
+    "feesDcr": 67.03,
+    "ticketPriceStartDcr": 228.33746463,
+    "ticketPriceEndDcr": 264.15240677,
+    "ticketPriceMinDcr": 206.67393067,
+    "ticketPriceMaxDcr": 351.14481126,
+    "ticketPoolStart": 40530,
+    "ticketPoolEnd": 41780,
+    "difficultyChangePct": 1.4
+  },
+  "treasury": [
+    {
+      "kind": "TSpend",
+      "height": 1012032,
+      "date": "2025-09-21",
+      "amountDcr": 5159.24,
+      "txid": "36e4e2c03d6f3b8398bf78bdef8aeeedb210fb2056d46321a5315714e2b380fd",
+      "url": "https://data.dcr.pw/tx/36e4e2c03d6f3b8398bf78bdef8aeeedb210fb2056d46321a5315714e2b380fd"
+    }
+  ],
+  "proposals": [
+    {
+      "token": "fe1cafe63c37d967",
+      "name": "Tatanka Mesh Protocol in Production",
+      "author": "martonp",
+      "domain": "development",
+      "amountUsd": 150000,
+      "event": "published",
+      "date": "2025-09-30",
+      "url": "https://proposals.decred.org/record/fe1cafe63c37d967",
+      "summary": "The Tatanka Mesh network has been in development for some time, with proof-of-concept implementations already completed across the stack. The goal of this proposal is to bring the mesh protocol to production readiness through a focused effort. At the end of this proposal, there will be three key deliverables:\n\n* A formal specification\n* The Tatanka Mesh Node (*tatanka*) executable\n* The Tatanka Mesh Client (*tanka*) library\n\nThe Tatanka Mesh is an opaque messaging network that provides clients with essential services. These services enable the development of applications on top of the mesh, without the nodes being aware of the application logic. The first such application, of course, will be an atomic-swap based decentralized exchange, with others like Decred ticket splitting also planned. However, this proposal focuses solely on delivering a robust base protocol and does not address these applications. A separate proposal from Buck, detailing applications built on this protocol, will follow shortly (in 1-2 months).\n\n## Requirements of the Tatanka Node\n\nThe *tatanka* node joins a permissioned mesh of nodes that share data among themselves and provides an API for clients to access t..."
+    },
+    {
+      "token": "8f9d666678cea51b",
+      "name": "Schnorr Pong: Finalization & Retroactive Billing",
+      "author": "vctt",
+      "domain": "development",
+      "amountUsd": 7900,
+      "event": "published",
+      "date": "2025-09-30",
+      "url": "https://proposals.decred.org/record/8f9d666678cea51b",
+      "summary": "## Introduction\n\nI submitted a [Pong proposal](https://proposals.decred.org/record/5895e70) last year. The game is now live on **testnet** with builds for [Windows and Linux](https://github.com/vctt94/pongbisonrelay/releases).\n\n### Home\n\n![pongui.png](22ea9e9ebb8d1f29ad058ee87dabcb88765e37c92a1004071f9b8184aec3d5dc)\n\n---\n\n### Pong Game View\n\n![ponggame.png](247f67d13482e8c88d992d95f75f8d1f3414c3e4d50a986785b5774e480359ed)\n\n---\n\n## Why am I submitting this proposal?\n\nThe [RPC settings](https://github.com/companyzero/bisonrelay/pull/664) required for Bison Relay (BR) authentication are merged but **not yet released** in BR.\n- Delays can happen and I'm sure the BR team is working hard on the next release, but this is out of my control.\n\nAs noted in my [Poker proposal](https://proposals.decred.org/record/f9d81c2), Pong ended up costing less than originally estimated.\n\nFrom the original **\\$13,500** budget, I invoiced **\\$7,100**.  \n**What I’m asking for now:**\n\nBecause the proposal period has ended, I can’t invoice under that record anymore. I’m requesting:\n- **$6,400** retroactive payment for the Schnorr-based Pong implementation (remaining amount from the original budget).\n- **$1,500..."
+    },
+    {
+      "token": "888fb30d17024513",
+      "name": "Native Mobile SPV Libraries + Ecosystem Growth for Decred via Unstoppable Wallet",
+      "author": "ddadybayo",
+      "domain": "development",
+      "amountUsd": 70000,
+      "event": "published",
+      "date": "2025-09-11",
+      "url": "https://proposals.decred.org/record/888fb30d17024513",
+      "summary": "## Intro\n\nThe [first proposal](https://proposals.decred.org/record/37e7353) reached quorum but did not pass (50/50 split). Based on community feedback, we have **reduced the budget**, **extended the timeline** and added a clear focus on **ecosystem visibility** for Decred. We believe this revised scope addresses the main concerns raised.  \n\n---\n\n## What\n\nThis proposal delivers:  \n\n1. **Native SPV Libraries**  \n   - Kotlin (Android) and Swift (iOS), production-grade, modular, and open-source under MIT license.  \n   - Designed specifically for mobile ecosystems with performance, reliability and long-term maintainability in mind.  \n\n2. **Integration into Unstoppable Wallet**  \n   - Create/restore wallet from seed  \n   - SPV sync with peers (no custodial APIs)  \n   - Send/receive transactions  \n   - Transaction history + custom node selection  \n   - QA & reproducible builds (WalletScrutiny, F-Droid, Play Store, App Store).  \n\n3. **Ecosystem Growth**  \n   - Decred will receive consistent visibility inside Unstoppable’s privacy coin ecosystem (Monero, Zcash, Dash).  \n   - We will dedicate effort to PR reach, campaign impressions and engagement in privacy communities to boost awareness.  ..."
+    },
+    {
+      "token": "888fb30d17024513",
+      "name": "Native Mobile SPV Libraries + Ecosystem Growth for Decred via Unstoppable Wallet",
+      "author": "ddadybayo",
+      "domain": "development",
+      "amountUsd": 70000,
+      "event": "vote started",
+      "date": "2025-09-19",
+      "url": "https://proposals.decred.org/record/888fb30d17024513",
+      "summary": "## Intro\n\nThe [first proposal](https://proposals.decred.org/record/37e7353) reached quorum but did not pass (50/50 split). Based on community feedback, we have **reduced the budget**, **extended the timeline** and added a clear focus on **ecosystem visibility** for Decred. We believe this revised scope addresses the main concerns raised.  \n\n---\n\n## What\n\nThis proposal delivers:  \n\n1. **Native SPV Libraries**  \n   - Kotlin (Android) and Swift (iOS), production-grade, modular, and open-source under MIT license.  \n   - Designed specifically for mobile ecosystems with performance, reliability and long-term maintainability in mind.  \n\n2. **Integration into Unstoppable Wallet**  \n   - Create/restore wallet from seed  \n   - SPV sync with peers (no custodial APIs)  \n   - Send/receive transactions  \n   - Transaction history + custom node selection  \n   - QA & reproducible builds (WalletScrutiny, F-Droid, Play Store, App Store).  \n\n3. **Ecosystem Growth**  \n   - Decred will receive consistent visibility inside Unstoppable’s privacy coin ecosystem (Monero, Zcash, Dash).  \n   - We will dedicate effort to PR reach, campaign impressions and engagement in privacy communities to boost awareness.  ..."
+    },
+    {
+      "token": "888fb30d17024513",
+      "name": "Native Mobile SPV Libraries + Ecosystem Growth for Decred via Unstoppable Wallet",
+      "author": "ddadybayo",
+      "domain": "development",
+      "amountUsd": 70000,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 13087,
+      "no": 15616,
+      "approvalPct": 45.6,
+      "turnoutPct": 71.9,
+      "quorumMet": true,
+      "date": "2025-09-27",
+      "url": "https://proposals.decred.org/record/888fb30d17024513",
+      "summary": "## Intro\n\nThe [first proposal](https://proposals.decred.org/record/37e7353) reached quorum but did not pass (50/50 split). Based on community feedback, we have **reduced the budget**, **extended the timeline** and added a clear focus on **ecosystem visibility** for Decred. We believe this revised scope addresses the main concerns raised.  \n\n---\n\n## What\n\nThis proposal delivers:  \n\n1. **Native SPV Libraries**  \n   - Kotlin (Android) and Swift (iOS), production-grade, modular, and open-source under MIT license.  \n   - Designed specifically for mobile ecosystems with performance, reliability and long-term maintainability in mind.  \n\n2. **Integration into Unstoppable Wallet**  \n   - Create/restore wallet from seed  \n   - SPV sync with peers (no custodial APIs)  \n   - Send/receive transactions  \n   - Transaction history + custom node selection  \n   - QA & reproducible builds (WalletScrutiny, F-Droid, Play Store, App Store).  \n\n3. **Ecosystem Growth**  \n   - Decred will receive consistent visibility inside Unstoppable’s privacy coin ecosystem (Monero, Zcash, Dash).  \n   - We will dedicate effort to PR reach, campaign impressions and engagement in privacy communities to boost awareness.  ..."
+    },
+    {
+      "token": "37e735341b917c04",
+      "name": "Production-Grade Mobile SPV Support for Decred via Unstoppable Wallet",
+      "author": "ddadybayo",
+      "domain": "development",
+      "amountUsd": 100000,
+      "event": "vote ended",
+      "outcome": "rejected",
+      "yes": 8709,
+      "no": 8521,
+      "approvalPct": 50.5,
+      "turnoutPct": 42.5,
+      "quorumMet": true,
+      "date": "2025-09-08",
+      "url": "https://proposals.decred.org/record/37e735341b917c04",
+      "summary": "## What\n\nDecred currently lacks actively maintained, production-grade SPV libraries for native mobile platforms. The previous dcrios/dcrandroid libraries are outdated, unmaintained, and difficult to integrate into modern wallets.\n\nThis proposal will deliver:\n\n- Two fully native, well-documented SPV libraries — one in **Swift** (iOS) and one in **Kotlin** (Android)\n- Full integration of Decred into the **Unstoppable Wallet** (iOS & Android), a well-established, open-source mobile wallet\n\n## Why\n\nWhile Decred has a few wallets that offer SPV-like syncing, they are often built using non-native frameworks (such as React Native or Flutter), and suffer from limitations in performance, UX consistency, and deep OS integration.\n\nNone of these solutions offer:\n\n- Modular, open-source libraries suitable for reuse\n- Native implementations optimized for Swift and Kotlin ecosystems\n- Integration into a major wallet with an existing user base, reproducible builds, and strong privacy ethos\n\nThis proposal delivers exactly that and more.\n\nUnstoppable Wallet shares Decred’s values of **privacy**, **self-custody**, and **decentralized ownership**. We are committed to building tools for users who want ..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 721,
+      "title": "brseeder/brserver: use websockets",
+      "author": "dajohi",
+      "mergedAt": "2025-09-17T12:25:44Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/721"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 727,
+      "title": "postgres: use afterconnect",
+      "author": "dajohi",
+      "mergedAt": "2025-09-17T14:24:32Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/727"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 729,
+      "title": "seeder: refactor into own pkgs",
+      "author": "miki-totefu",
+      "mergedAt": "2025-09-25T14:30:05Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/729"
+    },
+    {
+      "repo": "decred/base58",
+      "number": 27,
+      "title": "Misc comment cleanup and doc links.",
+      "author": "davecgh",
+      "mergedAt": "2025-09-09T18:24:24Z",
+      "body": "This cleans up a few comments and adds doc links where appropriate.",
+      "url": "https://github.com/decred/base58/pull/27"
+    },
+    {
+      "repo": "decred/base58",
+      "number": 26,
+      "title": "multi: Build updates for Go 1.25.",
+      "author": "davecgh",
+      "mergedAt": "2025-09-09T18:26:50Z",
+      "body": "This consists of several commits to update the CI for Go 1.25. It also takes the opportunity to bump to the latest linter and action versions.\n\nIn particular:\n\n- Run tests in parallel.\n- build: Update to latest action versions.\n  - actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8 # v5.0.0\n  -  actions/setup-go@44694675825211faa026b3c33043df3e48a5fa00 # v6.0.0\n- build: Update golangci-lint to v2.0.4.\n  - Adds several new linters as part of v2 upgrade\n- build: Test against Go 1.24 and Go 1.25.",
+      "url": "https://github.com/decred/base58/pull/26"
+    },
+    {
+      "repo": "decred/base58",
+      "number": 28,
+      "title": "Update to latest blake256 release.",
+      "author": "davecgh",
+      "mergedAt": "2025-09-09T19:44:30Z",
+      "body": "This updates the module to use the latest release of blake256 which includes a notable performance enhancement that ultimately results in around a 15-20% performance improvement for check decoding and encoding.      \n\n```\nname          old time/op   new time/op   delta\n--------------------------------------------------------------------\nCheckDecode    830ns ± 1%    671ns ± 1%   -19.17%  (p=0.000 n=10+9)\nCheckEncode   1.14µs ± 1%   0.96µs ± 2%   -15.23%  (p=0.000 n=10+10)\n```",
+      "url": "https://github.com/decred/base58/pull/28"
+    },
+    {
+      "repo": "decred/base58",
+      "number": 29,
+      "title": "Optimize decode for ~27-75% better performance.",
+      "author": "davecgh",
+      "mergedAt": "2025-09-10T18:44:45Z",
+      "body": "**This is rebased on #28**.\n\nThis optimizes the decode function to significantly improve its performance.\n\nIt accomplishes this by making the following overall changes:\n\n- uses uint32 words to reduce the total number of multiplications that need to be done\n- changes to a more efficient total size approximation which reduces the overall internal buffer sizes\n- employs a stack allocated array for the internal array when working with typical sizes\n- skips all leading zeros\n\nNote that there is in an additional heap allocation for larger inputs as compared to the existing code, but the overall perf...",
+      "url": "https://github.com/decred/base58/pull/29"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3511,
+      "title": "mixclient: Prevent busy looping with canceled local peers",
+      "author": "jrick",
+      "mergedAt": "2025-09-06T02:14:27Z",
+      "body": "When all local peers are canceled, and there are neither any other remote peers who have sent KEs for the active session, receiving KEs for the session from mixpool would immediately error instead of waiting for the context deadline, causing a busy loop repeatedly retrying the failing session.  This eventually corrects itself when the PRs are expired and removed from the mixpool, but until then the mixclient will churn the CPU and output millions of debug logs.\n\nOne way to prevent this is to return an error from the forLocalPeers and sendLocalPeerMsgs methods if there are no active local peers...",
+      "url": "https://github.com/decred/dcrd/pull/3511"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3512,
+      "title": "mixclient: Suppress ERR log for no active local peers",
+      "author": "jrick",
+      "mergedAt": "2025-09-08T14:01:25Z",
+      "body": "The mixing client behavior is now correct but can create logs at ERR level for a normal and properly handled situation.  Detect and return early without logging these errors below.",
+      "url": "https://github.com/decred/dcrd/pull/3512"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3342,
+      "title": "chore: fix problematic function name",
+      "author": "keeghcet",
+      "mergedAt": "2025-09-09T01:25:31Z",
+      "body": "fix problematic function name",
+      "url": "https://github.com/decred/dcrdex/pull/3342"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3341,
+      "title": "Update docker base images",
+      "author": "peterzen",
+      "mergedAt": "2025-09-09T01:43:30Z",
+      "body": "`buster` is EOL, updated docker run images to `bookworm`",
+      "url": "https://github.com/decred/dcrdex/pull/3341"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3343,
+      "title": "refactor: use maps.Copy for cleaner map handling",
+      "author": "fengyuchuanshen",
+      "mergedAt": "2025-09-15T02:29:15Z",
+      "body": "There is a [new function](https://pkg.go.dev/maps@go1.21.1#Copy) added in the go1.21 standard library, which can make the code more concise and easy to read.",
+      "url": "https://github.com/decred/dcrdex/pull/3343"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3345,
+      "title": "core: Fix panic on nil dex connection config",
+      "author": "martonp",
+      "mergedAt": "2025-09-18T00:46:00Z",
+      "url": "https://github.com/decred/dcrdex/pull/3345"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3346,
+      "title": "refactor: replace sort.Slice with slices.Sort for natural ordering",
+      "author": "zhoujiaweii",
+      "mergedAt": "2025-09-18T01:10:27Z",
+      "body": "There is a [new function](https://pkg.go.dev/slices#Sort) added in the go1.21 standard library, which can make the code more concise and easy to read.",
+      "url": "https://github.com/decred/dcrdex/pull/3346"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3281,
+      "title": "bisonw-desktop: follow-up upgrade changes",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-09-22T03:35:10Z",
+      "body": "This PR is a follow-up to #3264.\n\n1. Notifications work as expected (tested)\n2. Fix bug where `<null>` args were previously not ignored properly.\n3. Fix typo in comment.\n4. Create the StatusBar when the app finishes launching.\n5. Create the first WebView before the app finishes launching.\n6. Remove redundant/unused objective-c codes.",
+      "url": "https://github.com/decred/dcrdex/pull/3281"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3351,
+      "title": "refactor: omit unnecessary reassignment",
+      "author": "juejinyuxitu",
+      "mergedAt": "2025-09-25T02:05:02Z",
+      "body": "The new version of Go has been optimized, and variables do not need to be reassigned.\n\nFor more info: https://tip.golang.org/wiki/LoopvarExperiment#does-this-mean-i-dont-have-to-write-x--x-in-my-loops-anymore",
+      "url": "https://github.com/decred/dcrdex/pull/3351"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3344,
+      "title": "multi: Use bridging in market making",
+      "author": "martonp",
+      "mergedAt": "2025-09-25T02:05:35Z",
+      "body": "This PR introduces bridging functionality to enable arbitrage between DEX markets and CEXs on different chains. It allows bridging assets after withdrawals from the CEX and before deposits to the CEX. For example, if the DEX market uses USDC on Polygon but the target CEX only supports USDC on Ethereum, the market maker will bridge USDC from Polygon to Ethereum before depositing to the CEX.\n\nNote: Skip reviewing the UI code. I'm currently in the middle of rewriting the mmsettings page from scratch. It should be ready soon.\n\n**client/mm**\n\n- Updated `BotConfig` to include `CEXBaseID` and `CEXQuo...",
+      "url": "https://github.com/decred/dcrdex/pull/3344"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3353,
+      "title": "testing: Updated Firo block & transaction deserialization tests",
+      "author": "dev-warrior777",
+      "mergedAt": "2025-09-30T01:09:00Z",
+      "body": "- Improved server testing by adding a check of recent blocks post 0.14.14.0 hard fork up to 2025-09-26\n\t- Made a new, similar test for client deserialzation\n\nThese tests help with solving #3348",
+      "url": "https://github.com/decred/dcrdex/pull/3353"
+    },
+    {
+      "repo": "decred/dcrtime",
+      "number": 109,
+      "title": "dcrtime_dumpdb: Default to dumping JSON",
+      "author": "jrick",
+      "mergedAt": "2025-09-15T17:13:50Z",
+      "body": "Restoring requires the JSON dump, so default to dumping to JSON.\n\nUse -json=false to dump human readable output.",
+      "url": "https://github.com/decred/dcrtime/pull/109"
+    },
+    {
+      "repo": "decred/dcrtime",
+      "number": 110,
+      "title": "Change timestamp directories to use subdirectories.",
+      "author": "jrick",
+      "mergedAt": "2025-09-15T17:35:30Z",
+      "body": "A directory to store a new leveldb database is created for each anchor, which occurs hourly.  These directories were all rooted under the same directory. Eventually, this resulted in hitting the upper filesystem limit on the number of files or directories that can be contained within a single directory, causing dcrtimed to stop producing new anchors.\n\nTo fix this, we switch the directory format, itself a timestamp, from yyyymmdd.HHMMSS to yyyy-mm/dd/HHMMSS.  A filesystem.Walk call is now used instead of os.ReadDir to read or iterate through the timestamp directories.\n\nThis requires a manual da...",
+      "url": "https://github.com/decred/dcrtime/pull/110"
+    },
+    {
+      "repo": "decred/dcrtimegui",
+      "number": 161,
+      "title": "Add Chinese Translation",
+      "author": "decredclub",
+      "mergedAt": "2025-09-02T14:57:08Z",
+      "body": "The code has been readjusted, please check it",
+      "url": "https://github.com/decred/dcrtimegui/pull/161"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2520,
+      "title": "chore: Typos fix",
+      "author": "hustrust",
+      "mergedAt": "2025-09-03T01:34:16Z",
+      "body": "Typos fix",
+      "url": "https://github.com/decred/dcrwallet/pull/2520"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2519,
+      "title": "vsp: Ensure all tickets are processed.",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-03T14:31:34Z",
+      "body": "This fixes a bug where a batch of tickets added to the vsp client would not be fully processed if one of the tickets already had a confirmed fee.",
+      "url": "https://github.com/decred/dcrwallet/pull/2519"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2522,
+      "title": "Remove unnecessary code from feePayment",
+      "author": "jrick",
+      "mergedAt": "2025-09-03T15:50:46Z",
+      "body": "The fp variable is never nil by the time the defer runs so the nil check can be removed.\n\nIf this method is called concurrently with the same ticket hash, the newly created fp variable is never scheduled, so it doesn't need to be stopped.",
+      "url": "https://github.com/decred/dcrwallet/pull/2522"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2523,
+      "title": "Always set PoolSize in StakeInfo response.",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-04T13:00:21Z",
+      "body": "When [SPV was implemented](https://github.com/decred/dcrwallet/issues/1000), StakeInfo was split into two versions:\n\n- StakeInfo which does not depend on dcrd RPCs.\n- StakeInfoPrecise which returns the same as StakeInfo but enhanced with extra info obtained from dcrd RPCs.\n\nStakeInfoPrecise includes an estimated live ticket pool size, calculated using only information from the local database. Given that the estimate does not depend on dcrd, it can also be used by the non-precise version.",
+      "url": "https://github.com/decred/dcrwallet/pull/2523"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2524,
+      "title": "Fix two bugs in VSP client confirmPayment",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-04T14:01:28Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2524"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2525,
+      "title": "Remove pruned unmined tickets from vsp client and DB.",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-05T16:27:25Z",
+      "body": "~If a ticket becomes unmined because of a fork it should be removed from any VSP clients the wallet has configured.~\n\n**See comment below for corrected description**",
+      "url": "https://github.com/decred/dcrwallet/pull/2525"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2526,
+      "title": "Ignore repeat blockconnected notifications",
+      "author": "jrick",
+      "mergedAt": "2025-09-05T17:16:47Z",
+      "body": "dcrd was observed to send blockconnected notifications for the same block multiple times, apparently during a series of reorgs.  If we already have the notified block, return out from the blockconnected notification handler without also recording the block as a sidechain.  This prevents later on performing a reorg that replaces the tip block with an identical block recorded with the sidechains.\n\nUpdates #1740.",
+      "url": "https://github.com/decred/dcrwallet/pull/2526"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2528,
+      "title": "Fix sdiff used for unmined ticket pruning",
+      "author": "jrick",
+      "mergedAt": "2025-09-06T13:29:10Z",
+      "body": "Unmined tickets are removed when the required ticket price changes, invalidating them for future blocks.  Wallet makes an attempt to remove these, but may use the incorrect sdiff value (the sdiff from the current best block header, not the next required block) when it is at the end of the current ticket price window.  Calculate the correct value (which is only possible once DCP0001 is activated), or otherwise do not prune these unmined tickets at all using the potentially incorrect value.",
+      "url": "https://github.com/decred/dcrwallet/pull/2528"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2529,
+      "title": "Prevent deadlock removing pruned VSP tickets from DB",
+      "author": "jrick",
+      "mergedAt": "2025-09-07T15:09:26Z",
+      "body": "A database update transaction is already opened here, and attempting to open another one will deadlock the wallet while processing new blocks.\n\nWhile here, also simplify the removal logic to skip an unnecessary read and serialization of the DB's VSP ticket.",
+      "url": "https://github.com/decred/dcrwallet/pull/2529"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2527,
+      "title": "Fix reorg transaction loss",
+      "author": "jrick",
+      "mergedAt": "2025-09-07T15:14:48Z",
+      "body": "There is a longstanding bug that causes the wallet to lose transactions if they appear in a mined block, that block is reorged out, and a later reorg reinstates the original block back in the best main chain.  This occurs due to how relevant transactions are passed around during reorgs.  Each syncer is responsible for providing the relevant transactions during the call to ChainSwitch, but the syncers are not aware of the transactions that are rolled back from previous reorgs.\n\nRather than passing in relevant transactions from the syncer, record these transactions in each block node in the side...",
+      "url": "https://github.com/decred/dcrwallet/pull/2527"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2530,
+      "title": "Update to latest mixing module",
+      "author": "jrick",
+      "mergedAt": "2025-09-08T14:58:48Z",
+      "body": "This update fixes a busy loop that would occur when a session was formed by only inactive peers.",
+      "url": "https://github.com/decred/dcrwallet/pull/2530"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2518,
+      "title": "Tidy up use of atomics.",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-09T13:00:35Z",
+      "body": "Various minor bits of housekeeping plus fixing an extremely unlikely panic in `StartWalletService`.",
+      "url": "https://github.com/decred/dcrwallet/pull/2518"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2531,
+      "title": "rpcserver: Use existing decoding funcs where possible",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-09T13:13:24Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2531"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2532,
+      "title": "Initialize RPC services more consistently",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-10T13:04:01Z",
+      "body": "After discussions in #2518 I took a closer look at how RPC services are initialized. This is a first step towards improving consistency between services.\n\n<del>The races described in #2518 are not addressed by this PR.</del>\nThe races described in #2518 are addressed by the last commit in this PR.",
+      "url": "https://github.com/decred/dcrwallet/pull/2532"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2534,
+      "title": "grpc_example: Don't use deprecated grpc.Dial func",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-10T13:07:47Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2534"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2536,
+      "title": "Update incorrect Consolidate comments.",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-12T13:06:17Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2536"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2535,
+      "title": "Remove unused func UnspentOutputs.",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-12T13:12:46Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2535"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2538,
+      "title": "bugfix: Ensure accountBranchChildUpdates are used.",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-13T15:39:38Z",
+      "body": "Looks like this was missed in #2508.",
+      "url": "https://github.com/decred/dcrwallet/pull/2538"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2539,
+      "title": "Update comments for VSP and TicketBuyer config.",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-15T14:22:53Z",
+      "body": "Update sample config file with missing items, and ensure comments match --help output defined in config.go.",
+      "url": "https://github.com/decred/dcrwallet/pull/2539"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2542,
+      "title": "Remove SpendLimit param from PurchaseTickets",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-18T13:27:31Z",
+      "body": "The functionality of spend limit was [removed](https://github.com/decred/dcrwallet/pull/1679/files#diff-288146346d7fd5ceb750be7d16c828a1e65ce9e3ad549ecb9299d1befe8569faL1221-L1225) from ticket purchasing in #1679. The param remains but it has no effect.\n\nComments from the time don't make it clear whether this was an deliberate change, but [more recent comments](https://github.com/decred/dcrwallet/issues/2455) seem to indicate that it was  ([also here](https://github.com/decred/dcrwallet/pull/2461)).\n\nWe are currently in an unreleased major version bump so this seems like a good time to remove ...",
+      "url": "https://github.com/decred/dcrwallet/pull/2542"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2543,
+      "title": "chore: make function comment match function name",
+      "author": "quantpoet",
+      "mergedAt": "2025-09-19T13:16:28Z",
+      "body": "make function comment match function name",
+      "url": "https://github.com/decred/dcrwallet/pull/2543"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2545,
+      "title": "chore: fix a large number of spelling issues in comments",
+      "author": "letreturn",
+      "mergedAt": "2025-09-29T16:06:47Z",
+      "body": "fix a large number of spelling issues in comments",
+      "url": "https://github.com/decred/dcrwallet/pull/2545"
+    },
+    {
+      "repo": "decred/politeiagui",
+      "number": 2907,
+      "title": "Remove SECURITY.md.",
+      "author": "jholdstock",
+      "mergedAt": "2025-09-02T15:08:03Z",
+      "body": "politeiagui no longer part of the bounty program.",
+      "url": "https://github.com/decred/politeiagui/pull/2907"
+    },
+    {
+      "repo": "decred/umbrel-app-store",
+      "number": 12,
+      "title": "v1.0.3",
+      "author": "peterzen",
+      "mergedAt": "2025-09-07T11:53:47Z",
+      "url": "https://github.com/decred/umbrel-app-store/pull/12"
+    }
+  ],
+  "commits": [],
+  "releases": [],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "jholdstock",
+      "pullRequests": 14,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 10,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "dajohi",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "peterzen",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "decredclub",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dev-warrior777",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "fengyuchuanshen",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "hustrust",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "juejinyuxitu",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "keeghcet",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "letreturn",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "miki-totefu",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "quantpoet",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "zhoujiaweii",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}

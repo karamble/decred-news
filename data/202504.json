@@ -1,0 +1,889 @@
+{
+  "month": "2025-04",
+  "from": "2025-04-01",
+  "to": "2025-04-30",
+  "harvestedAt": "2026-12-26T03:13:11Z",
+  "chain": {
+    "heightStart": 962029,
+    "heightEnd": 970673,
+    "blocks": 8645,
+    "transactions": 156584,
+    "ticketsBought": 43188,
+    "votes": 43110,
+    "revocations": 408,
+    "issuedDcr": 56580.45,
+    "supplyEndDcr": 16833087.33632401,
+    "feesDcr": 58.07,
+    "ticketPriceStartDcr": 237.27676686,
+    "ticketPriceEndDcr": 362.53846775,
+    "ticketPriceMinDcr": 222.45559862,
+    "ticketPriceMaxDcr": 368.68360579,
+    "ticketPoolStart": 40899,
+    "ticketPoolEnd": 40987,
+    "difficultyChangePct": 3
+  },
+  "treasury": [],
+  "proposals": [
+    {
+      "token": "5a29dafb02c4ec2a",
+      "name": "BRaiBot AI Bot for BisonRelay",
+      "author": "karamblez",
+      "domain": "development",
+      "amountUsd": 3240,
+      "event": "published",
+      "date": "2025-04-20",
+      "url": "https://proposals.decred.org/record/5a29dafb02c4ec2a",
+      "summary": "**1. Introduction**\n\nThis proposal seeks compensation for the work being performed on BRaiBot.\n\nBRaiBot aims to be an accessible AI assistant operating within Bison Relay (BR). BRaiBot provides BR users with AI-powered generation tools (image, video and speech generation). The Bot utilizes Decred (DCR) for its operational funding through a user-tipping mechanism, demonstrating a practical use case for DCR within the BR ecosystem.\n\n**2. Why**\n\nBRaiBot offers access to powerful AI generation tools in a secure and private communication platform directly within the BR interface. Furthermore, there is a continuous need for practical applications demonstrating the utility of  Decred and its Lightning Network implementation. BraiBot addresses both these points by:\nProviding a user-friendly interface for various AI tasks directly within Bison Relay DMs.\n\nIntegrating a Decred-based tipping system, allowing users to fund their usage and showcasing DCR and Lightning Network utility in a real-world application.\n\nThe Bot is available to users who joined the BisonRelay Group Chat. But it is also possible to run your own bot, disable the billing function in the configuration file and use it as  y..."
+    },
+    {
+      "token": "5a29dafb02c4ec2a",
+      "name": "BRaiBot AI Bot for BisonRelay",
+      "author": "karamblez",
+      "domain": "development",
+      "amountUsd": 3240,
+      "event": "vote started",
+      "date": "2025-04-29",
+      "url": "https://proposals.decred.org/record/5a29dafb02c4ec2a",
+      "summary": "**1. Introduction**\n\nThis proposal seeks compensation for the work being performed on BRaiBot.\n\nBRaiBot aims to be an accessible AI assistant operating within Bison Relay (BR). BRaiBot provides BR users with AI-powered generation tools (image, video and speech generation). The Bot utilizes Decred (DCR) for its operational funding through a user-tipping mechanism, demonstrating a practical use case for DCR within the BR ecosystem.\n\n**2. Why**\n\nBRaiBot offers access to powerful AI generation tools in a secure and private communication platform directly within the BR interface. Furthermore, there is a continuous need for practical applications demonstrating the utility of  Decred and its Lightning Network implementation. BraiBot addresses both these points by:\nProviding a user-friendly interface for various AI tasks directly within Bison Relay DMs.\n\nIntegrating a Decred-based tipping system, allowing users to fund their usage and showcasing DCR and Lightning Network utility in a real-world application.\n\nThe Bot is available to users who joined the BisonRelay Group Chat. But it is also possible to run your own bot, disable the billing function in the configuration file and use it as  y..."
+    },
+    {
+      "token": "7b51d16a17f1d56c",
+      "name": "Cake Wallet 2025",
+      "author": "joegruff",
+      "domain": "development",
+      "amountUsd": 80000,
+      "event": "published",
+      "date": "2025-04-13",
+      "url": "https://proposals.decred.org/record/7b51d16a17f1d56c",
+      "summary": "## Introduction\n\nDecred is finally on cake wallet. This is a followup now that the [first proposal](https://proposals.decred.org/record/b3bdacb) is finished. This proposal aims to make decred on cake more user friendly.\n\n## Main objectives\n\nThere are four main objectives we want to accomplish with this proposal.\n\n1. Speed up initial sync. We have a rough plan to cut off 300mb from the initial sync by ignoring cfilters before the wallet birthday. This should half initial sync times, but will take a lot of changes in dcrwallet and is not a small task.\n\n2. Refactor and version libwallet. This library was originally created by @itswisdomagain for dcr, ltc, and btc. However we decided to throw out ltc and btc and focus on dcr. It still needs some refactoring to remove some of the abstraction layers that were needed for three wallet types. It also lacks versioning which we want to figure out.\n\n3. Add restore from hardware support. We are already on ledger so this should not be a problem.\n\n4. Add decred to BTCPay Server so that it can be used with Cake Pay. Explanation below...\n\n## Integrate DCR to BTCPay Server for use with Cake Pay\n\n[BTCPay Server](https://btcpayserver.org/) is an open-..."
+    },
+    {
+      "token": "7b51d16a17f1d56c",
+      "name": "Cake Wallet 2025",
+      "author": "joegruff",
+      "domain": "development",
+      "amountUsd": 80000,
+      "event": "vote started",
+      "date": "2025-04-15",
+      "url": "https://proposals.decred.org/record/7b51d16a17f1d56c",
+      "summary": "## Introduction\n\nDecred is finally on cake wallet. This is a followup now that the [first proposal](https://proposals.decred.org/record/b3bdacb) is finished. This proposal aims to make decred on cake more user friendly.\n\n## Main objectives\n\nThere are four main objectives we want to accomplish with this proposal.\n\n1. Speed up initial sync. We have a rough plan to cut off 300mb from the initial sync by ignoring cfilters before the wallet birthday. This should half initial sync times, but will take a lot of changes in dcrwallet and is not a small task.\n\n2. Refactor and version libwallet. This library was originally created by @itswisdomagain for dcr, ltc, and btc. However we decided to throw out ltc and btc and focus on dcr. It still needs some refactoring to remove some of the abstraction layers that were needed for three wallet types. It also lacks versioning which we want to figure out.\n\n3. Add restore from hardware support. We are already on ledger so this should not be a problem.\n\n4. Add decred to BTCPay Server so that it can be used with Cake Pay. Explanation below...\n\n## Integrate DCR to BTCPay Server for use with Cake Pay\n\n[BTCPay Server](https://btcpayserver.org/) is an open-..."
+    },
+    {
+      "token": "7b51d16a17f1d56c",
+      "name": "Cake Wallet 2025",
+      "author": "joegruff",
+      "domain": "development",
+      "amountUsd": 80000,
+      "event": "vote ended",
+      "outcome": "approved",
+      "yes": 22697,
+      "no": 1023,
+      "approvalPct": 95.7,
+      "turnoutPct": 57.5,
+      "quorumMet": true,
+      "date": "2025-04-23",
+      "url": "https://proposals.decred.org/record/7b51d16a17f1d56c",
+      "summary": "## Introduction\n\nDecred is finally on cake wallet. This is a followup now that the [first proposal](https://proposals.decred.org/record/b3bdacb) is finished. This proposal aims to make decred on cake more user friendly.\n\n## Main objectives\n\nThere are four main objectives we want to accomplish with this proposal.\n\n1. Speed up initial sync. We have a rough plan to cut off 300mb from the initial sync by ignoring cfilters before the wallet birthday. This should half initial sync times, but will take a lot of changes in dcrwallet and is not a small task.\n\n2. Refactor and version libwallet. This library was originally created by @itswisdomagain for dcr, ltc, and btc. However we decided to throw out ltc and btc and focus on dcr. It still needs some refactoring to remove some of the abstraction layers that were needed for three wallet types. It also lacks versioning which we want to figure out.\n\n3. Add restore from hardware support. We are already on ledger so this should not be a problem.\n\n4. Add decred to BTCPay Server so that it can be used with Cake Pay. Explanation below...\n\n## Integrate DCR to BTCPay Server for use with Cake Pay\n\n[BTCPay Server](https://btcpayserver.org/) is an open-..."
+    }
+  ],
+  "agendas": [],
+  "pullRequests": [
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 688,
+      "title": "client: use GroupChat instead of RMGroupList in db",
+      "author": "miki-totefu",
+      "mergedAt": "2025-04-01T16:03:41Z",
+      "body": "also fix some bruig gc nits\nfix #667\nfix #670 (can create empty GCs)\nfix #645 (use usersearchpanel in manage gc screen)\nfix #665\n\nnote: can't go back to versions before this after applying because it has a db change",
+      "url": "https://github.com/companyzero/bisonrelay/pull/688"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 692,
+      "title": "bruig: reduce default ln logs to 10",
+      "author": "miki-totefu",
+      "mergedAt": "2025-04-17T12:09:57Z",
+      "body": "fix #689",
+      "url": "https://github.com/companyzero/bisonrelay/pull/692"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 690,
+      "title": "bruig: update dependencies",
+      "author": "miki-totefu",
+      "mergedAt": "2025-04-21T14:40:26Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/690"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 695,
+      "title": "multi: send suggested client versions from server",
+      "author": "miki-totefu",
+      "mergedAt": "2025-04-28T13:11:27Z",
+      "body": "brclient and bruig will display update notice",
+      "url": "https://github.com/companyzero/bisonrelay/pull/695"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 696,
+      "title": "bruig: cleanup user search panel",
+      "author": "miki-totefu",
+      "mergedAt": "2025-04-28T13:15:00Z",
+      "url": "https://github.com/companyzero/bisonrelay/pull/696"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 694,
+      "title": "bruig: improve send and attach file UX",
+      "author": "miki-totefu",
+      "mergedAt": "2025-04-30T14:38:58Z",
+      "body": "fix #672",
+      "url": "https://github.com/companyzero/bisonrelay/pull/694"
+    },
+    {
+      "repo": "companyzero/bisonrelay",
+      "number": 693,
+      "title": "bruig: save ogg file to disk",
+      "author": "miki-totefu",
+      "mergedAt": "2025-04-30T14:39:12Z",
+      "body": "fix #691",
+      "url": "https://github.com/companyzero/bisonrelay/pull/693"
+    },
+    {
+      "repo": "decred/dcrd",
+      "number": 3487,
+      "title": "docker: Update image to golang:1.24.2-alpine3.21.",
+      "author": "davecgh",
+      "mergedAt": "2025-04-07T19:53:27Z",
+      "body": "This updates the docker image to golang:1.24.2-alpine3.21.\n\nTo confirm the new digest:\n\n```\n$ docker pull golang:1.24.2-alpine3.21\n1.24.2-alpine3.21: Pulling from library/golang\n...\nDigest: sha256:7772cb5322baa875edd74705556d08f0eeca7b9c4b5367754ce3f2f00041ccee\n...\n```\n\nAlternatively, the index digest may be confirmed directly on from the [multi-platform image](https://hub.docker.com/layers/library/golang/1.24.2-alpine3.21/images/sha256-e0dafc77c7d66b0a051b882b32b2cf12e3d3a29ec11fdb9415ae74fa296c88c4) for `golang:1.24.2-alpine3.21` on docker hub.",
+      "url": "https://github.com/decred/dcrd/pull/3487"
+    },
+    {
+      "repo": "decred/dcrdata",
+      "number": 2002,
+      "title": "multi: add support for DCR-USDT pair on `/markets` view",
+      "author": "ukane-philemon",
+      "mergedAt": "2025-04-11T23:22:07Z",
+      "body": "- Add Mexc exchange `DCR-USDT` pair.\n- Add Binance `DCR-USDT` pair.\n\nBreaking Changes:\n\n    1. `ratesproto`: Rate messages are no longer `DCR-BTC` only, a new `currencyPair` field indicates which market rate is sent.\n      \u2028`ExchangeSubscription` field changed from `btcIndex` to `index`.\n    2. `exchanges`: Aggregated chart data has been removed. This is because combining usdt and btc market bids and asks is not\n       ideal and serves very little purpose. Each market has its own chart.\n    3. Renamed three fields on `exchanges.ExchangeBotState`:\n         - `btc_index` -> `index`\n         - `d...",
+      "url": "https://github.com/decred/dcrdata/pull/2002"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3219,
+      "title": "refactor: use the built-in max/min to simplify the code",
+      "author": "todaymoon",
+      "mergedAt": "2025-04-01T21:27:09Z",
+      "body": "In Go 1.21, the standard library includes built-in [max/min](https://pkg.go.dev/builtin@go1.21.0#max) function, which can greatly simplify the code.",
+      "url": "https://github.com/decred/dcrdex/pull/3219"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3214,
+      "title": "Docker build fix",
+      "author": "peterzen",
+      "mergedAt": "2025-04-01T21:32:07Z",
+      "body": "* Golang base image update to 1.24, \n* docker image rebrand -> `decred/bisonwallet`",
+      "url": "https://github.com/decred/dcrdex/pull/3214"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3215,
+      "title": "client/dcr: Create new syncer on Run error.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-01T23:33:31Z",
+      "body": "closes #3208",
+      "url": "https://github.com/decred/dcrdex/pull/3215"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3206,
+      "title": "deps: Update btcwallet to v0.16.10.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-01T23:36:03Z",
+      "body": "closes #3105\nfixes part of #2899",
+      "url": "https://github.com/decred/dcrdex/pull/3206"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3204,
+      "title": "tatanka: Switch to AES for E2EE",
+      "author": "martonp",
+      "mergedAt": "2025-04-01T23:37:29Z",
+      "body": "Replace RSA with AES for end-to-end encryption between mesh clients. A permanent shared key is derived by hashing the result of an Elliptic Curve Diffie-Hellman exchange using the permanent peer IDs of two peers. This key secures the handshake, during which an ephemeral shared key is negotiated. The ephemeral key encrypts all subsequent peer-to-peer communication.\n\nWith all Tankagram communication now encrypted (using either the permanent or ephemeral key), the unencrypted `Message` field is removed from `Tankagram`.\n\nIntroduce `TankagramResult`, containing an error and payload. The payload is...",
+      "url": "https://github.com/decred/dcrdex/pull/3204"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3223,
+      "title": "webserver: change html titles to Bison Wallet",
+      "author": "buck54321",
+      "mergedAt": "2025-04-02T03:30:56Z",
+      "url": "https://github.com/decred/dcrdex/pull/3223"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3221,
+      "title": "tatanka: Update orderbook for push data.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-02T03:44:04Z",
+      "body": "This applies review from #3194\n\nIt was suggested the orders would be \"push\" oriented. So, a user will be listening for new users and send them their orders periodically along with separate order updates that are very small. The signature is no longer stored as we expect listeners to catch messages directly from other peers. The order id is now just the peerID and a nonce. This is simple and allows an order to be found by update easily. Update is now a separate method.",
+      "url": "https://github.com/decred/dcrdex/pull/3221"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3224,
+      "title": "client/btc: More correct error return from ReturnCoins(coins)",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-02T08:37:39Z",
+      "body": "closes #2419\n\nResurrected a commit from @dev-warrior777",
+      "url": "https://github.com/decred/dcrdex/pull/3224"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3225,
+      "title": "chore: fix function name in comment",
+      "author": "xixishidibei",
+      "mergedAt": "2025-04-02T17:11:32Z",
+      "body": "fix function name in comment",
+      "url": "https://github.com/decred/dcrdex/pull/3225"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3230,
+      "title": "webview: Use bisoncraft import.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-09T02:50:56Z",
+      "body": "closes #3228",
+      "url": "https://github.com/decred/dcrdex/pull/3230"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3226,
+      "title": "client/site: Hide copy button on unsecure connection.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-09T02:52:07Z",
+      "body": "closes #2724\n\nAnother solution is to use this hack https://stackoverflow.com/questions/400212/how-do-i-copy-to-the-clipboard-in-javascript/33928558#33928558\n\nIt's probably best for the user to run on localhost or with the --webtls flag if they want to use the clipboard from a remote location.",
+      "url": "https://github.com/decred/dcrdex/pull/3226"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2690,
+      "title": "multi: check for used addresses",
+      "author": "buck54321",
+      "mergedAt": "2025-04-09T03:54:37Z",
+      "body": "Closes #2662\nAlternative to #2685\n\nMarks used addresses. Doesn't show tx info on the deposit form, but does show the used address indicator when the tx is seen.\n\n![image](https://github.com/decred/dcrdex/assets/6109680/a130627b-457b-4f89-862d-7f3ac9e44376)",
+      "url": "https://github.com/decred/dcrdex/pull/2690"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3232,
+      "title": "Update libwebkitgtk deps",
+      "author": "peterzen",
+      "mergedAt": "2025-04-10T04:24:26Z",
+      "body": "Bumped libwebkitgtk2 lib dependency to 4.1.",
+      "url": "https://github.com/decred/dcrdex/pull/3232"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 2580,
+      "title": "dexc-desktop: Snap package",
+      "author": "peterzen",
+      "mergedAt": "2025-04-11T03:23:46Z",
+      "body": "This PR adds configuration, build scripts and Github workflow to build the Snap package and publishing it in the [Snap Store](https://snapcraft.io/store).\n\nThe snap build uses the .deb package.  The PR also contains a few fixes/improvements in the deb build:\n\n *   Icons: added SVG icon for hicolor and symbolic variations, fixed 128px PNG to match official version\n *   icon install location changed to /usr/share/icons which is the XDG standard\n *  binary installs in /usr/bin directly (this is standard practice, simplifies deb scripts)\n *   added AppStream metainfo file (for GNOME/KDE/Ubuntu sof...",
+      "url": "https://github.com/decred/dcrdex/pull/2580"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3234,
+      "title": "Update dcrwallet to /v5. ",
+      "author": "jholdstock",
+      "mergedAt": "2025-04-11T08:27:13Z",
+      "body": "This pulls the latest development version of dcrwallet (not yet tagged) and makes the necessary changes for it's updated public API, specifically changes around ticket purchasing and VSP clients.\n\nThis necessitates updating the minimum supported Go version to 1.23.",
+      "url": "https://github.com/decred/dcrdex/pull/3234"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3237,
+      "title": "Remove GO111MODULE=on",
+      "author": "jholdstock",
+      "mergedAt": "2025-04-11T08:27:54Z",
+      "body": "The default value has been \"on\" since go 1.16 so this declaration only serves as noise in modern projects.",
+      "url": "https://github.com/decred/dcrdex/pull/3237"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3242,
+      "title": "dcr: Enable mixing for v5 wallet.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-14T06:31:07Z",
+      "body": "closes #3240\n\nThe wallet config was changed from Disabled to Enabled, so we pass true now instead of the default of false.",
+      "url": "https://github.com/decred/dcrdex/pull/3242"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3238,
+      "title": "refactor: use slices.Equal to simplify code",
+      "author": "closeobserve",
+      "mergedAt": "2025-04-14T07:17:12Z",
+      "body": "In the Go 1.21 standard library, a new function has been introduced that enhances code conciseness and readability. It can be find  [here](https://pkg.go.dev/slices@go1.21.1#Equal).",
+      "url": "https://github.com/decred/dcrdex/pull/3238"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3241,
+      "title": "build: Update golangci-lint to v2.0.2",
+      "author": "jholdstock",
+      "mergedAt": "2025-04-14T07:19:02Z",
+      "body": "Various changes in this new major version, including a new config file format:\n\n- gofmt and goimports are now categorized as formatters (instead of linters) and are moved to their own section.\n- The functionality of gosimple has been bundled into staticcheck. Only the gosimple behaviour is enabled (prefix \"S1\") and all other staticcheck behaviour is disabled.\n- typecheck is now always on and cannot be independently enabled/disabled.",
+      "url": "https://github.com/decred/dcrdex/pull/3241"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3216,
+      "title": "multi: Bridging between Ethereum and Polygon PoS",
+      "author": "martonp",
+      "mergedAt": "2025-04-14T08:02:02Z",
+      "body": "```\n    client/eth: Add USDC Bridge Implementation\n    \n    - Introduce a `bridge` interface in `client/asset/eth` to standardize\n      the bridging process, including methods for managing bridge contract\n      approvals, initiating bridges, and completing bridge operations.\n    \n    - Implement the `bridge` interface with a `usdcBridge` type, utilizing\n      Circle's CCTP protocol to enable bridging of native USDC between Polygon\n      PoS and Ethereum Mainnet.\n```\n\n```\n    client/asset/eth: Add Polygon Bridge Implementation\n    \n    - Implement the `bridge` interface using Polygon's bridge i...",
+      "url": "https://github.com/decred/dcrdex/pull/3216"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3243,
+      "title": "run_tests: Update go mod tidy version.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-15T08:33:06Z",
+      "url": "https://github.com/decred/dcrdex/pull/3243"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3249,
+      "title": "chore: remove duplicate package imports",
+      "author": "riskrose",
+      "mergedAt": "2025-04-18T10:33:38Z",
+      "body": "remove duplicate package imports",
+      "url": "https://github.com/decred/dcrdex/pull/3249"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3248,
+      "title": "firo: Fix electrum wallet tx db panic",
+      "author": "martonp",
+      "mergedAt": "2025-04-18T23:58:58Z",
+      "body": "The transaction db for firo electrum wallets was not being created because the firo electrum wallet does not supporting listing onchain history. This was a bug. The db should have been created, but only the syncing of historical transactions should have been disabled.\n\nCloses #3247",
+      "url": "https://github.com/decred/dcrdex/pull/3248"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3251,
+      "title": "electrum: Fix GetBlockHash for Firo compatibility",
+      "author": "martonp",
+      "mergedAt": "2025-04-23T05:13:46Z",
+      "body": "Fixed GetBlockHash to handle Firo's 120-byte block header. Previously, it deserialized a hex string and re-serialized it in Bitcoin's 80-byte format before double SHA-256 hashing, causing issues with Firo. Now, the hex string is converted to bytes and hashed.",
+      "url": "https://github.com/decred/dcrdex/pull/3251"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3253,
+      "title": "harness: Add rejectnonstd to simnet dcrd args.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-23T08:49:09Z",
+      "body": "closes #1122",
+      "url": "https://github.com/decred/dcrdex/pull/3253"
+    },
+    {
+      "repo": "decred/dcrdex",
+      "number": 3254,
+      "title": "multi: Check book feed isn't closed.",
+      "author": "JoeGruffins",
+      "mergedAt": "2025-04-30T03:53:22Z",
+      "body": "closes #3097 \n\nFor core were were handling this correctly:\n\n https://github.com/decred/dcrdex/blob/8ecd2ea3bfad93a97a4602ec064c978bda9d1878/client/websocket/websocket.go#L260-L264\n\nHowever in mm we were not checking if the feed is closed. It can be closed when the market is shut down or when the cert is updated? Unsure if that is handled correctly, but it could possibly panic.\n\nIt could also potentiality close on send if the channel is blocking, but I think this is a mistake. The close is there in case the caller did not call Close but the docs say that the caller MUST call close, so I don't t...",
+      "url": "https://github.com/decred/dcrdex/pull/3254"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2480,
+      "title": "Remove last pieces of RevokeTicket RPCs",
+      "author": "jholdstock",
+      "mergedAt": "2025-04-01T13:07:45Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2480"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2482,
+      "title": "Ensure autobuyer always uses the configured voting account",
+      "author": "jrick",
+      "mergedAt": "2025-04-07T13:05:53Z",
+      "body": "Fixes #2481",
+      "url": "https://github.com/decred/dcrwallet/pull/2482"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2483,
+      "title": "Require an explicit voting account.",
+      "author": "jrick",
+      "mergedAt": "2025-04-07T13:06:14Z",
+      "body": "This is a breaking API change that removes the error-prone UseVotingAccount\nfield from the purchase tickets request configuration.  Users of this API must\ninstead explicitly specify this field (or the default account 0 will be used\ninstead).\n\nRebased over #2482.  The previous commit can be backported if needed, while this is a breaking API change for v5.",
+      "url": "https://github.com/decred/dcrwallet/pull/2483"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2484,
+      "title": "Check mixing enabled before mixed ticket purchase.",
+      "author": "jholdstock",
+      "mergedAt": "2025-04-14T17:56:17Z",
+      "url": "https://github.com/decred/dcrwallet/pull/2484"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2485,
+      "title": "chore: remove duplicate package import",
+      "author": "riskrose",
+      "mergedAt": "2025-04-21T13:56:28Z",
+      "body": "remove duplicate package import",
+      "url": "https://github.com/decred/dcrwallet/pull/2485"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2486,
+      "title": "wallet: Improve MixAccount debug logging",
+      "author": "jrick",
+      "mergedAt": "2025-04-21T20:26:29Z",
+      "body": "When an output is skipped during an account mix due to current throttling, emit a debug log that this throttling occurred.\n\nIf any outputs selected during the mix account request could not be assigned a split denomination, give this a unique debug log as well.\n\nAdd an additional log for each call to MixAccount reporting the total count of selected outputs, and how many were successfully mixed.\n\nWhile here, remove the log suppression for exceeding the total number of Tor circuits.  This is no longer relevant for peer-to-peer mixing.",
+      "url": "https://github.com/decred/dcrwallet/pull/2486"
+    },
+    {
+      "repo": "decred/dcrwallet",
+      "number": 2487,
+      "title": "refactor: use the built-in max/min to simplify the code",
+      "author": "careworry",
+      "mergedAt": "2025-04-28T13:45:37Z",
+      "body": "In Go 1.21, the standard library includes built-in [max/min](https://pkg.go.dev/builtin@go1.21.0#max) function, which can greatly simplify the code.",
+      "url": "https://github.com/decred/dcrwallet/pull/2487"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1201,
+      "title": "Add Cake Wallet and Exolix exchange.",
+      "author": "jholdstock",
+      "mergedAt": "2025-04-03T15:52:45Z",
+      "body": "Closes #1199\nCloses #1200",
+      "url": "https://github.com/decred/dcrweb/pull/1201"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1203,
+      "title": "Update wallets.yml",
+      "author": "jzbz",
+      "mergedAt": "2025-04-03T15:53:16Z",
+      "body": "Closes #1202.",
+      "url": "https://github.com/decred/dcrweb/pull/1203"
+    },
+    {
+      "repo": "decred/dcrweb",
+      "number": 1196,
+      "title": "upgrade cryptopower to v2.1.0",
+      "author": "dreacot",
+      "mergedAt": "2025-04-03T15:53:52Z",
+      "url": "https://github.com/decred/dcrweb/pull/1196"
+    },
+    {
+      "repo": "decred/vspd",
+      "number": 498,
+      "title": "ci: Bump linter to version 2.",
+      "author": "jholdstock",
+      "mergedAt": "2025-04-15T08:34:37Z",
+      "body": "Various changes in this new major version, including a new config file format:\n\n- \"gofmt\" and \"goimports\" are now categorized as formatters (instead of linters) and are moved to their own section.\n- The functionality of \"gosimple\" has been bundled into \"staticcheck\".\n- \"typecheck\" is now always on and cannot be independently enabled/disabled.",
+      "url": "https://github.com/decred/vspd/pull/498"
+    }
+  ],
+  "commits": [
+    {
+      "repo": "karamble/braibot",
+      "count": 41,
+      "authors": [
+        "karamble"
+      ],
+      "shown": [
+        {
+          "sha": "aee608601abe",
+          "message": "text2speech parameter and helpdocs",
+          "author": "karamble",
+          "date": "2025-04-26T12:18:48Z",
+          "url": "https://github.com/karamble/braibot/commit/aee608601abe89fbcefaa19ad375ee6c91a64caf"
+        },
+        {
+          "sha": "43b07e07f656",
+          "message": "fix text2speech command",
+          "author": "karamble",
+          "date": "2025-04-26T11:56:42Z",
+          "url": "https://github.com/karamble/braibot/commit/43b07e07f6560342d1181579682201eb604bf467"
+        },
+        {
+          "sha": "affaa6fd0a00",
+          "message": "add support for four new video generation models from minimax (#31)",
+          "author": "karamble",
+          "date": "2025-04-21T16:43:02Z",
+          "url": "https://github.com/karamble/braibot/commit/affaa6fd0a007e296290479e97ef6614bd469433"
+        },
+        {
+          "sha": "a417185a36fb",
+          "message": "Implement accurate pre-check for multi-image cost (#30)",
+          "author": "karamble",
+          "date": "2025-04-21T11:32:26Z",
+          "url": "https://github.com/karamble/braibot/commit/a417185a36fb3a984cc76848dac079ec50ea677b"
+        },
+        {
+          "sha": "210e7e353b73",
+          "message": "add BTC/USD to rate command",
+          "author": "karamble",
+          "date": "2025-04-21T08:24:40Z",
+          "url": "https://github.com/karamble/braibot/commit/210e7e353b7356c9d1dd3a35c917d3ca560ab677"
+        },
+        {
+          "sha": "2c1a8ce8fb0a",
+          "message": "improve help messages and deduplicate code (#29)",
+          "author": "karamble",
+          "date": "2025-04-20T14:50:25Z",
+          "url": "https://github.com/karamble/braibot/commit/2c1a8ce8fb0a3f5fb24fbb48cd547100ea616699"
+        },
+        {
+          "sha": "5c9ea9383ce3",
+          "message": "ensure billing only on succesful image generation (#28)",
+          "author": "karamble",
+          "date": "2025-04-18T12:34:32Z",
+          "url": "https://github.com/karamble/braibot/commit/5c9ea9383ce35297ddfae6256559e6f2e68601c0"
+        },
+        {
+          "sha": "0313d3052dd2",
+          "message": "optimize configuration wizard on first launch",
+          "author": "karamble",
+          "date": "2025-04-18T11:45:30Z",
+          "url": "https://github.com/karamble/braibot/commit/0313d3052dd2e5f80e8a3ab096ea127750bf7742"
+        },
+        {
+          "sha": "2f1dbeeb6ed0",
+          "message": "refactor fal pkg for options on each individual model",
+          "author": "karamble",
+          "date": "2025-04-18T09:44:05Z",
+          "url": "https://github.com/karamble/braibot/commit/2f1dbeeb6ed06aecadfe878a7e34ff5892eafcb8"
+        },
+        {
+          "sha": "e9c9caca73c0",
+          "message": "optimize queue polling logic",
+          "author": "karamble",
+          "date": "2025-04-17T16:40:26Z",
+          "url": "https://github.com/karamble/braibot/commit/e9c9caca73c013bc6b9cd8882b0ab43be1d549b9"
+        },
+        {
+          "sha": "1177f8eeb6b9",
+          "message": "simplify generation commands for images and videos",
+          "author": "karamble",
+          "date": "2025-04-17T15:27:23Z",
+          "url": "https://github.com/karamble/braibot/commit/1177f8eeb6b9267ad549cdc9f8a8629673172988"
+        },
+        {
+          "sha": "20cce8d44788",
+          "message": "add text2video command with kling-video default model",
+          "author": "karamble",
+          "date": "2025-04-17T14:08:24Z",
+          "url": "https://github.com/karamble/braibot/commit/20cce8d44788e22dfcf03ecf97fe260f459e9171"
+        },
+        {
+          "sha": "cde7ba5fc201",
+          "message": "respect suffix for image2video models on duration parameter",
+          "author": "karamble",
+          "date": "2025-04-17T12:06:48Z",
+          "url": "https://github.com/karamble/braibot/commit/cde7ba5fc2014c6f801f8bce274310446fad9558"
+        },
+        {
+          "sha": "0c274ed3d448",
+          "message": "remove assetserver, update readme documents",
+          "author": "karamble",
+          "date": "2025-04-17T08:56:00Z",
+          "url": "https://github.com/karamble/braibot/commit/0c274ed3d448c230fcbec9a754314546c5a3bd98"
+        },
+        {
+          "sha": "61ef75e29919",
+          "message": "add image2image star-vector model, remove code duplication with helper utils",
+          "author": "karamble",
+          "date": "2025-04-17T08:38:16Z",
+          "url": "https://github.com/karamble/braibot/commit/61ef75e299196491b1139a1f57d5255795b1320e"
+        },
+        {
+          "sha": "724c49dd53b1",
+          "message": "beautify help command",
+          "author": "karamble",
+          "date": "2025-04-17T01:14:07Z",
+          "url": "https://github.com/karamble/braibot/commit/724c49dd53b1cd9f93aadf875828d5e8d358e785"
+        },
+        {
+          "sha": "51a0a35a3890",
+          "message": "use sendfile rpc for videos, add video command options",
+          "author": "karamble",
+          "date": "2025-04-17T00:19:46Z",
+          "url": "https://github.com/karamble/braibot/commit/51a0a35a389017f7173f1d11c7520556968465a8"
+        },
+        {
+          "sha": "c9de75a84ff7",
+          "message": "add 2nd image2video model veo2",
+          "author": "karamble",
+          "date": "2025-04-16T23:40:57Z",
+          "url": "https://github.com/karamble/braibot/commit/c9de75a84ff73684b35060e2eb6b7c2bd611c28f"
+        },
+        {
+          "sha": "c2e1bc216a65",
+          "message": "refactor fal.ai api client for standalone usage package",
+          "author": "karamble",
+          "date": "2025-04-16T14:24:01Z",
+          "url": "https://github.com/karamble/braibot/commit/c2e1bc216a6573f0f77d8f7ea42071104db36d55"
+        },
+        {
+          "sha": "a0b13b099a30",
+          "message": "add image2video command, kling-video as model, extend help to all available commands",
+          "author": "karamble",
+          "date": "2025-04-16T10:06:34Z",
+          "url": "https://github.com/karamble/braibot/commit/a0b13b099a307200506e18b97a08fb0372ae293b"
+        },
+        {
+          "sha": "7a831710b607",
+          "message": "add welcome message",
+          "author": "karamble",
+          "date": "2025-04-15T15:49:29Z",
+          "url": "https://github.com/karamble/braibot/commit/7a831710b6071086d9a7d2d25fda2a787fbd104d"
+        },
+        {
+          "sha": "54b27204c127",
+          "message": "add coingecko exchange rate api and accounting for user balances",
+          "author": "karamble",
+          "date": "2025-04-15T11:50:33Z",
+          "url": "https://github.com/karamble/braibot/commit/54b27204c127e04d6cd892cd6d03d4685367d577"
+        },
+        {
+          "sha": "586231b8d5d3",
+          "message": "introduce image2image cartoonify model and make debug available",
+          "author": "karamble",
+          "date": "2025-04-15T08:31:39Z",
+          "url": "https://github.com/karamble/braibot/commit/586231b8d5d362acd15ffb48a41904b2e50d24f2"
+        },
+        {
+          "sha": "66c5c0144603",
+          "message": "Introduce image2image command,models and default model ghiblify",
+          "author": "karamble",
+          "date": "2025-04-15T07:56:00Z",
+          "url": "https://github.com/karamble/braibot/commit/66c5c01446036718660daf1e396709cd498593e0"
+        },
+        {
+          "sha": "c556c4352bda",
+          "message": "Optimize falapi structure, remove type duplication",
+          "author": "karamble",
+          "date": "2025-04-15T06:55:05Z",
+          "url": "https://github.com/karamble/braibot/commit/c556c4352bdaa4c1922c3c968ddebe53af493326"
+        },
+        {
+          "sha": "ab60e66aa139",
+          "message": "Clean up of the bot commands structure into an own internal package",
+          "author": "karamble",
+          "date": "2025-04-14T20:17:38Z",
+          "url": "https://github.com/karamble/braibot/commit/ab60e66aa13989a2f336a564f22374f01ae03c05"
+        },
+        {
+          "sha": "9843d98e9c24",
+          "message": "fix asset-server configuration wizard",
+          "author": "karamble",
+          "date": "2025-04-14T10:52:56Z",
+          "url": "https://github.com/karamble/braibot/commit/9843d98e9c24df9caadaf4f3ed18ebe1cee0cd80"
+        },
+        {
+          "sha": "e4468b07a474",
+          "message": "introduce asset server with setup wizard",
+          "author": "karamble",
+          "date": "2025-04-13T20:27:42Z",
+          "url": "https://github.com/karamble/braibot/commit/e4468b07a474e8b5515adad33b68e5a9e6f16946"
+        },
+        {
+          "sha": "fcf2d71b503d",
+          "message": "help output for listmodels command and licensing",
+          "author": "karamble",
+          "date": "2025-04-13T19:09:30Z",
+          "url": "https://github.com/karamble/braibot/commit/fcf2d71b503dddb88b3286cf8fe0611467980432"
+        },
+        {
+          "sha": "2a43a0e1bf39",
+          "message": "add readme for ogg audio converter",
+          "author": "karamble",
+          "date": "2025-04-13T17:11:42Z",
+          "url": "https://github.com/karamble/braibot/commit/2a43a0e1bf3919239ba35a483927270029f7b983"
+        },
+        {
+          "sha": "47365e81fc7f",
+          "message": "add readme to the falapi for BisonBotKit package",
+          "author": "karamble",
+          "date": "2025-04-13T17:01:30Z",
+          "url": "https://github.com/karamble/braibot/commit/47365e81fc7fa94be5a6d485334edb74e67f7711"
+        },
+        {
+          "sha": "6c50f920bd29",
+          "message": "move db to an internal database module",
+          "author": "karamble",
+          "date": "2025-04-13T16:51:29Z",
+          "url": "https://github.com/karamble/braibot/commit/6c50f920bd294c4fb456149204e494444716cdd8"
+        },
+        {
+          "sha": "33ba9cf5348f",
+          "message": "ensure voice-id is used on text2speech",
+          "author": "karamble",
+          "date": "2025-04-13T16:40:40Z",
+          "url": "https://github.com/karamble/braibot/commit/33ba9cf5348f093a4180fb70fb1b4202e40a3b4b"
+        },
+        {
+          "sha": "a123e8ad57fc",
+          "message": "move fal-api to internal",
+          "author": "karamble",
+          "date": "2025-04-13T16:11:45Z",
+          "url": "https://github.com/karamble/braibot/commit/a123e8ad57fcf07b36f217f18978ba5238a7057e"
+        },
+        {
+          "sha": "254f1c1cfd4a",
+          "message": "move opus audio converter into internal functions",
+          "author": "karamble",
+          "date": "2025-04-13T14:20:08Z",
+          "url": "https://github.com/karamble/braibot/commit/254f1c1cfd4a19d459182e2fafe69160f7ce097d"
+        },
+        {
+          "sha": "b84a7ca57653",
+          "message": "add readme and license",
+          "author": "karamble",
+          "date": "2025-04-12T23:31:18Z",
+          "url": "https://github.com/karamble/braibot/commit/b84a7ca576536b48f3b69776f50d82324387a135"
+        },
+        {
+          "sha": "36d951a76653",
+          "message": "improve readability for listmodels command",
+          "author": "karamble",
+          "date": "2025-04-12T21:54:56Z",
+          "url": "https://github.com/karamble/braibot/commit/36d951a766533fd36de226aa47a3a1454b550311"
+        },
+        {
+          "sha": "868dfb5bfab2",
+          "message": "improve readability of help command",
+          "author": "karamble",
+          "date": "2025-04-12T21:46:12Z",
+          "url": "https://github.com/karamble/braibot/commit/868dfb5bfab2ff88cbab8e42fecbcf892447b207"
+        },
+        {
+          "sha": "3f3e289d2ee0",
+          "message": "introducing text2speech command",
+          "author": "karamble",
+          "date": "2025-04-12T21:35:52Z",
+          "url": "https://github.com/karamble/braibot/commit/3f3e289d2ee0a0d4f4156087948b41d0cf7ffe40"
+        },
+        {
+          "sha": "17618d8b1a77",
+          "message": "add rate command to get current exchange rates in btc and usd",
+          "author": "karamble",
+          "date": "2025-04-12T17:51:44Z",
+          "url": "https://github.com/karamble/braibot/commit/17618d8b1a77dc86b4c8df1f91c6fadf65982f0f"
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "repo": "decred/dcrdex",
+      "tag": "v1.0.3",
+      "name": "v1.0.3",
+      "prerelease": false,
+      "publishedAt": "2025-04-30T20:19:40Z",
+      "body": "# DCRDEX v1.0.3\n\nThis release contains several important fixes and improvements.  All users are advised to update.\n\nPlease read the [v1.0.0 release notes](https://github.com/decred/dcrdex/releases/tag/v1.0.0) for a full list of changes since v0.6.\n\n## Fixes and Improvements\n\n- Allow Firo to send to an EXX address ([#3119](https://github.com/decred/dcrdex/pull/3119))\n- Fix Electrum Firo mm issues ([#3202](https://github.com/decred/dcrdex/pull/3202))\n- Use server's fee rate for swap fee estimates ([#3200](https://github.com/decred/dcrdex/pull/3200))\n- Add messaging for penalty compensation ([#3188](https://github.com/decred/dcrdex/pull/3188))\n- Update dcrwallet to 4.3.0 ([#3197](https://github.com/decred/dcrdex/pull/3197))\n- Update feature-policy header ([#3193](https://github.com/decred/dcrdex/pull/3193))\n- Fix Polygon wallet connected/disconnected notification spam ([#3163](https://github.com/decred/dcrdex/pull/3163))\n- Shorten systray tooltip ([#3183](https://github.com/decred/dcrdex/pull/3183))\n- Ignore irrelevant connect errors ([#3182](https://github.com/decred/dcrdex/pull/3182))\n- Handle Binance invalid listen key error ([#3139](https://github.com/decred/dcrdex/pull/3139))\n- Fix Ethereum wallet user action resolution handling ([#3178](https://github.com/decred/dcrdex/pull/3178))\n- Account for multi-split buffer when making MultiTrade ([#3156](https://github.com/decred/dcrdex/pull/3156))\n- Fix market-maker balance handling for shared txs across matches ([#3138](https://github.com/decred/dcrdex/pull/3138))\n- Fix Polygon polygon symbol conversion ([#3118](https://github.com/decred/dcrdex/pull/3118))\n- Update static chinese translations ([#3071](https://github.com/decred/dcrdex/pull/3071))\n- Translation German translations ([#3124](https://github.com/decred/dcrdex/pull/3124))\n- Store correct Bitcoin tx history refund hash ([#3142](https://github.com/decred/dcrdex/pull/3142))\n- Correct for Binance lot size and rate step filters ([#3093](https://github.com/decred/dcrdex/pull/3093))\n- Populate the core.Exchange map fields even when not connected ([#3103](https://github.com/decred/dcrdex/pull/3103))\n- Avoid error on RunStatsNote ([#3104](https://github.com/decred/dcrdex/pull/3104))\n- Parse Binance error responses ([#3090](https://github.com/decred/dcrdex/pull/3090))\n\n## Code Summary\n\n530 files changed, 46490 insertions(+), 8867 deletions(-)\n\n- Marton (@martonp)\n- @dev-warrior777\n- JoeGruffins (@JoeGruffins)\n- Brian Stafford (@buck54321)\n- @karamble\n- @norwnd\n...",
+      "url": "https://github.com/decred/dcrdex/releases/tag/v1.0.3"
+    }
+  ],
+  "newRepos": [],
+  "contributors": [
+    {
+      "login": "karamble",
+      "pullRequests": 0,
+      "commits": 40
+    },
+    {
+      "login": "JoeGruffins",
+      "pullRequests": 10,
+      "commits": 0
+    },
+    {
+      "login": "jholdstock",
+      "pullRequests": 7,
+      "commits": 0
+    },
+    {
+      "login": "miki-totefu",
+      "pullRequests": 7,
+      "commits": 0
+    },
+    {
+      "login": "martonp",
+      "pullRequests": 4,
+      "commits": 0
+    },
+    {
+      "login": "jrick",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "peterzen",
+      "pullRequests": 3,
+      "commits": 0
+    },
+    {
+      "login": "buck54321",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "riskrose",
+      "pullRequests": 2,
+      "commits": 0
+    },
+    {
+      "login": "careworry",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "closeobserve",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "davecgh",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "dreacot",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "jzbz",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "todaymoon",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "ukane-philemon",
+      "pullRequests": 1,
+      "commits": 0
+    },
+    {
+      "login": "xixishidibei",
+      "pullRequests": 1,
+      "commits": 0
+    }
+  ]
+}
