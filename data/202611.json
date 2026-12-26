@@ -1188,6 +1188,58 @@
       "url": "https://github.com/jzbz/dcr-whitepaper"
     }
   ],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "4wkUMp1lRNM",
+      "title": "Private. Verifiable. Decred. #privacy #crypto",
+      "date": "2026-11-08",
+      "seconds": 41,
+      "kind": "short",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=4wkUMp1lRNM"
+    },
+    {
+      "channel": "Decred",
+      "id": "kB0-azPDA_A",
+      "title": "Privacy Without Sacrificing Transparency: The Decred Approach",
+      "date": "2026-11-13",
+      "seconds": 218,
+      "kind": "video",
+      "description": "Who can see your financial transactions? Who controls your money? And can you really have financial privacy without sacrificing transparency?\n\nFinancial privacy is about much more than hiding how much money you have. It's about controlling access to your financial information, maintaining ownership of your funds and being able to independently verify your money.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=kB0-azPDA_A"
+    },
+    {
+      "channel": "Decred",
+      "id": "szy1I5b3uE8",
+      "title": "Decred Fundamentals when the markets turn ugly",
+      "date": "2026-11-25",
+      "seconds": 224,
+      "kind": "video",
+      "description": "When cryptocurrency markets turn ugly, it's time to remember the fundamentals.\n\nIs the network itself getting weaker, or is the market simply undervaluing what it's already built?\n\nIn Decred's case, the fundamentals are strong.\n\nUnlike simply holding DCR in a wallet, Decred stakeholders actively commit their coins to purchase tickets. These tickets lock up DCR and give holders the opportunity to participate directly in network security, governance, and consensus.\n\nIn other words, staking isn't just about earning a return. It's about having a financial stake in the direction and future of the network.\n\nDuring recent market turbulence, Decred has maintained remarkably strong participation, with more than 63% of its circulating supply staked, representing over 11.32 million DCR committed to tickets.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=szy1I5b3uE8"
+    },
+    {
+      "channel": "Decred",
+      "id": "UeP4o6FXf-c",
+      "title": "Decred Dev Update - v2.1.7 & More",
+      "date": "2026-11-29",
+      "seconds": 596,
+      "kind": "video",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=UeP4o6FXf-c"
+    },
+    {
+      "channel": "Decred",
+      "id": "mLmI0XIps3w",
+      "title": "The bubble burst and Decred staking - State of the market",
+      "date": "2026-11-29",
+      "seconds": 3450,
+      "kind": "live",
+      "description": "Has the crypto bubble finally burst? While markets struggle and sentiment turns sour, Decred staking tells an interesting story. With a huge proportion of DCR locked up in staking, are Decred holders seeing something the rest of the market is missing?\n\nWe'll dive into Decred's latest November developments, explore the staking numbers, and discuss 10 major stories shaping the wider crypto market.\n\nIs this the beginning of the end, or just another opportunity in disguise?\n\nJoin us LIVE and have your say!",
+      "url": "https://www.youtube.com/watch?v=mLmI0XIps3w"
+    }
+  ],
   "contributors": [
     {
       "login": "jzbz",
