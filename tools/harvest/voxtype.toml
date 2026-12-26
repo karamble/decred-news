@@ -1,0 +1,6 @@
+# The transcription model of the harvest (voxtype, whisper). base.en runs
+# about six times faster than real time on a laptop CPU; the gists take
+# names from the video descriptions, not from the transcript.
+[whisper]
+model = "base.en"
+language = "en"

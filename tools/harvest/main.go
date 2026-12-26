@@ -6,12 +6,28 @@
 // data/YYYYMM.json, the facts a Decred Journal issue is written from:
 // merged pull requests, commits, releases and new repositories on GitHub
 // (sources.json), chain figures, treasury spends, Politeia votes and
-// consensus agendas (the dcrdata-rs API at data.dcr.pw).
+// consensus agendas (the dcrdata-rs API at data.dcr.pw), and the uploads
+// of the followed YouTube channels.
 //
 //	go run ./tools/harvest -from 2024-01 -to 2024-12
 //
 // GitHub is read through the gh command (its own login and User-Agent);
-// data.dcr.pw with the HTTP library's default User-Agent.
+// data.dcr.pw with the HTTP library's default User-Agent; YouTube through
+// yt-dlp (its own User-Agent).
+//
+// Each upload of the range but a Short is transcribed into
+// transcripts/<id>.txt: yt-dlp fetches the audio (throttled), ffmpeg makes
+// it 16 kHz mono, voxtype (whisper, the model pinned in
+// tools/harvest/voxtype.toml) writes the text, and the audio is deleted,
+// before the next upload is read. A monthly run takes the month's uploads
+// from the channel's public feed and downloads only those; a backfill of
+// older months walks the whole upload list (see loadVideos). If YouTube asks to sign in to prove the
+// requests are not a bot, the YouTube part stops: no sign-in, no
+// workaround. Transcripts are kept out of the repository; they are
+// read to write the issue's gist of each video, never published.
+//
+// -videos-only adds the uploads, and their transcripts, to data files that
+// exist already and changes nothing else in them.
 package main
 
 import (
@@ -42,6 +58,7 @@ type sources struct {
 	Orgs     []string `json:"orgs"`
 	Repos    []string `json:"repos"`
 	Personal []string `json:"personal"`
+	YouTube  []string `json:"youtube"` // channel ids (UC...)
 }
 
 // Month is one data file.
@@ -58,6 +75,7 @@ type Month struct {
 	Commits     []RepoCommit `json:"commits"`
 	Releases    []Release    `json:"releases"`
 	NewRepos    []Repo       `json:"newRepos"`
+	Videos      []Video      `json:"videos"`
 	People      []Person     `json:"contributors"`
 	Notes       []string     `json:"notes,omitempty"`
 }
@@ -163,6 +181,19 @@ type Repo struct {
 	URL         string `json:"url"`
 }
 
+// Video is one upload of a followed YouTube channel: a video, a Short or a
+// past live stream.
+type Video struct {
+	Channel     string `json:"channel"`
+	ID          string `json:"id"`
+	Title       string `json:"title"`
+	Date        string `json:"date"` // YYYY-MM-DD, UTC: published, or streamed for a live stream
+	Seconds     int    `json:"seconds"`
+	Kind        string `json:"kind"` // video, short or live
+	Description string `json:"description,omitempty"`
+	URL         string `json:"url"`
+}
+
 // Person is one contributor of the month. Core is true when they have
 // merged work or commits in a repository of a followed org (decred): the
 // issue thanks the core contributors first, then the community and
@@ -178,6 +209,10 @@ func main() {
 	from := flag.String("from", "", "first month, YYYY-MM")
 	to := flag.String("to", "", "last month, YYYY-MM (default: from)")
 	out := flag.String("out", "data", "output directory")
+	videosOnly := flag.Bool("videos-only", false, "only add the YouTube uploads (and their transcripts) to existing data files")
+	doTranscribe := flag.Bool("transcribe", true, "download the audio of each upload but Shorts and transcribe it")
+	transcripts := flag.String("transcripts", "transcripts", "directory of the transcripts (kept out of git)")
+	flag.DurationVar(&ytPause, "yt-pause", ytPause, "least wait between two YouTube uploads")
 	flag.Parse()
 	if *to == "" {
 		*to = *from
@@ -199,6 +234,53 @@ func main() {
 		log.Fatal(err)
 	}
 	rangeEnd := end.AddDate(0, 1, 0)
+
+	log.Printf("uploads of %d YouTube channels", len(src.YouTube))
+	dir := *transcripts
+	if !*doTranscribe {
+		dir = ""
+	}
+	// -videos-only writes each month's list as soon as the walk is past it
+	// (a margin of three days for streams dated before they came out), so
+	// the months come in one by one, newest first.
+	spliced := map[string]bool{}
+	splice := func(sofar []Video, upTo time.Time) {
+		for m := start; !m.After(end); m = m.AddDate(0, 1, 0) {
+			key := m.Format("200601")
+			if spliced[key] || !m.After(upTo) {
+				continue
+			}
+			vs := videosIn(sofar, m, m.AddDate(0, 1, 0))
+			if err := spliceVideos(filepath.Join(*out, key+".json"), vs); err != nil {
+				log.Fatal(err)
+			}
+			spliced[key] = true
+			log.Printf("%s: %d videos", m.Format("2006-01"), len(vs))
+		}
+	}
+	var progress func([]Video, time.Time)
+	if *videosOnly {
+		progress = func(sofar []Video, d time.Time) { splice(sofar, d.Add(3*24*time.Hour)) }
+	}
+	videos, unread, failed, err := loadVideos(src.YouTube, start, rangeEnd, dir, progress)
+	videoNotes := append(append([]string{}, unread...), failed...)
+	if err != nil {
+		if *videosOnly {
+			log.Fatalf("videos: %v", err)
+		}
+		log.Printf("videos: %v", err)
+		videoNotes = append(videoNotes, "videos: "+err.Error())
+	}
+	if *videosOnly {
+		for _, n := range videoNotes {
+			log.Print(n)
+		}
+		if len(unread) > 0 {
+			log.Fatal("some uploads could not be read; the months not written yet are left as they are")
+		}
+		splice(videos, start.Add(-time.Nanosecond))
+		return
+	}
 
 	log.Print("chain series")
 	days, err := loadDays()
@@ -238,7 +320,7 @@ func main() {
 			HarvestedAt: time.Now().UTC().Format(time.RFC3339),
 			Chain:       chainFor(days, m, next),
 			Treasury:    []TreasuryTx{}, Proposals: []Proposal{}, Agendas: []Agenda{}, PRs: []PR{},
-			Commits: []RepoCommit{}, Releases: []Release{}, NewRepos: []Repo{}, People: []Person{},
+			Commits: []RepoCommit{}, Releases: []Release{}, NewRepos: []Repo{}, Videos: []Video{}, People: []Person{},
 		}
 		if p, err := monthPrice(m); err != nil {
 			mo.Notes = append(mo.Notes, "average price: "+err.Error())
@@ -281,11 +363,13 @@ func main() {
 		}
 		mo.Commits = commitsFor(commits, m, next)
 		mo.People = people(mo.PRs, mo.Commits, src.Orgs)
+		mo.Videos = videosIn(videos, m, next)
+		mo.Notes = append(mo.Notes, videoNotes...)
 		if err := write(filepath.Join(*out, m.Format("200601")+".json"), mo); err != nil {
 			log.Fatal(err)
 		}
-		log.Printf("%s: %d PRs, %d releases, %d proposals, %d treasury, %d commit repos",
-			mo.Month, len(mo.PRs), len(mo.Releases), len(mo.Proposals), len(mo.Treasury), len(mo.Commits))
+		log.Printf("%s: %d PRs, %d releases, %d proposals, %d treasury, %d commit repos, %d videos",
+			mo.Month, len(mo.PRs), len(mo.Releases), len(mo.Proposals), len(mo.Treasury), len(mo.Commits), len(mo.Videos))
 	}
 }
 

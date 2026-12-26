@@ -4,21 +4,24 @@ From January 2024 on, each issue is written from one data file,
 `data/YYYYMM.json`, made by `go run ./tools/harvest -from YYYY-MM`. The
 file holds the month's merged pull requests, commits, releases and new
 repositories on GitHub (the list in `sources.json`), chain figures, treasury
-spends, Politeia votes and consensus agendas. Issues up to December 2023 are
+spends, Politeia votes and consensus agendas, and the uploads of the YouTube
+channels in `sources.json` (the official Decred channel, DecredTV). The
+harvest also transcribes each upload but Shorts into `transcripts/<id>.txt`;
+the transcripts stay out of git and are only read to write the gists. Issues up to December 2023 are
 the original Journal; their only addition is an `**Average price**: $X`
 line at the top of their Network section, in their own style.
 
 ## Rules
 
 - **Only what the data file says.** Every fact in the issue comes from the
-  month's data file, and every development, release and proposal line links
-  its source (pull request, release, proposal, transaction). Nothing from
-  memory or other months.
+  month's data file (and, for a video's gist, its transcript), and every
+  development, release and proposal line links its source (pull request,
+  release, proposal, transaction). Nothing from memory or other months.
 - **For people, not for developers.** Say what changed for users, node
   operators, stakers and traders first; the internals only when they are the
   news. Skip dependency bumps, CI changes, typo fixes and refactors unless
   they matter, or fold them into one line.
-- **Compact.** About 800 to 1500 words. Short bullets, plain sentences, past
+- **Compact.** About 800 to 1500 words, not counting the Media section. Short bullets, plain sentences, past
   tense. A reader should get the month in five minutes.
 - **Neutral.** The month's average price (`avgPriceUsd` in the data file)
   is the only price figure, a plain row in the Network table: no price talk,
@@ -70,7 +73,34 @@ Leave out a section the month has nothing for.
    link) and consensus agenda events.
 5. `## Ecosystem` - community projects outside the decred organization:
    jzbz's Decred projects, decredcommunity's projects, new repositories.
-6. `## Contributors` - one paragraph thanking everyone with merged work or
+6. `## Media` - the month's uploads of the official Decred YouTube channel,
+   under `### Videos`, oldest first; every upload in the data file. Each
+   video but a Short is a bold title line followed by its gist:
+
+   ```
+   **[Is Your Public Key a Ticking Time Bomb?](https://www.youtube.com/watch?v=NNTDwUq2OxE)** (December 22, 7 min)
+
+   One or two paragraphs.
+   ```
+
+   - The title as in the data file, made ASCII (an em dash becomes " - ").
+     After the date the length in minutes, and `live` for a past live
+     stream: `(December 21, live, 73 min)`.
+   - The gist is one or two paragraphs, at most 200 words, written from the
+     transcript: what the video covers and what it argues, attributed to
+     the speakers ("Jake Yocom-Piatt argues ..."), never stated as fact by
+     the Journal. A short explainer usually needs one paragraph, a long
+     talk two.
+   - Names as the video description spells them (the transcript is
+     machine-made and mishears names).
+   - No price talk, predictions or market calls, even from market videos:
+     say what topics were discussed, not where the price is going.
+   - No quotes longer than a few words, and nothing from the transcript is
+     copied into the repository.
+   - Shorts get no gist: one closing line, `Shorts: [Title](url) (November
+     8), [Title](url) (November 20).`
+   - Leave the section out when the month has no uploads.
+7. `## Contributors` - one paragraph thanking everyone with merged work or
    commits that month, by handle, in two groups: first the core
    contributors, with work in the decred organization (`decred/`
    repositories), then the community and ecosystem contributors (every
@@ -85,10 +115,11 @@ Leave out a section the month has nothing for.
    @davecgh, @jrick and @martonp. Community and ecosystem contributors:
    @karamble and @miki-totefu." (singular "contributor" for a group of one;
    leave out a group with nobody in it).
-7. `## About this issue` - for backfilled issues: "This issue was written in
+8. `## About this issue` - for backfilled issues: "This issue was written in
    2026 from the public record: GitHub, the Decred chain through
-   data.dcr.pw, and Politeia. It covers development, governance and the
-   network; community, media and market news of the time are not included."
+   data.dcr.pw, Politeia, and the official Decred YouTube channel. It covers
+   development, governance, the network and the channel's videos; other
+   community, media and market news of the time are not included."
    Link the data file:
    `https://github.com/karamble/decred-news/blob/master/data/YYYYMM.json`.
 

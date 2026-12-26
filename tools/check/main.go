@@ -3,14 +3,17 @@
 // license that can be found in the LICENSE file.
 
 // check validates new-style issues against WRITING.md and their data files:
-// front matter, house style, length, and that every link in the issue is
-// one the month's data file holds (or the data file itself).
+// front matter, house style, length, that every link in the issue is one
+// the month's data file holds (or the data file itself), and that the Media
+// section lists every upload of the data file, with a gist of one or two
+// paragraphs for each one but Shorts.
 //
 //	go run ./tools/check journal/202402.md [more...]
 package main
 
 import (
 	"bytes"
+	"encoding/json"
 	"fmt"
 	"os"
 	"path/filepath"
@@ -77,10 +80,12 @@ func check(path string) []string {
 	if strings.Contains(body, "\n# ") || strings.HasPrefix(body, "# ") {
 		problems = append(problems, "the body has an H1; the page renders the title")
 	}
-	words := len(strings.Fields(body))
+	media := section(body, "Media")
+	words := len(strings.Fields(body)) - len(strings.Fields(media))
 	if words < 300 || words > 2000 {
-		problems = append(problems, fmt.Sprintf("%d words, want about 800 to 1500", words))
+		problems = append(problems, fmt.Sprintf("%d words without Media, want about 800 to 1500", words))
 	}
+	problems = append(problems, gists(media)...)
 	dataPath := filepath.Join(filepath.Dir(path), "..", "data", m[1]+m[2]+".json")
 	data, err := os.ReadFile(dataPath)
 	if err != nil {
@@ -95,5 +100,67 @@ func check(path string) []string {
 		}
 		problems = append(problems, "link not in the data file: "+u)
 	}
+	var d struct {
+		Videos []struct {
+			URL string `json:"url"`
+		} `json:"videos"`
+	}
+	if err := json.Unmarshal(data, &d); err != nil {
+		return append(problems, "data file: "+err.Error())
+	}
+	for _, v := range d.Videos {
+		if !strings.Contains(media, "("+v.URL+")") {
+			problems = append(problems, "video of the data file not in Media: "+v.URL)
+		}
+	}
+	return problems
+}
+
+// section returns the body of the "## name" section, or "".
+func section(body, name string) string {
+	i := strings.Index(body, "\n## "+name+"\n")
+	if i < 0 {
+		return ""
+	}
+	rest := body[i+len(name)+5:]
+	if j := strings.Index(rest, "\n## "); j >= 0 {
+		rest = rest[:j]
+	}
+	return rest
+}
+
+// gists checks the videos of the Media section: each title line
+// ("**[Title](url)** ...") is followed by one or two paragraphs of at most
+// 200 words. Shorts share one "Shorts:" line and have no gist.
+func gists(media string) []string {
+	var problems []string
+	title, paras, words := "", 0, 0
+	done := func() {
+		if title == "" {
+			return
+		}
+		if paras < 1 || paras > 2 || words > 200 {
+			problems = append(problems, fmt.Sprintf("gist of %s: %d paragraphs, %d words; want 1 or 2 paragraphs, at most 200 words", title, paras, words))
+		}
+		title, paras, words = "", 0, 0
+	}
+	for _, p := range strings.Split(media, "\n\n") {
+		p = strings.TrimSpace(p)
+		switch {
+		case p == "":
+		case strings.HasPrefix(p, "**["):
+			done()
+			title = p
+			if i := strings.Index(p, "]("); i > 0 {
+				title = p[3:i]
+			}
+		case strings.HasPrefix(p, "#"), strings.HasPrefix(p, "Shorts:"):
+			done()
+		case title != "":
+			paras++
+			words += len(strings.Fields(p))
+		}
+	}
+	done()
 	return problems
 }
