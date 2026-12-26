@@ -130,10 +130,11 @@ type PR struct {
 }
 
 type RepoCommit struct {
-	Repo    string   `json:"repo"`
-	Count   int      `json:"count"`
-	Authors []string `json:"authors"`
-	Shown   []Commit `json:"shown"` // the newest, up to 40
+	Repo     string         `json:"repo"`
+	Count    int            `json:"count"`
+	Authors  []string       `json:"authors"`
+	ByAuthor map[string]int `json:"byAuthor"`
+	Shown    []Commit       `json:"shown"` // the newest, up to 40
 }
 
 type Commit struct {
@@ -420,6 +421,11 @@ func chainFor(ds days, m, next time.Time) Chain {
 	open := first
 	if prev != nil {
 		open = prev
+		// The range covers the price the month opened at, so the start
+		// never falls outside it.
+		p := float64(prev.SBits) / 1e8
+		c.TicketPriceMinDCR = math.Min(c.TicketPriceMinDCR, p)
+		c.TicketPriceMaxDCR = math.Max(c.TicketPriceMaxDCR, p)
 	}
 	c.HeightStart = open.LastHeight + 1
 	if prev == nil {
@@ -704,7 +710,7 @@ func loadReleases(repos []string, start, end time.Time) []Release {
 				continue
 			}
 			out = append(out, Release{Repo: full, Tag: r.Tag, Name: r.Name, Prerelease: r.Prerelease,
-				PublishedAt: r.Published, Body: excerpt(r.Body, 2500), URL: r.URL})
+				PublishedAt: r.Published, Body: excerpt(r.Body, 6000), URL: r.URL})
 		}
 	}
 	return out
@@ -769,11 +775,12 @@ func commitsFor(all []rawCommit, m, next time.Time) []RepoCommit {
 		}
 		r := by[rc.repo]
 		if r == nil {
-			r = &RepoCommit{Repo: rc.repo}
+			r = &RepoCommit{Repo: rc.repo, ByAuthor: map[string]int{}}
 			by[rc.repo] = r
 			order = append(order, rc.repo)
 		}
 		r.Count++
+		r.ByAuthor[rc.c.Author]++
 		if !contains(r.Authors, rc.c.Author) {
 			r.Authors = append(r.Authors, rc.c.Author)
 		}
@@ -883,8 +890,8 @@ func people(prs []PR, commits []RepoCommit) []Person {
 		get(p.Author).PRs++
 	}
 	for _, rc := range commits {
-		for _, c := range rc.Shown {
-			get(c.Author).Commits++
+		for who, n := range rc.ByAuthor {
+			get(who).Commits += n
 		}
 	}
 	out := make([]Person, 0, len(by))
