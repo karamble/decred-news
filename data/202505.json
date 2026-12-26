@@ -418,6 +418,48 @@
   ],
   "releases": [],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "CoRL5tfX4Rs",
+      "title": "Decred Dev Update - New on-ramp with Alchemy Pay, Bison Wallet v1.0.3, & Cake Wallet Proposal!",
+      "date": "2025-05-07",
+      "seconds": 429,
+      "kind": "video",
+      "description": "0:00 -Start\n0:16 - Alchemy Pay\n0:41 - Bison Wallet Updates\n4:09 - Bison Bot Kit\n4:48 - Cake Wallet 2025 Proposal\n5:45 - BR AI Bot Proposal\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=CoRL5tfX4Rs"
+    },
+    {
+      "channel": "Decred",
+      "id": "dm0V-V0-VB4",
+      "title": "Decred's Lightning Network Integration: Pioneering Blockchain Scalability",
+      "date": "2025-05-21",
+      "seconds": 223,
+      "kind": "video",
+      "description": "Decred has pioneered the seamless integration of its Lightning Network with its core blockchain infrastructure, representing a significant advancement in the project's scalability and transaction efficiency. \n\nThis strategic development addresses fundamental throughput limitations while positioning Decred at the forefront of cryptocurrency innovation through a framework that balances security, speed, efficiency, and cost-effectiveness.\n\nIn this video we look at 10 standout features that should intrigue every scaling enthusiast!\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=dm0V-V0-VB4"
+    },
+    {
+      "channel": "Decred",
+      "id": "tN0YOR5vNJM",
+      "title": "What Makes Decred Different for AI Agent Development? State of the market",
+      "date": "2025-05-25",
+      "seconds": 7212,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen.\n\nWe're excited to have Aron Beierschmitt (@abearschmitt) joining us for a deep dive into cryptocurrency governance and emerging technologies. \n\nWe'll be exploring Aron's thought-provoking article \"The Sovereign Protocol Hiding in Plain Sight\" (https://mirror.xyz/0xcodexvc.eth/Ylrhh3NRbTIEzk1ZmQfTkTNmoSysSE7RRU_BJuWEvO8), where they examine the hidden potential within existing blockchain protocols and what true sovereignty means in the decentralised world.\n\nAdditionally, we'll discuss the fascinating intersection of artificial intelligence and blockchain infrastructure, specifically how AI integration could enhance and evolve Decred's ecosystem. From governance optimisation to network security, we'll explore the possibilities and challenges of bringing AI into decentralised autonomous systems.\n\nGet ready for an engaging conversation about the future of decentralised governance, protocol sovereignty, and the role of AI in shaping tomorrow's blockchain landscape!\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5375581599039488",
+      "url": "https://www.youtube.com/watch?v=tN0YOR5vNJM"
+    },
+    {
+      "channel": "Decred",
+      "id": "JIfSax9SNv0",
+      "title": "Decred: Getting started in 2025",
+      "date": "2025-05-30",
+      "seconds": 142,
+      "kind": "video",
+      "description": "In 2025 Decred has four wallets that will suit a wide range of users needs. Getting started with Decred has never been easier and as we develop our key partnerships users will start to benefit from a range of unique and exciting use cases. \n\nDepending on the kind of crypto user you are will determine the wallet that is best suited to your needs. As your journey progresses, you’ll want more advanced features and Decred has you covered every step of the way.\n\nCake Wallet - Lightweight, Sleek & Hassle Free Mobile Wallet \nDecrediton - Fully Featured, Maximum Security Full Node or SPV Vault\nBison Wallet - Advanced Multi Coin Wallet With P2P Exchange\nBison Relay - Fully Featured, Next-Gen Web3 Wallet\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=JIfSax9SNv0"
+    }
+  ],
   "contributors": [
     {
       "login": "karamble",
