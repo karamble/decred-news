@@ -234,6 +234,38 @@
   "commits": [],
   "releases": [],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "j11XNF9BoYg",
+      "title": "90 Days of Bison Wallet  - state of the market",
+      "date": "2024-12-08",
+      "seconds": 3538,
+      "kind": "live",
+      "description": "Bison Wallet’s first 90 days have been nothing short of incredible! In this episode, we’ll unpack the highlights, complete some trades and look at what comes next for the world's first P2P atomic swap exchange.",
+      "url": "https://www.youtube.com/watch?v=j11XNF9BoYg"
+    },
+    {
+      "channel": "Decred",
+      "id": "oZYkMUDjjnM",
+      "title": "Exploring Digital Wallet Technology",
+      "date": "2024-12-24",
+      "seconds": 203,
+      "kind": "video",
+      "description": "There is a convoluted approach to marketing crypto wallet technology that favours ease of use over sovereignty and trustlessness. Let’s evaluate the most popular crypto wallets based on the singular principle of the control that a user has over their coins.\n\nIn crypto, there are six main wallet types. In order of most decentralised and trustless, from best to worst, we have:\n\n1. Running your own full node / wallet and connecting to its RPC services\n2. Modern SPV\n3. Electrum-style clients\n4. Legacy SPV\n5. Ethereum-based public RPC providers (like metamask)\n6. Keys on exchange\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=oZYkMUDjjnM"
+    },
+    {
+      "channel": "Decred",
+      "id": "6S3El5nwuWE",
+      "title": "Decred is Feature Rich",
+      "date": "2024-12-30",
+      "seconds": 156,
+      "kind": "video",
+      "description": "The interesting thing about decentralised networks is they keep working and improving even if you’ve been away. Decred is a prime example of a network that hasn’t stopped innovating on its original concepts. \n\nGoing forward into 2025, we’re likely to see our network effect increase significantly, this is for a multitude of reasons but none more prominent than the permissionless nature of our technology. \n\nThe Decred network is multi-faceted, all of which, has now come together to form a digital infrastructure that makes the coin holder sovereign over the network.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=6S3El5nwuWE"
+    }
+  ],
   "contributors": [
     {
       "login": "jrick",
