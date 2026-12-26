@@ -31,6 +31,32 @@ var errBotCheck = errors.New("YouTube asks to sign in to confirm this is not a b
 // that is live now or still to come, a members-only or private video.
 var errNotPublic = errors.New("not a public release")
 
+// knownVideos are the uploads the data files already list, by id. The walk
+// takes them from there instead of asking YouTube again, so a backfill that
+// was stopped (by a bot check, say) resumes with only the requests it still
+// needs.
+var knownVideos = map[string]Video{}
+
+// loadKnownVideos fills knownVideos from the data files in dir.
+func loadKnownVideos(dir string) {
+	files, _ := filepath.Glob(filepath.Join(dir, "*.json"))
+	for _, f := range files {
+		b, err := os.ReadFile(f)
+		if err != nil {
+			continue
+		}
+		var m struct {
+			Videos []Video `json:"videos"`
+		}
+		if json.Unmarshal(b, &m) != nil {
+			continue
+		}
+		for _, v := range m.Videos {
+			knownVideos[v.ID] = v
+		}
+	}
+}
+
 // ytPause is the least wait between two uploads. When an upload is
 // transcribed, the transcription spaces the requests by minutes anyway.
 var ytPause = 8 * time.Second
@@ -176,7 +202,30 @@ func loadVideos(channels []string, start, end time.Time, dir string, progress fu
 			return nil, nil, nil, err
 		}
 		older := 0
+	walk:
 		for _, id := range ids {
+			if k, ok := knownVideos[id]; ok {
+				d, _ := time.Parse(time.DateOnly, k.Date)
+				switch {
+				case !d.Before(end):
+					continue
+				case d.Before(start):
+					if older++; older == 3 {
+						break walk
+					}
+					continue
+				default:
+					_, err := os.Stat(filepath.Join(dir, id+".txt"))
+					if dir == "" || k.Kind == "short" || err == nil {
+						videos = append(videos, k)
+						older = 0
+						if progress != nil && len(unread) == 0 {
+							progress(videos, d)
+						}
+						continue
+					}
+				}
+			}
 			v, f, err := walkUpload(id, shorts[id], start, dir, older == 0)
 			time.Sleep(ytPause)
 			if stop, skip := handle(id, err); stop != nil {

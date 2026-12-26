@@ -291,6 +291,7 @@ func main() {
 	if *videosOnly {
 		progress = func(sofar []Video, d time.Time) { splice(sofar, d.Add(3*24*time.Hour)) }
 	}
+	loadKnownVideos(*out)
 	videos, unread, failed, err := loadVideos(src.YouTube, start, rangeEnd, dir, progress)
 	videoNotes := append(append([]string{}, unread...), failed...)
 	if err != nil {
