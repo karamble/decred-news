@@ -630,6 +630,68 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "FGrLJT3wMPw",
+      "title": "Bison Wallet Tutorial: Trustless Atomic-Swap Trading",
+      "date": "2024-11-09",
+      "seconds": 392,
+      "kind": "video",
+      "description": "Get Bison Wallet: bisonwallet.org\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=FGrLJT3wMPw"
+    },
+    {
+      "channel": "Decred",
+      "id": "Mw2C1BycHhI",
+      "title": "US election and what it means for crypto - State of the market",
+      "date": "2024-11-10",
+      "seconds": 3893,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen. The outcome of the US 2024 election has been confirmed, Donald Trump is the clear winner. But what does this mean for crypto and the wider global economy?",
+      "url": "https://www.youtube.com/watch?v=Mw2C1BycHhI"
+    },
+    {
+      "channel": "Decred",
+      "id": "Ip7NIMs-39w",
+      "title": "Bison Wallet tutorial: Basic Market Maker - Quick Placements",
+      "date": "2024-11-17",
+      "seconds": 258,
+      "kind": "video",
+      "description": "Bison Wallet’s Basic Market Maker Quick Placement bots allow users to build markets and add liquidity to order books.\n\nBefore getting started, it’s important to note that Market Making isn’t always profitable and does come with risks. If you are new to market making, it’s best to start with a small amount of funds and test your market maker strategies thoroughly.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=Ip7NIMs-39w"
+    },
+    {
+      "channel": "Decred",
+      "id": "FJUnBqlp1HI",
+      "title": "Decred Development Update - Version 2.0.5 & DCR/USDC pair on Bison Wallet!",
+      "date": "2024-11-22",
+      "seconds": 467,
+      "kind": "video",
+      "description": "0:00 - Start\n0:16 - Supply Metrics\n1:00 - DCR/USDC Pair\n1:17 - Trump Victory\n2:04 - Decred Developments\n4:37 - Bison Wallet Tutorial\n5:11 - Bison Explorer\n5:29 - Bison Relay Updates\n5:55 - Proposals \n6:05 - More Bison Wallet Tutorials\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=FJUnBqlp1HI"
+    },
+    {
+      "channel": "Decred",
+      "id": "8kAzHhYfwaM",
+      "title": "Bison Wallet: Market Making Beyond Basics",
+      "date": "2024-11-26",
+      "seconds": 258,
+      "kind": "video",
+      "description": "Bison Wallet Market Makers are relatively straightforward to setup and get running. But under the hood there are some additional options to further customise your bot strategies. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=8kAzHhYfwaM"
+    },
+    {
+      "channel": "Decred",
+      "id": "1JlQcuThP2Q",
+      "title": "Bison Wallet: How to send USDC from Coinbase to Bison Wallet",
+      "date": "2024-11-30",
+      "seconds": 151,
+      "kind": "video",
+      "description": "Centralised exchanges are the new banks. If you don’t play by their rules, you’re an outsider. As such, Decred has needed to develop technologies to circumvent these crypto gatekeepers. \n\nNot being listed on centralised exchanges like Coinbase and Kraken has hindered the larger crypto community from discovering the project. It’s also had a detrimental effect on the perceived value. \n\nThe solution to this problem was for Decred to build its own exchange. One that would eventually connect the project back to these markets and liquidity. \n\nWith the latest release of Bison Wallet (version 1.2) we are one step closer to this goal. One major bonus to this release is we can now connect directly to Coinbase using USDC.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=1JlQcuThP2Q"
+    }
+  ],
   "contributors": [
     {
       "login": "buck54321",
