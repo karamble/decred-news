@@ -5,7 +5,8 @@ From January 2024 on, each issue is written from one data file,
 file holds the month's merged pull requests, commits, releases and new
 repositories on GitHub (the list in `sources.json`), chain figures, treasury
 spends, Politeia votes and consensus agendas. Issues up to December 2023 are
-the original Journal and are not edited.
+the original Journal; their only addition is an `**Average price**: $X`
+line at the top of their Network section, in their own style.
 
 ## Rules
 
