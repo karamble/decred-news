@@ -546,6 +546,28 @@
   ],
   "releases": [],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "8hE-zXBnYkg",
+      "title": "A Decade of Decred: Hybrid Security and Efficiency",
+      "date": "2026-03-27",
+      "seconds": 146,
+      "kind": "video",
+      "description": "A blockchain, if it’s built right, shouldn’t just shine when everything is going well—it should be engineered to survive when everything is falling apart. The real test isn’t in bull markets or hype cycles. It’s in stress, uncertainty, and attack.\n\nYet much of the crypto space leans on narratives that sound good at a glance: endless scaling, limitless money creation, or “decentralisation” that quietly erodes over time. These ideas promise evolution without trade-offs. But when you look closer—when you actually run the numbers—they begin to crack. Under even modest pressure, the story often doesn’t hold.\n\nThat’s where dee-cred takes a different path. It’s designed with adversity in mind, treating efficiency not as a bonus, but as a requirement across every layer of the system.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=8hE-zXBnYkg"
+    },
+    {
+      "channel": "Decred",
+      "id": "TUc__ZaKKv0",
+      "title": "Building in a prolonged bear market",
+      "date": "2026-03-29",
+      "seconds": 3384,
+      "kind": "live",
+      "description": "Made with Restream Studio. Livestream on 30+ platforms at once via https://restream.io\n\nWelcome to Decred and the State of the Market, hosted by Exitus and PhoenixGreen.\n\nRight now, the global financial picture feels increasingly uncertain. Interest rates are rising, money printing continues, and the cost of everyday life keeps climbing. As pressure builds, we’re seeing markets shake, asset prices fall, and many projects struggle to survive under debt, overspending, and fragile foundations.\n\nBut challenging markets don’t just bring risk — they bring clarity and opportunity.\n\nSo where does Decred fit into this shifting landscape? What does its future look like in a tougher economic climate? And most importantly, how can we position ourselves to stay resilient, protect what we’ve built, and continue building for the long term?",
+      "url": "https://www.youtube.com/watch?v=TUc__ZaKKv0"
+    }
+  ],
   "contributors": [
     {
       "login": "JoeGruffins",
