@@ -695,6 +695,48 @@
       "url": "https://github.com/karamble/braibot"
     }
   ],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "nnWUzXsORZQ",
+      "title": "Buy and Sell Decred using Cake Wallet's built-in swap feature. #dcr #cakewallet #decred",
+      "date": "2026-01-17",
+      "seconds": 139,
+      "kind": "short",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=nnWUzXsORZQ"
+    },
+    {
+      "channel": "Decred",
+      "id": "8_DWc-3Xqj0",
+      "title": "Bison Wallet Dev Interview feat. Buck",
+      "date": "2026-01-18",
+      "seconds": 4181,
+      "kind": "live",
+      "description": "Welcome to today’s livestream, where we’re taking a deep dive into one of the most ambitious projects in decentralised finance. The question we’re asking is simple, but the implications are huge: Is Decred’s Bison Wallet still on track to become the world’s most advanced peer-to-peer atomic swap exchange?\n\nWe’ll explore the latest developments, what’s working, what’s changed, and how Bison Wallet compares to other decentralised exchange solutions. \n\nIf you care about true peer-to-peer trading, self-custody, and censorship resistance, this conversation is one you won’t want to miss.",
+      "url": "https://www.youtube.com/watch?v=8_DWc-3Xqj0"
+    },
+    {
+      "channel": "Decred",
+      "id": "vmkApwE2Mxk",
+      "title": "Treasury Spending: Funding the power of decentralisation",
+      "date": "2026-01-21",
+      "seconds": 206,
+      "kind": "video",
+      "description": "One of blockchain’s most powerful promises is the removal of centralised planning and closed-door decision-making that affects entire communities without meaningful participation. In most modern systems, governance over rules, spending, and direction remains opaque and concentrated. Blockchain technology offers a path forward—where decision-making authority rests directly with coin holders rather than intermediaries.\n\nDecred distinguishes itself within the blockchain ecosystem through its protocol-level approach to on-chain governance, particularly in how it manages its treasury. Instead of relying on foundations, multi-signature committees, or informal off-chain coordination, Decred enables stakeholders to govern treasury spending directly. This design ensures funding decisions are transparent, censorship-resistant, and verifiably aligned with the network’s long-term interests. Importantly, decentralisation in Decred extends beyond consensus and into capital allocation itself.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=vmkApwE2Mxk"
+    },
+    {
+      "channel": "Decred",
+      "id": "q53bpCKljpQ",
+      "title": "Decentralised Treasury: Gatekeepers don’t create innovation",
+      "date": "2026-01-29",
+      "seconds": 99,
+      "kind": "video",
+      "description": "Imagine a world where “innovation” is no longer shaped by gatekeepers, extractive middlemen, or venture capital structures designed to siphon value rather than create it. A world where builders, contributors, and users are aligned from day one. This is the promise of decentralised autonomous organisations—and Decred is already living it.\n\n- Decred DAO\n- Sovereign Fund\n- Coinholder Governance \n- Decentralised Treasury\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=q53bpCKljpQ"
+    }
+  ],
   "contributors": [
     {
       "login": "karamble",
