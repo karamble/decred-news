@@ -81,6 +81,7 @@ type Chain struct {
 	PoolStart           int64   `json:"ticketPoolStart"`
 	PoolEnd             int64   `json:"ticketPoolEnd"`
 	DifficultyChangePct float64 `json:"difficultyChangePct"`
+	AvgPriceUSD         float64 `json:"avgPriceUsd,omitempty"` // the month's average DCR/USDT price, complete months only
 }
 
 type TreasuryTx struct {
@@ -233,6 +234,11 @@ func main() {
 			Chain:       chainFor(days, m, next),
 			Treasury:    []TreasuryTx{}, Proposals: []Proposal{}, Agendas: []Agenda{}, PRs: []PR{},
 			Commits: []RepoCommit{}, Releases: []Release{}, NewRepos: []Repo{}, People: []Person{},
+		}
+		if p, err := monthPrice(m); err != nil {
+			mo.Notes = append(mo.Notes, "average price: "+err.Error())
+		} else {
+			mo.Chain.AvgPriceUSD = p
 		}
 		in := func(t time.Time) bool { return !t.Before(m) && t.Before(next) }
 		for _, t := range treasury {
@@ -609,6 +615,30 @@ func loadProposals(ds days, start, end time.Time) ([]Proposal, error) {
 		}
 	}
 	return out, nil
+}
+
+// monthPrice is the month's average DCR/USDT price (the rate used for
+// contractor invoices); 0 while the month is not complete.
+func monthPrice(m time.Time) (float64, error) {
+	resp, err := client.Get(fmt.Sprintf("https://dcrwages.jholdstock.uk/api/prices/%d/%d", m.Year(), int(m.Month())))
+	if err != nil {
+		return 0, err
+	}
+	defer resp.Body.Close()
+	if resp.StatusCode != http.StatusOK {
+		return 0, fmt.Errorf("HTTP %d", resp.StatusCode)
+	}
+	var p struct {
+		Avg      float64 `json:"avg_usdt_dcr_price"`
+		Complete bool    `json:"complete_month"`
+	}
+	if err := json.NewDecoder(resp.Body).Decode(&p); err != nil {
+		return 0, err
+	}
+	if !p.Complete {
+		return 0, nil
+	}
+	return round2(p.Avg), nil
 }
 
 // --- GitHub through gh

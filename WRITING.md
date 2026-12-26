@@ -19,8 +19,10 @@ the original Journal and are not edited.
   they matter, or fold them into one line.
 - **Compact.** About 800 to 1500 words. Short bullets, plain sentences, past
   tense. A reader should get the month in five minutes.
-- **Neutral.** No price talk, no predictions, no investment advice, no
-  hype. Report votes and outcomes as they were.
+- **Neutral.** The month's average price (`avgPriceUsd` in the data file)
+  is the only price figure, a plain row in the Network table: no price talk,
+  no predictions, no investment advice, no hype, and no name or link for
+  where the price comes from. Report votes and outcomes as they were.
 - **House style.** ASCII hyphens only, no em or en dashes, no emoji.
   Amounts as `8,177 DCR` and `$85,000`. GitHub handles as `@name`.
 - **Never name the AI model providers behind our own products.**
@@ -49,7 +51,8 @@ the body starts with the first section and has no H1.
 Leave out a section the month has nothing for.
 
 1. `## Network` - a table of the month's start and end: ticket price, ticket
-   pool, supply; the ticket price range; mining difficulty change. Then one
+   pool, supply, and an `| Average price | | $16.10 |` row; the ticket price
+   range; mining difficulty change. Then one
    or two sentences: blocks, transactions, tickets bought, votes, fees.
 2. `## Releases` - one bullet per release: **project version** (date), what
    it brings for users in one line, link.
@@ -61,7 +64,9 @@ Leave out a section the month has nothing for.
 4. `## Governance` - proposals whose vote ended: **name** by @author,
    approved or rejected, yes share and turnout, amount, and one line on what
    it funds (from the proposal text). Then votes started and new proposals,
-   treasury spends (amount, date, link) and consensus agenda events.
+   treasury spends (amount in DCR with the USD value at the month's average
+   price, `8,177 DCR (about $131,650 at the month's average price)`, date,
+   link) and consensus agenda events.
 5. `## Ecosystem` - community projects outside the decred organization:
    jzbz's Decred projects, decredcommunity's projects, new repositories.
 6. `## Contributors` - one line thanking everyone with merged work or

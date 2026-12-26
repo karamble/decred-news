@@ -20,7 +20,8 @@
     "ticketPriceMaxDcr": 283.24080649,
     "ticketPoolStart": 40824,
     "ticketPoolEnd": 41653,
-    "difficultyChangePct": -7.3
+    "difficultyChangePct": -7.3,
+    "avgPriceUsd": 20.35
   },
   "treasury": [
     {
