@@ -638,6 +638,38 @@
       "url": "https://github.com/jzbz/decred.wtf"
     }
   ],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "LC0MmrEBO1k",
+      "title": "Bison Relay Pong - First Look",
+      "date": "2025-03-23",
+      "seconds": 4106,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen.\n\nIn this discussion, we’ll be looking at gaming functionality over Decred’s Lightning Network. In this test case we’ll be using a Candidate Release of Bison Relay that features the proof of concept game “Pong”. \n\nIn this livestream we’re aiming to demonstrate two player functionality and the future prospects this gaming technology could offer to the Decred ecosystem.",
+      "url": "https://www.youtube.com/watch?v=LC0MmrEBO1k"
+    },
+    {
+      "channel": "Decred",
+      "id": "Ce41vqcbfMc",
+      "title": "Decentralised Finance: Is Decred DeFi?",
+      "date": "2025-03-31",
+      "seconds": 290,
+      "kind": "video",
+      "description": "DeFi or Decentralised Finance is the idea of trying to replicate the functionality of the current financial infrastructure whilst removing all centralised points of failure. \n\nDeFi Targets:\n* Decentralised network of nodes\n* Facilitate financial mechanisms  \n* No central point of failure\n* No singular entity has a dominant influence\n* No intermediaries, rent seekers or middlemen\n* Hyper secure\n\nDeFi in its truest form will achieve a wide range of monetary mechanisms without inserting middle men, rent seekers or value extractors. \n\nThe goal is also to be hyper secure and have many independent nodes facilitating these transactions, activities, and interactions with no singular entity or node having a dominant influence.\n\nAs you can imagine, technically, this is very difficult and most DeFi projects are in name only. Falling very short of these targets.\n\nWhilst others talk a good DeFi game, Decred has built an ecosystem that encompasses a large majority of DeFi’s desired functionality. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=Ce41vqcbfMc"
+    },
+    {
+      "channel": "Decred",
+      "id": "NYUMrtmLix4",
+      "title": "Decred Dev Update: DCR is now on Cake Wallet for Android and IOS!",
+      "date": "2025-03-31",
+      "seconds": 519,
+      "kind": "video",
+      "description": "0:00 - Start\n0:20 - Cake Wallet\n1:53 - Decred v2.0.6\n2:11 - Bison Relay v0.2.3\n3:07 - Bison Wallet DEX\n4:14 - Pong and P2P Betting on Bison Relay\n5:11 - Twitter Spaces\n5:20 - Predatory Token launches clip\n7:10 - Politiea - Hummingbot Liquidity\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=NYUMrtmLix4"
+    }
+  ],
   "contributors": [
     {
       "login": "jzbz",
