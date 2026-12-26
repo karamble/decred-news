@@ -210,6 +210,7 @@ func main() {
 	to := flag.String("to", "", "last month, YYYY-MM (default: from)")
 	out := flag.String("out", "data", "output directory")
 	videosOnly := flag.Bool("videos-only", false, "only add the YouTube uploads (and their transcripts) to existing data files")
+	retryTranscripts := flag.Bool("retry-transcripts", false, "only fetch the missing transcripts of the uploads in the data files")
 	doTranscribe := flag.Bool("transcribe", true, "download the audio of each upload but Shorts and transcribe it")
 	transcripts := flag.String("transcripts", "transcripts", "directory of the transcripts (kept out of git)")
 	flag.DurationVar(&ytPause, "yt-pause", ytPause, "least wait between two YouTube uploads")
@@ -234,6 +235,34 @@ func main() {
 		log.Fatal(err)
 	}
 	rangeEnd := end.AddDate(0, 1, 0)
+
+	if *retryTranscripts {
+		missing := 0
+		for m := start; !m.After(end); m = m.AddDate(0, 1, 0) {
+			var mo struct {
+				Videos []Video `json:"videos"`
+			}
+			b, err := os.ReadFile(filepath.Join(*out, m.Format("200601")+".json"))
+			if err != nil {
+				log.Fatal(err)
+			}
+			if err := json.Unmarshal(b, &mo); err != nil {
+				log.Fatal(err)
+			}
+			for _, v := range mo.Videos {
+				f, err := transcript(v, *transcripts)
+				if err != nil {
+					log.Fatalf("%s: %v", v.ID, err)
+				}
+				if f != "" {
+					log.Print(f)
+					missing++
+				}
+			}
+		}
+		log.Printf("transcripts still missing: %d", missing)
+		return
+	}
 
 	log.Printf("uploads of %d YouTube channels", len(src.YouTube))
 	dir := *transcripts
