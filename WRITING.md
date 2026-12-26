@@ -100,6 +100,12 @@ Leave out a section the month has nothing for.
      say what topics were discussed, not where the price is going.
    - No quotes longer than a few words, and nothing from the transcript is
      copied into the repository.
+   - The former Bison Wallet team (bisoncraft): their work in Decred before
+     they left is covered like any other, neutrally (the January 2026 Bison
+     Wallet developer interview is listed with a gist, karamble
+     2026-12-26). Their departure, renamed accounts and new project after
+     leaving are never covered, and the team is never judged in the
+     Journal's voice. bisoncraft is never a source.
    - Shorts get no gist: one closing line, `Shorts: [Title](url) (November
      8), [Title](url) (November 20).`
    - Leave the section out when the month has no uploads.
