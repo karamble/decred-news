@@ -320,10 +320,34 @@ func walkUpload(id string, short bool, start time.Time, dir string, fetch bool) 
 		args = []string{"-j", "--no-simulate", "--no-progress", "-f", "bestaudio", "-o", filepath.Join(tmp, "audio.%(ext)s"), url}
 	}
 	lines, err := ytdlp(args...)
-	if err != nil {
+	if err != nil && fetch && !errors.Is(err, errBotCheck) && !errors.Is(err, errNotPublic) {
+		// The audio failed (YouTube answers a download with 403 now and
+		// then): read the details alone, so the list stays complete, and
+		// try the audio once more on its own.
+		log.Printf("video %s: %v; reading its details alone", id, err)
+		time.Sleep(ytPause)
+		if lines, err = ytdlp("-j", "--skip-download", url); err != nil {
+			return Video{}, "", err
+		}
+		if v, err = parseUpload(lines, short); err != nil {
+			return Video{}, "", err
+		}
+		if d, _ := time.Parse(time.DateOnly, v.Date); d.Before(start) {
+			return v, "", nil
+		}
+		os.RemoveAll(tmp)
+		os.MkdirAll(tmp, 0o700)
+		time.Sleep(ytPause)
+		if _, err := ytdlp("-q", "--no-progress", "-f", "bestaudio", "-o", filepath.Join(tmp, "audio.%(ext)s"), url); err != nil {
+			if errors.Is(err, errBotCheck) {
+				return Video{}, "", err
+			}
+			log.Printf("transcript %s: %v", id, err)
+			return v, "transcript " + id + ": " + err.Error(), nil
+		}
+	} else if err != nil {
 		return Video{}, "", err
-	}
-	if v, err = parseUpload(lines, short); err != nil {
+	} else if v, err = parseUpload(lines, short); err != nil {
 		return Video{}, "", err
 	}
 	if d, _ := time.Parse(time.DateOnly, v.Date); !fetch || d.Before(start) {
