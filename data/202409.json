@@ -1156,6 +1156,18 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "4hwP6V012dU",
+      "title": "Building Markets with Bison Wallet - State of the market",
+      "date": "2024-09-08",
+      "seconds": 4970,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen\n\nIn this livestream, we’ll be diving deeper into Bison Wallet and doing lots of giveaways during the show to get people up using the platform.",
+      "url": "https://www.youtube.com/watch?v=4hwP6V012dU"
+    }
+  ],
   "contributors": [
     {
       "login": "jholdstock",
