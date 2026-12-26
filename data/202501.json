@@ -511,6 +511,48 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "qYW9IwE6sdI",
+      "title": "Decred Dev Update - 2024 Recap, Hummingbot Liquidity Mining, Cake Wallet Integration.",
+      "date": "2025-01-16",
+      "seconds": 509,
+      "kind": "video",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=qYW9IwE6sdI"
+    },
+    {
+      "channel": "Decred",
+      "id": "zaZ7VsifZXM",
+      "title": "Bison Relay Stores v0.2.1",
+      "date": "2025-01-20",
+      "seconds": 375,
+      "kind": "video",
+      "description": "Are you ready for a sneaky peek at a new Bison Relay feature?\n\nBison Relay stores and marketplaces are still very much in their early stages of development, but already they are very functional. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=zaZ7VsifZXM"
+    },
+    {
+      "channel": "Decred",
+      "id": "MAfR37ypGkg",
+      "title": "Non-Fungible Data Chains - state of the market",
+      "date": "2025-01-26",
+      "seconds": 3959,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen and joined by @matheusd\\_tech.\n\nIn this discussion, we'll be diving into a new proposal created by Matheus and Victor (VCTT). That looks at how Decred could build additional functionality whilst aligning with the core values of the project. Non-Fungible Data Chains.",
+      "url": "https://www.youtube.com/watch?v=MAfR37ypGkg"
+    },
+    {
+      "channel": "Decred",
+      "id": "C1pQGRRwYsk",
+      "title": "Bison Relay - Creator Reward Systems",
+      "date": "2025-01-31",
+      "seconds": 225,
+      "kind": "video",
+      "description": "The latest buzz phrase from web3 proponents is “creator reward systems”. The idea is to incentivise content creators to join social media platforms and deliver engaging content. With each piece of content, the creator has the opportunity to earn based on the platform's incentive algorithm. Typically, this is based on views, likes or some other profitability matrix.\n\nBison relay believes the future for participation rewards should put creators and users in the driving seat\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=C1pQGRRwYsk"
+    }
+  ],
   "contributors": [
     {
       "login": "JoeGruffins",
