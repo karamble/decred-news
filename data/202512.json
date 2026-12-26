@@ -948,6 +948,58 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "wqm9mk_Z8EE",
+      "title": "Decred Dev Update - New Consensus Vote on Treasury Policy, Privacy Season, dcrd v2.1.1 & More",
+      "date": "2025-12-10",
+      "seconds": 641,
+      "kind": "video",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=wqm9mk_Z8EE"
+    },
+    {
+      "channel": "Decred",
+      "id": "FKp7FIEzbBU",
+      "title": "Decred Mixnet. Private transactions, auditable supply. #crypto #decred #dcr",
+      "date": "2025-12-14",
+      "seconds": 5,
+      "kind": "short",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=FKp7FIEzbBU"
+    },
+    {
+      "channel": "Decred",
+      "id": "TyhqZHrE2JE",
+      "title": "Decred Poker: True P2P Without Middlemen - State of the market",
+      "date": "2025-12-14",
+      "seconds": 4905,
+      "kind": "live",
+      "description": "Peer-to-peer on-chain gaming was meant to showcase the best of blockchain: trust minimisation, transparency, and user ownership. Instead, much of the space has been overtaken by high fees, poor user experiences, scams, and centralised platforms acting as gatekeepers. \n\nDecred Poker and Pong represent a return to first principles—true P2P games that are fully on-chain, transparent, and operate without intermediaries or custodians controlling player funds.\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5375581599039488",
+      "url": "https://www.youtube.com/watch?v=TyhqZHrE2JE"
+    },
+    {
+      "channel": "Decred",
+      "id": "ug2JnoVWWo8",
+      "title": "Decred Proposals - A New Work Paradigm",
+      "date": "2025-12-19",
+      "seconds": 206,
+      "kind": "video",
+      "description": "A cryptocurrency is of limited value if there is no practical way to earn it through meaningful contribution. Decred addresses this problem directly through its proposal system, which incentivises individuals and teams to build, maintain, and improve the project while earning DCR from a finite supply. Rather than relying on donations, informal grants or opaque foundations, Decred embeds funding and decision-making directly into the protocol’s governance.\n\nBecoming a Decred contractor is straightforward and merit-based. The guiding principle is “demonstrate by doing.” Contributors establish credibility through tangible work rather than credentials or permission. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=ug2JnoVWWo8"
+    },
+    {
+      "channel": "Decred",
+      "id": "Cma3F1J1M9I",
+      "title": "The Secret Behind Decred’s Consensus Upgrades (No One Told You This!)",
+      "date": "2025-12-30",
+      "seconds": 282,
+      "kind": "video",
+      "description": "Discover the mind-blowing process behind how Decred upgrades its consensus rules—without chaos, forks, or drama. 👀\nIn this quick explainer, you’ll learn:\n\n🚀 How stakeholders vote on consensus changes\n🔒 Why Decred upgrades are smooth, secure, and community-driven\n⚙️ The hidden mechanics that make Decred one of crypto’s most resilient projects\n\nIf you’ve ever wondered “How does Decred upgrade itself?” — this short video is the fastest way to understand it.\nSmash that LIKE button if you want more rapid-fire crypto explainers! 💥\n\n----\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=Cma3F1J1M9I"
+    }
+  ],
   "contributors": [
     {
       "login": "alexlyp",
