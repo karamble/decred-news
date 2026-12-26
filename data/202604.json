@@ -943,6 +943,38 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "b68Hnr3r5X8",
+      "title": "dcrpoker v0.0.2 Is Here — The Future of Permissionless Gaming",
+      "date": "2026-04-19",
+      "seconds": 3074,
+      "kind": "live",
+      "description": "Made with Restream Studio. Livestream on 30+ platforms at once via https://restream.io\n\nWelcome to Decred and the State of the Market, hosted by Exitus and PhoenixGreen.\n\nToday we’re diving into the brand-new release of dcrpoker v0.0.2 — a big step forward for decentralised poker on Decred. ♣️♦️\n\nIn this stream we’ll be:\n• Exploring what dcrpoker is and why it matters\n• Breaking down what’s new in version 0.0.2\n• Talking about the tech, the roadmap, and what comes next\n• Answering your questions live from the chat\n\nWhether you’re a long-time Decred contributor, a poker fan, or just curious about decentralised gaming, you’re in the right place.",
+      "url": "https://www.youtube.com/watch?v=b68Hnr3r5X8"
+    },
+    {
+      "channel": "Decred",
+      "id": "GDjflHASMBk",
+      "title": "Decred Dev Update - v2.1.5, DEX Mesh Network, BTCpayserver & More",
+      "date": "2026-04-24",
+      "seconds": 722,
+      "kind": "video",
+      "description": "0:00 - Start, v2.1.5\n0:30 - BTCpayserver\n0:44 - Mesh Network, Bison wallet\n4:16 - CoinAlpha Shutting Down\n4:44 - Decredinals\n5:40 - Japanese Decred Community\n6:57 - Decred Circle of Life Animation\n7:23 - Decred Livestream\n10:15 - 10 years of Decred\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=GDjflHASMBk"
+    },
+    {
+      "channel": "Decred",
+      "id": "Blujc4yRNC0",
+      "title": "Governance Models - Skin in the game vs Hierarchical",
+      "date": "2026-04-29",
+      "seconds": 190,
+      "kind": "video",
+      "description": "Governance is the activity of community building through developing a set of achievable rules and allocating resources responsibly to ensure security, prosperity, fairness, and long-term sustainability.\n\nDecred’s governance model is built on a simple principle, those who bear the consequences of decisions should be the ones making them. In other words, real voting power must come with real skin in the game.\n\nThe logic is straightforward. When participants must lock up capital, accept risk, and commit to the long-term success of a network, their incentives shift toward stewardship rather than short-term gain. Decisions are no longer abstract debates—they carry direct, measurable consequences for the people casting the votes.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=Blujc4yRNC0"
+    }
+  ],
   "contributors": [
     {
       "login": "davecgh",
