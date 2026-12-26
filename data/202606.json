@@ -1419,6 +1419,48 @@
       "url": "https://github.com/karamble/brulse"
     }
   ],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "DK477sMoraM",
+      "title": "Decred’s Coin Supply vs Stake Demand - Our Network",
+      "date": "2026-06-14",
+      "seconds": 236,
+      "kind": "video",
+      "description": "Decred’s staking data reveals a major shift happening beneath the surface.\nOver the last decade, more than 64% of all DCR has moved into staking while new coin issuance continues to decline.\n\nIn this video, we break down how Decred has quietly transitioned from an inflation-driven network into a scarcity-driven economy secured by long-term participants.\n\nKey insights:\n• Why crossing 51% stake changed network security forever\n• How staking demand now exceeds new coin issuance\n• Why circulating supply keeps shrinking\n• How Decred’s staking economy has become self-sustaining\n\nThe numbers tell a story most people aren’t paying attention to.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=DK477sMoraM"
+    },
+    {
+      "channel": "Decred",
+      "id": "9ocqM0mfVz0",
+      "title": "Decred News Update - Kraken Listing, BTCPay Server support, Decred Pulse on Umbrel & More!",
+      "date": "2026-06-18",
+      "seconds": 513,
+      "kind": "video",
+      "description": "0:00 - Start / Kraken Listing\n0:48 - Decred Pulse\n2:25 - BTCPayserver Pluguin\n3:20 - Privacy Bugs / Dev Updates\n4:34 - Politeia Proposals \n6:30 - Decred Supply Shock Video\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=9ocqM0mfVz0"
+    },
+    {
+      "channel": "Decred",
+      "id": "0HHcwVL1q8s",
+      "title": "Decred Pulse - The entire Decred Stack in your hands",
+      "date": "2026-06-21",
+      "seconds": 3148,
+      "kind": "live",
+      "description": "Welcome to Decred and the State of the Market, hosted by Exitus and PhoenixGreen.\n\nJoin us live for an in-depth look at Decred Pulse, the powerful new platform designed to bring the entire Decred ecosystem together in one seamless experience.\n\nIn this stream, we'll explore how Decred Pulse puts the full Decred stack directly in your hands, making it easier than ever to manage your wallet, participate in governance, stake tickets, track treasury activity, and interact with the network from a single interface.\n\nWe'll discuss the vision behind the project, its key features, the user experience, and how it aims to simplify access to Decred's decentralized tools while maintaining the security, transparency, and self-sovereignty that Decred is known for.\n\nWhether you're a long-time Decred community member, a developer, a stakeholder, or simply curious about decentralized governance and blockchain innovation, this livestream will provide valuable insights into the future of Decred Pulse.\n\nBring your questions and join the conversation live!",
+      "url": "https://www.youtube.com/watch?v=0HHcwVL1q8s"
+    },
+    {
+      "channel": "Decred",
+      "id": "VlG_gJXLtts",
+      "title": "Inside Decred's Treasury: A Decade of Sustainable Development",
+      "date": "2026-06-24",
+      "seconds": 247,
+      "kind": "video",
+      "description": "Most crypto projects depend on venture capital, foundations, or a small group of insiders to fund development.\n\nDecred took a different path. For more than 10 years, Decred has funded its own development through a stakeholder-governed treasury designed to operate independently of outside influence.\n\nIn this video, we explore:\n✅ How the Decred Treasury works\n✅ How funds were accumulated gradually over time\n✅ Treasury income and spending over the past decade\n✅ The lessons learned from periods of heavy expenditure\n✅ How Decred maintained substantial reserves through multiple market cycles\n✅ How is a truly sustainable decentralised funding model possible\n\nAfter receiving approximately 1.6 million DCR and spending only a fraction of that amount, Decred's treasury remains one of the longest-running DAO’s.\n\nThe question is simple:\nHow many decentralised projects can still claim financial independence after 10 years?\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=VlG_gJXLtts"
+    }
+  ],
   "contributors": [
     {
       "login": "karamble",
