@@ -1372,6 +1372,28 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "Z7fOmEVlazE",
+      "title": "Decred’s Security Budget Explained: What Does It Really Cost to Secure DCR?",
+      "date": "2026-10-24",
+      "seconds": 244,
+      "kind": "video",
+      "description": "What does it really cost to secure Decred?\n\nIn this video, we break down Decred’s security budget, from hardware and electricity costs to network participation, mining profitability, and the role of transaction fees.\n\nWe’ll explore the numbers behind running nodes and mining DCR, calculate the estimated break-even point, and examine how greater adoption and a changing DCR price could affect the cost of securing the network.\n\n**Can Decred become self-sustaining through real network usage and transaction fees?** Let’s look at the numbers.\n\n👇 Watch until the end to see how a change in DCR’s price could cut the estimated break-even security budget in half.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=Z7fOmEVlazE"
+    },
+    {
+      "channel": "Decred",
+      "id": "xsiFTnUYSX8",
+      "title": "AI Is Breaking Web2- Is the Internet Ready for What Comes Next",
+      "date": "2026-10-25",
+      "seconds": 3990,
+      "kind": "live",
+      "description": "Welcome everyone, and thanks for joining us.\n\nOctober could mark the beginning of a reckoning.\n\nThe internet infrastructure billions of people, businesses, and institutions depend on is showing just how fragile and vulnerable it can be. As AI accelerates the pace of exploitation, the risks are growing. From personal data and digital identity to financial systems and online privacy, no part of our digital lives is immune.\n\nIf there's a vulnerability, someone will find a way to exploit it. And AI is changing the game.\n\nBut what if the answer isn't more centralised control, but a fundamentally different approach?\n\nDecentralised technology was built to challenge these weaknesses — giving people greater control over their data, their privacy, their assets, and their digital identities.\n\nIt's time to rethink who controls the internet, who owns our data, and who gets to decide how we live in a digital world.\n\nJoin the conversation as we explore the cracks in Web2, the risks emerging in the age of AI, and why decentralisation could be more important now than ever.\n\nTake back your data. Take back your privacy. Take back control.",
+      "url": "https://www.youtube.com/watch?v=xsiFTnUYSX8"
+    }
+  ],
   "contributors": [
     {
       "login": "jzbz",
