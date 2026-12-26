@@ -459,6 +459,48 @@
   "commits": [],
   "releases": [],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "D8zGYVxdKJ8",
+      "title": "Decred Transactions: How UTXOs Work",
+      "date": "2025-07-21",
+      "seconds": 259,
+      "kind": "video",
+      "description": "What if I told you that every time you send cryptocurrency, you're not actually moving coins from one place to another? Instead, you're destroying old money and creating new money. Welcome to the world of UTXOs - the backbone of Decred transactions.\n\n* The Foundation: Where Money Comes From\n* UTXOs: Digital Cash That Never Moves\n* The True Cost of Transactions\n* The Elegant Result\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=D8zGYVxdKJ8"
+    },
+    {
+      "channel": "Decred",
+      "id": "wI4esf8b5yo",
+      "title": "Decred fixes what Bitcoin can't do without breaking what makes Bitcoin great. #decred #bitcoin",
+      "date": "2025-07-21",
+      "seconds": 54,
+      "kind": "short",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=wI4esf8b5yo"
+    },
+    {
+      "channel": "Decred",
+      "id": "jGF7GJ-5Mww",
+      "title": "The Refresh: Concept, consistency and identity",
+      "date": "2025-07-27",
+      "seconds": 3044,
+      "kind": "live",
+      "description": "Welcome to \"Decred and the State of the Market,\" brought to you by Exitus and PhoenixGreen. In this episode, we’ll dive into the concepts and expectations for the Decred strategic refresh proposals. Why a design / brand refresh could be important and what this means for the project. \n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5375581599039488",
+      "url": "https://www.youtube.com/watch?v=jGF7GJ-5Mww"
+    },
+    {
+      "channel": "Decred",
+      "id": "NEQy_q0aj24",
+      "title": "Decred Transaction IDs: The Digital DNA of Blockchain",
+      "date": "2025-07-31",
+      "seconds": 244,
+      "kind": "video",
+      "description": "Imagine every transaction on the Decred blockchain having its own digital fingerprint - that's exactly what a Transaction Hash does, more commonly referred to as a Transaction ID or TXID. This 64-character string serves as an unbreakable identifier that makes each transaction unique in the vast ocean of blockchain data.\n\nLet's decode this mystery: Why exactly 64 characters? The answer lies in cryptography.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=NEQy_q0aj24"
+    }
+  ],
   "contributors": [
     {
       "login": "martonp",
