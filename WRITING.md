@@ -92,7 +92,10 @@ Leave out a section the month has nothing for.
      the Journal. A short explainer usually needs one paragraph, a long
      talk two.
    - Names as the video description spells them (the transcript is
-     machine-made and mishears names).
+     machine-made and mishears names). Name a speaker only when the title,
+     description or the Journal's own record makes it certain; otherwise
+     "the host". No he or she for a speaker whose pronouns the video does
+     not state: the name, "the host", or they.
    - No price talk, predictions or market calls, even from market videos:
      say what topics were discussed, not where the price is going.
    - No quotes longer than a few words, and nothing from the transcript is
