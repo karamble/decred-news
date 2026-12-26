@@ -785,6 +785,58 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "_xIFeiDlnFE",
+      "title": "Decred Dev Update - BASE integration underway, new Creative Direction for Websites being chosen",
+      "date": "2025-08-06",
+      "seconds": 515,
+      "kind": "video",
+      "description": "0:00 - Start\n0:17 - Bison Wallet Updates\n1:30 - dcrd sync manager Updates\n2:13 - Decred Creative Refresh\n4:58 - High-bandwith Testnet nodes Proposal\n5:38 - Decred Transactions quick glimpse\n7:07 - Decred Full Stack engine video\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=_xIFeiDlnFE"
+    },
+    {
+      "channel": "Decred",
+      "id": "LaPygyGL0Ic",
+      "title": "From Fields to Finality: Decred's Transaction Serialisation Architecture",
+      "date": "2025-08-17",
+      "seconds": 337,
+      "kind": "video",
+      "description": "We've established that UTXOs function as digital bank notes in our wallet, being destroyed and recreated with each spend, and linked through transaction hashes to track ownership and prevent double spending.\n\nNext, we'll explore transaction serialisation, examining the fields and hex format used to build raw transactions. We'll start with the simplest case: a regular transaction with one input and two outputs.\n\nTransaction serialisation encodes a transaction's data structure into a standardised byte format for network transmission, storage, and hashing. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=LaPygyGL0Ic"
+    },
+    {
+      "channel": "Decred",
+      "id": "h5woAHZaiJw",
+      "title": "When the Decred Staking Ticket price drops #crypto #decred #staking",
+      "date": "2025-08-22",
+      "seconds": 13,
+      "kind": "short",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=h5woAHZaiJw"
+    },
+    {
+      "channel": "Decred",
+      "id": "KsgB2MRQt8A",
+      "title": "Boosting Liquidity and Onboarding Strategies: Innovative Approaches for Growth",
+      "date": "2025-08-24",
+      "seconds": 4200,
+      "kind": "live",
+      "description": "Welcome to \"Decred and the State of the Market,\" brought to you by Exitus and PhoenixGreen. In this episode, we're joined by Philemon Ukane, a software engineer, blockchain innovator, and Decred contributor who has worked on projects like DCRDEX, DCRDATA, and VSPD. \n\nAs the founder of Labtracka and a speaker at events such as Decred gatherings, Google DevFest, and StartupSouth, Philemon brings expertise in execution strategy, and decentralized technologies.\n\nTune in as we explore marketing strategies to boost Decred's visibility in the competitive crypto landscape, along with upcoming initiatives that aim to enhance community growth. \n\nJoin the discussion live, share your questions in the chat, and let's build a stronger Decred community together!\n\nDon't miss out—subscribe for more episodes, hit the like button if you enjoy the content, and follow Exitus (@exitusdcr) and PhoenixGreen (@decredsociety) for the latest updates on Decred and the broader market. See you in the stream!\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5375581599039488",
+      "url": "https://www.youtube.com/watch?v=KsgB2MRQt8A"
+    },
+    {
+      "channel": "Decred",
+      "id": "NDKDD3pUrSM",
+      "title": "SegWit from Day One: Decred's Segregated Witness Explained",
+      "date": "2025-08-30",
+      "seconds": 177,
+      "kind": "video",
+      "description": "In Decred's blockchain, signature script isolation separates witness data, preventing malleability, enhancing security, enabling fraud proofs via Merkle trees, and boosting reliability for its hybrid consensus. \n\nHistorically, Decred was one of the earliest blockchains to adopt this design: it was also the first blockchain to launch with signature script isolation (“SegWit”) built in from the start. This early integration showcased forward-thinking design to address malleability and efficiency proactively.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=NDKDD3pUrSM"
+    }
+  ],
   "contributors": [
     {
       "login": "jholdstock",
