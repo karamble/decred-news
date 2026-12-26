@@ -79,3 +79,13 @@ The original team left a partial draft for January 2024 (branch
 `draft202401` of xaur/decred-news, copied to `data/202401.draft.md`). Its
 release write-ups may be used next to the data file; credit it in the About
 section.
+
+## Cover
+
+Each issue opens with its cover, `img/YYYYMM.01.768.webp`, placed as the
+first line of the body: `![<Month YYYY> cover](../img/YYYYMM.01.768.webp)`.
+The background is an abstract digital-light image (1536x768, no text or
+logos) themed on the month's biggest story, generated with photoproduct;
+`tools/cover/cover.sh background.png "<Month YYYY>" img/YYYYMM.01.768.webp`
+adds the Decred logo tile and the "DECRED JOURNAL" box and writes an
+optimised WebP.
