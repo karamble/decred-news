@@ -2116,6 +2116,38 @@
       "url": "https://github.com/karamble/karambles-casaos"
     }
   ],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "ue2c-NznGUk",
+      "title": "Bison Wallet Meshnet and Market Making - State of the market",
+      "date": "2025-11-16",
+      "seconds": 3790,
+      "kind": "live",
+      "description": "Building the world’s most advanced peer to peer atomic swap exchange. Welcome to “Decred and the State of the Market,” hosted by Exitus and PhoenixGreen. In this show, we’ll be talking to dex developer martonp About the future of Bison Wallet and their specific areas of focus — Mesh Network and Market Maker Bots.\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5375581599039488",
+      "url": "https://www.youtube.com/watch?v=ue2c-NznGUk"
+    },
+    {
+      "channel": "Decred",
+      "id": "uaSQ2Z4K9bU",
+      "title": "Decred vs Surveillance: Breaking Down Pseudonymity",
+      "date": "2025-11-20",
+      "seconds": 140,
+      "kind": "video",
+      "description": "At every stage of Decred’s tech stack privacy has been taken into account. From the node to the wallet to the transaction experience users have the highest potential to protect their privacy. \n\nPrivacy is not a singular consideration, it’s an evolving set of choices about how much of yourself you reveal and to whom. In the digital world, privacy ultimately means protecting your identity, your intentions, and your data from being exploited or used against you. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=uaSQ2Z4K9bU"
+    },
+    {
+      "channel": "Decred",
+      "id": "bQJcVIwNfls",
+      "title": "P2P Transactions: Privacy, Freedom, & Digital Autonomy",
+      "date": "2025-11-28",
+      "seconds": 140,
+      "kind": "video",
+      "description": "Decred’s Peer to peer technology is the cornerstone of our sovereign network, offering users a way to exchange value, communicate, share, and collaborate without relying on centralised intermediaries. \n\nAs concerns grow around data collection, surveillance, and censorship, peer to peer systems provide a viable alternative built on privacy, autonomy, and user empowerment.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=bQJcVIwNfls"
+    }
+  ],
   "contributors": [
     {
       "login": "davecgh",
