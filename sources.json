@@ -1,8 +1,7 @@
 {
-  "_comment": "What the monthly Decred Journal harvest reads. orgs: every repo (bisoncraft is where the Bison Wallet / DCRDEX team works since 2025); repos: single repos outside those orgs. Personal repos are listed one by one so only Decred work is included; they are read by commits as well as pull requests.",
+  "_comment": "What the monthly Decred Journal harvest reads. orgs: every repo; repos: single repos outside those orgs. Personal repos are listed one by one so only Decred work is included; they are read by commits as well as pull requests. Not bisoncraft: that team left Decred and is not affiliated.",
   "orgs": [
-    "decred",
-    "bisoncraft"
+    "decred"
   ],
   "repos": [
     "companyzero/bisonrelay",
