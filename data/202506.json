@@ -232,6 +232,48 @@
   ],
   "releases": [],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "khRbbQ7NbB4",
+      "title": "The Internet Renaissance - How Modern Cryptocurrency Wallets Are Redefining Digital Experience",
+      "date": "2025-06-15",
+      "seconds": 261,
+      "kind": "video",
+      "description": "The internet of 2025 demands a fundamental shift from Web2's centralised, surveillance-driven model to something truly revolutionary. Modern cryptocurrency wallets like Bison Relay and Bison Wallet aren't just financial tools—they're the evolution of web browsers themselves, combining everything you expect from traditional internet applications with unprecedented user sovereignty.\n\n10 transformative features that position cryptocurrency wallets as the gateway to a genuinely user-controlled internet:\n\n* Decentralised Architecture\n* Digital Identity (NNNN)\n* Payment Layer\n* E-Commerce\n* Exchange and Interoperability\n* Privacy-First Protocol\n* AI Tools\n* Content Authenticity Layer\n* Gaming and interaction\n* Accessibility Tools\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=khRbbQ7NbB4"
+    },
+    {
+      "channel": "Decred",
+      "id": "z7M9MgZTbmg",
+      "title": "Future-Proof Crypto: Why Decred Is Built Different (And Built to Last)",
+      "date": "2025-06-22",
+      "seconds": 3531,
+      "kind": "live",
+      "description": "Welcome to \"Decred and the State of the Market,\" brought to you by Exitus and PhoenixGreen. In this episode, we’ll dive into Decred's strategic positioning and long-term vision, exploring the innovative thinking and development philosophy that has shaped this unique cryptocurrency project.\n\n🎙️ New to streaming or looking to level up? Check out StreamYard and get $10 discount! 😍 https://streamyard.com/pal/d/5375581599039488",
+      "url": "https://www.youtube.com/watch?v=z7M9MgZTbmg"
+    },
+    {
+      "channel": "Decred",
+      "id": "EJtQo7Qv3XE",
+      "title": "Decred's Full-Stack Economic Engine",
+      "date": "2025-06-27",
+      "seconds": 248,
+      "kind": "video",
+      "description": "Decred is building a \"Full-Stack Economic Engine\" that operates without intermediaries or rent-seekers, delivering a truly self-custodial, permissionless, and interoperable platform. With privacy, security, scalability, and efficiency at its core, Decred aims to be future-proof and resilient during extreme conditions while remaining highly usable in everyday scenarios.\n\n+ Governance-First Protocol\n+ Peer-to-Peer Transactions\n+ Protocol-Level Funding\n+ P2P Communications\n+ P2P Micropayments\n+ Exchange & Interoperability\n+ Digital Marketplaces\n+ Merchant Tools and Payment Processing\n\nDecred's Full-Stack Economic Engine represents a reimagining of digital commerce and communication, prioritising user sovereignty and eliminating traditional intermediaries across all interactions.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=EJtQo7Qv3XE"
+    },
+    {
+      "channel": "Decred",
+      "id": "bLj4hDhPKf4",
+      "title": "Decred Dev Update - AI Agent focus, potential Creative Rebrand?",
+      "date": "2025-06-29",
+      "seconds": 573,
+      "kind": "video",
+      "description": "0:00 - Start\n0:25 - Decred Rediscovered\n4:12 - Development Updates\n5:40 - Cardstorm\n6:02 - Bison Relay AIbot Kit\n6:20 - Decred voting in Asia Times\n6:40 - Dave Collins response to poor review\n7:34 - Decred's Infrastructure overview.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=bLj4hDhPKf4"
+    }
+  ],
   "contributors": [
     {
       "login": "davecgh",
