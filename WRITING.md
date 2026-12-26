@@ -70,8 +70,21 @@ Leave out a section the month has nothing for.
    link) and consensus agenda events.
 5. `## Ecosystem` - community projects outside the decred organization:
    jzbz's Decred projects, decredcommunity's projects, new repositories.
-6. `## Contributors` - one line thanking everyone with merged work or
-   commits that month, by handle.
+6. `## Contributors` - one paragraph thanking everyone with merged work or
+   commits that month, by handle, in two groups: first the core
+   contributors, with work in the decred organization (`decred/`
+   repositories), then the community and ecosystem contributors (every
+   other repository in sources.json: Bison Relay, Cryptopower, jzbz's and
+   karamble's projects). Someone with work in both is thanked once, with
+   the core contributors. Each group keeps the data file's order, most work
+   first. The data file marks the core contributors (`"core": true`) and
+   lists them first; data files harvested before December 2026 lack the
+   field, so there a handle is core when it has a pull request or commit in
+   a `decred/` repository. The form: "Thanks to everyone with merged work
+   or commits in June. Core contributors in the decred organization:
+   @davecgh, @jrick and @martonp. Community and ecosystem contributors:
+   @karamble and @miki-totefu." (singular "contributor" for a group of one;
+   leave out a group with nobody in it).
 7. `## About this issue` - for backfilled issues: "This issue was written in
    2026 from the public record: GitHub, the Decred chain through
    data.dcr.pw, and Politeia. It covers development, governance and the

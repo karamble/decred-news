@@ -163,10 +163,15 @@ type Repo struct {
 	URL         string `json:"url"`
 }
 
+// Person is one contributor of the month. Core is true when they have
+// merged work or commits in a repository of a followed org (decred): the
+// issue thanks the core contributors first, then the community and
+// ecosystem ones.
 type Person struct {
 	Login   string `json:"login"`
 	PRs     int    `json:"pullRequests"`
 	Commits int    `json:"commits"`
+	Core    bool   `json:"core"`
 }
 
 func main() {
@@ -275,7 +280,7 @@ func main() {
 			mo.PRs = prs
 		}
 		mo.Commits = commitsFor(commits, m, next)
-		mo.People = people(mo.PRs, mo.Commits)
+		mo.People = people(mo.PRs, mo.Commits, src.Orgs)
 		if err := write(filepath.Join(*out, m.Format("200601")+".json"), mo); err != nil {
 			log.Fatal(err)
 		}
@@ -905,7 +910,17 @@ func searchPRs(src sources, m, next time.Time) ([]PR, error) {
 	return out, nil
 }
 
-func people(prs []PR, commits []RepoCommit) []Person {
+// people lists the month's contributors: the core ones (work in a repository
+// of orgs) first, then the rest, each group by amount of work.
+func people(prs []PR, commits []RepoCommit, orgs []string) []Person {
+	inOrg := func(repo string) bool {
+		for _, o := range orgs {
+			if strings.HasPrefix(repo, o+"/") {
+				return true
+			}
+		}
+		return false
+	}
 	by := map[string]*Person{}
 	get := func(l string) *Person {
 		if by[l] == nil {
@@ -917,11 +932,15 @@ func people(prs []PR, commits []RepoCommit) []Person {
 		if strings.HasSuffix(p.Author, "[bot]") {
 			continue
 		}
-		get(p.Author).PRs++
+		who := get(p.Author)
+		who.PRs++
+		who.Core = who.Core || inOrg(p.Repo)
 	}
 	for _, rc := range commits {
-		for who, n := range rc.ByAuthor {
-			get(who).Commits += n
+		for name, n := range rc.ByAuthor {
+			who := get(name)
+			who.Commits += n
+			who.Core = who.Core || inOrg(rc.Repo)
 		}
 	}
 	out := make([]Person, 0, len(by))
@@ -929,6 +948,9 @@ func people(prs []PR, commits []RepoCommit) []Person {
 		out = append(out, *p)
 	}
 	sort.Slice(out, func(i, j int) bool {
+		if out[i].Core != out[j].Core {
+			return out[i].Core
+		}
 		if out[i].PRs+out[i].Commits != out[j].PRs+out[j].Commits {
 			return out[i].PRs+out[i].Commits > out[j].PRs+out[j].Commits
 		}
