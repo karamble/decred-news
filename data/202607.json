@@ -2064,6 +2064,38 @@
       "url": "https://github.com/karamble/brmcp"
     }
   ],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "xe_ZX9VdNBw",
+      "title": "Bison Relay Theming - Building the Future",
+      "date": "2026-07-16",
+      "seconds": 144,
+      "kind": "video",
+      "description": "Inspired by the work of Exitus and Karamble, I decided to find out by building a custom theming system for Bison Relay. This personal project lets users completely transform the application's appearance without touching the underlying code.\n\nIn this video I walk through the project, explain how it works, and showcase just how flexible Bison Relay's interface can become. It's still an early prototype, but the results have been surprisingly impressive.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=xe_ZX9VdNBw"
+    },
+    {
+      "channel": "Decred",
+      "id": "Ca9lwlJ9h7Q",
+      "title": "Turned Bison Relay Into a Modern Social App",
+      "date": "2026-07-23",
+      "seconds": 279,
+      "kind": "video",
+      "description": "One of the biggest advantages of building Bison Relay with Flutter is just how far the interface can be customised.\n\nIn this video, I showcase the latest evolution of the theming system, transforming both the chat and feed into a modern, highly configurable experience inspired by familiar messaging and social apps.\n\nHighlights include:\n\nA redesigned chat list with pinned messages, last message previews, timestamps and active chat highlighting.\n\nNew conversation layouts, image sizing options and a polished message composer.\n\nA completely refreshed feed with modern cards, inline actions, bookmarks, hidden posts and flexible image layouts.\n\nExpanded colour palettes and a new theme editor that keeps customisation organised and easy to navigate.\n\nMuch of the original redesign was created by Exitius. I've integrated the work into Bison Relay and exposed virtually every visual element as configurable settings, allowing anyone to create an interface that feels familiar while remaining uniquely their own.\n\nThis is another experimental step towards making Bison Relay one of the most customisable communication platforms available.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=Ca9lwlJ9h7Q"
+    },
+    {
+      "channel": "Decred",
+      "id": "BcF-RT6I5Vw",
+      "title": "Decred: Open Source in the AI Era",
+      "date": "2026-07-26",
+      "seconds": 4551,
+      "kind": "live",
+      "description": "Welcome everyone, and thanks for joining us.\n\nIn this show we're going to explore something that's changing software development: the impact of AI on open source development, and specifically what that means for Decred.\n\nThis isn't a discussion about replacing developers or having AI write consensus code. Core protocol development still demands deep expertise, rigorous review, and human judgement. That's not changing anytime soon, we’ll be looking at the work these guys don’t enjoy. Mundane design, text copy, and the UI review process.\n\nWhat’s changing is the barrier to building better user experiences.\n\nHistorically, creating polished front-end applications, modern websites, and consistent user interfaces required specialist designers, experienced frontend engineers, and often budgets running into hundreds of thousands of dollars. \n\nMany open source projects simply couldn't justify that investment. Today, the equation is different.\n\nWith modern AI tools, someone with modest technical skills, a clear vision, and plenty of persistence can build things that would have previously required an entire team. It's not magic—it still takes a lot of time, iteration, testing, and learning—but the cost of turning ideas into working software has fallen dramatically.\n\nThat's the opportunity we're going to discuss. So whether you're interested in AI, open source, design, or the future of Decred, we hope you'll enjoy the discussion.",
+      "url": "https://www.youtube.com/watch?v=BcF-RT6I5Vw"
+    }
+  ],
   "contributors": [
     {
       "login": "karamble",
