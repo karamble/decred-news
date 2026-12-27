@@ -672,6 +672,68 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "-sU6PNBxs48",
+      "title": "Decred Development Update - Bison Wallet P2P DEX Is Here!",
+      "date": "2024-10-13",
+      "seconds": 428,
+      "kind": "video",
+      "description": "0:00 - Start\n1:24 - New DEX Proposal on Politeia\n2:34 - More DEX Github Updates\n3:09 - General Development Updates\n5:00 - Community Updates\n\nGet Bison Wallet: https://dex.decred.org/\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=-sU6PNBxs48"
+    },
+    {
+      "channel": "Decred",
+      "id": "kA3jfOkbWvo",
+      "title": "Bison Wallet: The Next Stage - State of the market",
+      "date": "2024-10-13",
+      "seconds": 3563,
+      "kind": "live",
+      "description": "Bison Wallet is changing the way we think about exchange but what comes next? and what do we need to do to get there?\n\nDecred and the State of the market is brought to you by Exitus and PhoenixGreen.",
+      "url": "https://www.youtube.com/watch?v=kA3jfOkbWvo"
+    },
+    {
+      "channel": "Decred",
+      "id": "htDF4jEQA9E",
+      "title": "Bison Wallet: Download and install in 30 seconds",
+      "date": "2024-10-16",
+      "seconds": 35,
+      "kind": "video",
+      "description": "Bison Wallet is super fast to download and install even on an 2012 MacBook Air.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=htDF4jEQA9E"
+    },
+    {
+      "channel": "Decred",
+      "id": "4jJ1R8dYSWU",
+      "title": "Bison Wallet: Ready for trading in 6 steps",
+      "date": "2024-10-26",
+      "seconds": 93,
+      "kind": "video",
+      "description": "Bison Wallet setup is super easy! As we saw from the last video you can have the software downloaded and installed in less than 30 seconds. Now it's time to setup ready for trading.\n\nSTEP 1: Deposit Polygon (5 POL)\nSTEP 2: Sync Decred Wallet (100%)\nSTEP 3: Deposit Decred (0.5 DCR)\nSTEP 4: Lock Returnable Fidelity Bond (0.2 DCR)\nSTEP 5: Setup Polygon USDT Wallet \nSTEP 6: Start Trading\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=4jJ1R8dYSWU"
+    },
+    {
+      "channel": "Decred",
+      "id": "6-2oGYzkR-Q",
+      "title": "Bison Wallet: Atomic Swap - Your First Trade",
+      "date": "2024-10-29",
+      "seconds": 53,
+      "kind": "video",
+      "description": "The swap process is completely non-custodial, P2P with no KYC. To complete an atomic swap your wallet needs to remain open until all orders have either fully settled or been canceled.\n\nAll trades settle on-chain and take approximately 5min to 20mins to fully complete. \n\nAs you can see from this swap there are no trading fees and on-chain fees are extremely low approx $0.001 \n\nSTEP 1: Enter Trade Values\nSTEP 2: Place Order\nSTEP 3: Blockchain Settlement (approx 5min to 20mins)\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=6-2oGYzkR-Q"
+    },
+    {
+      "channel": "Decred",
+      "id": "lsjgphA-QSE",
+      "title": "Bison Wallet: Fast and cheap",
+      "date": "2024-10-30",
+      "seconds": 62,
+      "kind": "video",
+      "description": "Bison Wallet doesn’t have trading fees, all you pay for are the on-chain fees. Which on Polygon are super cheap. In this short video, I’ll demonstrate an atomic swap between two Polygon assets, USDC / USDT, that complete in under 10minutes for less that $0.001 (a fraction of a penny).\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=lsjgphA-QSE"
+    }
+  ],
   "contributors": [
     {
       "login": "buck54321",
