@@ -96,6 +96,13 @@ Leave out a section the month has nothing for.
      description or the Journal's own record makes it certain; otherwise
      "the host". No he or she for a speaker whose pronouns the video does
      not state: the name, "the host", or they.
+   - A video or clip credited to a maker only in a transcript ("Phoenix
+     Screen made a video ...") is "the channel's video"; name the maker
+     only when a title or description does.
+   - An upload without speech (a short screen demo whose transcript comes
+     back empty) still gets a gist: one to three sentences from its title
+     and description, saying what it shows, with no claim about narration
+     or sound and without the description's money or fee figures.
    - No price talk, predictions or market calls, even from market videos:
      say what topics were discussed, not where the price is going.
    - No quotes longer than a few words, and nothing from the transcript is
