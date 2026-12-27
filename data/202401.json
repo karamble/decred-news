@@ -1008,6 +1008,48 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "ObWJDSSA46Y",
+      "title": "Decred Development Video Update - 2024 the year of the DEX?",
+      "date": "2024-01-06",
+      "seconds": 604,
+      "kind": "video",
+      "description": "0:00 - Start\n1:09 - Development Updates\n6:05 - Politeia Proposals\n7:11 - Network stats\n7:35 - Community Updates\n10:03 - End\n\n#DEX #DAO #btc #DCR\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=ObWJDSSA46Y"
+    },
+    {
+      "channel": "Decred",
+      "id": "cSetpri0ARw",
+      "title": "Rise of the DEX - State of the market",
+      "date": "2024-01-07",
+      "seconds": 3711,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen. \n\nIn this episode, we’ll look at the development surrounding crypto privacy restrictions, the CEX monitor tag and the inevitable delistings of non-compliant projects.",
+      "url": "https://www.youtube.com/watch?v=cSetpri0ARw"
+    },
+    {
+      "channel": "Decred",
+      "id": "cBqv0HH2pU4",
+      "title": "Can a Crypto Wallet be Lightweight, Private, AND Secure? The SPV Model Leads the Way.",
+      "date": "2024-01-18",
+      "seconds": 420,
+      "kind": "video",
+      "description": "People need mobile wallets that are fast to set up, easy to use and very secure. All too often, mobile wallets make extreme security sacrifices in order to slightly improve ease of use. One example of a bad security practice is when a wallet has to trust a centralised node. \n\nThis is a trust model that processes all wallet information, sent and received, through a single point of failure. A wallet using Simplified Payment Verification (SPV) challenges this convention by providing a high level of security whilst improving the user experience. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=cBqv0HH2pU4"
+    },
+    {
+      "channel": "Decred",
+      "id": "4XrPALy9NpY",
+      "title": "How do SPV wallets find peers?",
+      "date": "2024-01-31",
+      "seconds": 355,
+      "kind": "video",
+      "description": "If you’ve ever used a multi-chain SPV (Simplified Payment Verification) wallet like DCRDEX, a few questions might pop to mind when comparing Decred against Bitcoin, Bitcoin Cash and Litecoin. Firstly, how does Decred’s SPV mode synchronise, so quickly when compared to the others? And secondly, why does Decred seem to have more available nodes to synchronise to? \n\nLet’s focus on the second point, “why does Decred have more available nodes to synchronise to?”. In many ways, this seems like an odd scenario, especially when you compare the number of full nodes running those networks. So why do these platforms encounter issues when trying to find full nodes to serve SPV wallets? \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=4XrPALy9NpY"
+    }
+  ],
   "contributors": [
     {
       "login": "ukane-philemon",
