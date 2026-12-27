@@ -832,6 +832,48 @@
   "commits": [],
   "releases": [],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "Kfb5Xb3NLIQ",
+      "title": "Community Proposals - Decred and the state of the market",
+      "date": "2024-02-04",
+      "seconds": 5102,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen. \n\nDecred’s proposal platform is fully integrated into the protocol and combines off-chain and on-chain mechanisms for both discussion and voting. Coin holders get the final say on every decision made. \n\nIn this discussion, we’ll look at the proposals currently up for discussion and the goals aiming to be reached.",
+      "url": "https://www.youtube.com/watch?v=Kfb5Xb3NLIQ"
+    },
+    {
+      "channel": "Decred",
+      "id": "M21yn1oE6a8",
+      "title": "Decred Dev Update - DAO Proposals, DEX Market Makers & More!",
+      "date": "2024-02-09",
+      "seconds": 475,
+      "kind": "video",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=M21yn1oE6a8"
+    },
+    {
+      "channel": "Decred",
+      "id": "zr_PD2HL9iM",
+      "title": "Why is Decred’s client-side SPV the perfect home for the Lightning Network?",
+      "date": "2024-02-22",
+      "seconds": 276,
+      "kind": "video",
+      "description": "The Lightning Network (LN) has achieved the monumental target of processing thousands of transactions per second at the cost of a single atom per transaction (0.00000001 DCR). But is it to have this functionality in a lightweight non-custodial wallet? \n\nThe answer is yes, it’s already been built and is functioning as intended. Checkout Bison Relay to learn more.\n\nBut what about the anti-Lightning Network narratives? Popular voices in the crypto space are suggesting that the Lightning Network doesn’t work, can’t achieve its goals, and only has full functionality when used through custodial wallet providers. Is this false information?\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=zr_PD2HL9iM"
+    },
+    {
+      "channel": "Decred",
+      "id": "FY2lvgAllnA",
+      "title": "The future is micro transactions",
+      "date": "2024-02-28",
+      "seconds": 301,
+      "kind": "video",
+      "description": "Part of the scaling debate is the knowledge that at some point in the near future, a large majority of all transactions conducted on blockchains will be micro transactions. These will likely be in the hundreds of thousands per second, this is in direct comparison to what is already being achieved by traditional banking services like Visa, and Mastercard. \n\n## What are micro transactions, and why do they matter?\n\nA micro transaction is an amount that can be as low as a single unit, for instance, on Decred and Bitcoin this is a single atom or satoshi 0.00000001. \n\nWhen you consider that most on-chain transactions have a mining fee greater than 1000 units, this is extremely difficult to achieve. For instance, if I sent one unit on the Decred blockchain, it would cost me approximately 2000 units to process this transaction.\n\nThis fact alone makes on-chain micro transactions undesirable. Paying a 2000% markup for a single transaction is unacceptable. When you start to factor in other trade-offs including blockchain bloat, you’d be forgiven for thinking, this doesn’t work! \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=FY2lvgAllnA"
+    }
+  ],
   "contributors": [
     {
       "login": "dajohi",
