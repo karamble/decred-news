@@ -1535,6 +1535,48 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "4gcK-WYjqhc",
+      "title": "Run a 24/7 DCRDEX Client on Umbrel and Access it From Anywhere",
+      "date": "2024-06-02",
+      "seconds": 359,
+      "kind": "video",
+      "description": "0:00 - Start\n1:11 - How to Install\n4:08 - Tailscale mesh network\n5:18 - Enable auto power\n\nRunning your own server at home with a mini PC on Umbrel's software is a great way to use the atomic-swap based DCRDEX.\n\nUmbrel: https://umbrel.com/\nDEX: https://dex.decred.org/\n\nLINK NEEDED TO ADD STORE: https://github.com/decred/umbrel-app-store\n\nFind out more about Decred: https://decred.org\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=4gcK-WYjqhc"
+    },
+    {
+      "channel": "Decred",
+      "id": "8WhQ72-l5W0",
+      "title": "Decred 2.0 The Remix - State of the market",
+      "date": "2024-06-02",
+      "seconds": 3515,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen with featured guests.\n\nIn this discussion, we’ll be talking about Decred 2.0 which is a major release for the protocol and finalises several key developments discussed in the original roadmap.",
+      "url": "https://www.youtube.com/watch?v=8WhQ72-l5W0"
+    },
+    {
+      "channel": "Decred",
+      "id": "LWE7yZF6hAs",
+      "title": "Decred Dev Update - P2P Decentralized Mixing, Bison Relay Updates, DCRDEX v1 Nearing Completion",
+      "date": "2024-06-11",
+      "seconds": 555,
+      "kind": "video",
+      "description": "0:00 - Decred v2\n1:24 - Dev Updates\n3:50 - Politiea\n5:10 - Umbrel DCRDEX Home Server GUide\n6:03 - Scaling Video\n7:16 - Dave Collins interview on P2P Mixing\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=LWE7yZF6hAs"
+    },
+    {
+      "channel": "Decred",
+      "id": "-DbhTBkuVRM",
+      "title": "Decred 2.0 — The next level for decentralised networks",
+      "date": "2024-06-24",
+      "seconds": 232,
+      "kind": "video",
+      "description": "With the release of Decred 2.0, Decred is now a feature complete layer one blockchain. Since the release of the Decred road map in 2017, the project and its development teams have worked diligently to build a network that removes all single points of failure.\n\nThis innovation began with Decred’s full node daemon, dcrd, which has been built from the ground up to facilitate, resilient iteration, speed, efficiency, and a modular approach to blockchain development, allowing for seamless integration of features and improvements. \n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=-DbhTBkuVRM"
+    }
+  ],
   "contributors": [
     {
       "login": "davecgh",
