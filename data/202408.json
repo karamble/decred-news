@@ -1026,6 +1026,28 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "nm7JU_66TdI",
+      "title": "Unveiling Bison Wallet - State of the market",
+      "date": "2024-08-30",
+      "seconds": 3906,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen\n\nIn this livestream, we’ll be unveiling Bison Wallet version 1 and looking at the general features and improvements.",
+      "url": "https://www.youtube.com/watch?v=nm7JU_66TdI"
+    },
+    {
+      "channel": "Decred",
+      "id": "YZKlrfBgqmU",
+      "title": "Decred Development Update: Bison DEX Imminent, Mixing upgrades, over 10,000,000 Decred Staked",
+      "date": "2024-08-31",
+      "seconds": 496,
+      "kind": "video",
+      "description": "0:00 - Start\n0:32 - Bison Wallet\n3:33 - Other Dev Updates\n6:09 - Politeia Proposals\n6:58 - Phoenixgreen content\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=YZKlrfBgqmU"
+    }
+  ],
   "contributors": [
     {
       "login": "davecgh",
