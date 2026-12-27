@@ -2624,6 +2624,38 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "IwO_5r6EipU",
+      "title": "Decred Dev Update - Quick overview of the upgraded DEX Testnet & more!",
+      "date": "2024-05-10",
+      "seconds": 508,
+      "kind": "video",
+      "description": "0:00 - Start\n00:21 - DEX Testnet\n4:23 - More DEX updates\n5:09 - Other Dev Updates\n6:04 - Decred Full Node\n6:17 - Politeia Updates\n7:00 LN Custody Video\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=IwO_5r6EipU"
+    },
+    {
+      "channel": "Decred",
+      "id": "0uGXC1-VMz8",
+      "title": "Preparing for DCRDEX v1 - Decred and the State of the market",
+      "date": "2024-05-12",
+      "seconds": 2822,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen with featured guests from BasicSwap DEX. \n\nIn this discussion, we’ll be discussing what we can expect from the next release of DCRDEX. Which is likely to be the biggest upgrade to the platform we’ve seen to date.",
+      "url": "https://www.youtube.com/watch?v=0uGXC1-VMz8"
+    },
+    {
+      "channel": "Decred",
+      "id": "Qu24SsvqEWo",
+      "title": "Blockchain Scaling Solutions & Trade-offs",
+      "date": "2024-05-30",
+      "seconds": 414,
+      "kind": "video",
+      "description": "Blockchain technology can be represented as being slow, inefficient, and inconsistent. Many would argue, this preserves the highest levels of security whilst aiming to maintain a peer to peer decentralised network. The question is, can this be improved to give users the best of both worlds, A fast, efficient blockchain that is also a secure, decentralised, and peer to peer network?\n\nLet’s explore blockchain scaling and the methods used to increase transaction volume and speed, whilst decreasing congestion and cost. We’ll also discuss the trade-offs being introduced by various solutions. Understanding the long-term implications will also help evaluate the path a project is likely to follow and the overall outcomes.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=Qu24SsvqEWo"
+    }
+  ],
   "contributors": [
     {
       "login": "davecgh",
