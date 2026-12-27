@@ -645,6 +645,68 @@
     }
   ],
   "newRepos": [],
+  "videos": [
+    {
+      "channel": "Decred",
+      "id": "nYAh3NaLGak",
+      "title": "New Decred SPV multi-coin Wallet available for download - CryptoPower  #crypto #mobilewallet #dcr",
+      "date": "2024-03-02",
+      "seconds": 27,
+      "kind": "short",
+      "description": "A new secure Decred SPV wallet with all the features you'd expect is out now for download. It also offers native #LTC and #BTC SPV wallets.\n\nSeed phrases from prior DCR mobile wallets will work with this. \n\nAvailable on desktop and mobile.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=nYAh3NaLGak"
+    },
+    {
+      "channel": "Decred",
+      "id": "IOTZ251z7xI",
+      "title": "2024 has started with a boom!  - State of the market",
+      "date": "2024-03-03",
+      "seconds": 3602,
+      "kind": "live",
+      "description": "Decred and the State of the market is brought to you by Exitus and PhoenixGreen. \n\nIn this episode, We’re having a general discussion regarding the direction of digital currencies and what’s next for the space.\n\nTopics include:\n\n* Decred Documentary\n* DEX opportunities\n* Vanguard marketing\n* The future of P2P scaling",
+      "url": "https://www.youtube.com/watch?v=IOTZ251z7xI"
+    },
+    {
+      "channel": "Decred",
+      "id": "xvonc2l7Mrk",
+      "title": "Decred Dev Update - DEX v1, New Wallets, and Supply Shock as the Bull Market Starts",
+      "date": "2024-03-09",
+      "seconds": 481,
+      "kind": "video",
+      "description": "0:00 - Start\n1:25 - Develpoment Updates\n4:25 - Proposal Updates\n5:23 - Community Updates\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=xvonc2l7Mrk"
+    },
+    {
+      "channel": "Decred",
+      "id": "Vh5H08l9mcg",
+      "title": "Blockchain scaling to include micro transactions",
+      "date": "2024-03-19",
+      "seconds": 409,
+      "kind": "video",
+      "description": "A global peer to peer digital currency is a massive ledger of every transaction ever created from the genesis to the present day. For a network to remain peer to peer, solutions need to be found that reduce the burden of running the network and also allow for frictionless payments of the smallest quantities.\n\nMost individuals can’t comprehend the amount of storage and computing power it takes to achieve the goal of producing 1000s of small transactions per second. The aim of this discussion is to shine a bright light on transaction scaling, with a specific focus on micro transactions.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=Vh5H08l9mcg"
+    },
+    {
+      "channel": "Decred",
+      "id": "jK6i7hh-j3o",
+      "title": "Decentralized Credits - Money Built to Last #crypto#decred  #bitcoin",
+      "date": "2024-03-21",
+      "seconds": 17,
+      "kind": "short",
+      "description": "Decred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=jK6i7hh-j3o"
+    },
+    {
+      "channel": "Decred",
+      "id": "P-t0WeD60Og",
+      "title": "Microtransactions and the user experience",
+      "date": "2024-03-29",
+      "seconds": 325,
+      "kind": "video",
+      "description": "The big question, What can you do with microtransactions, and why could they be the number one use-case for all blockchains? In many respects, this is a significant step for blockchain technology. It’s the area of the tech that has completely failed to this point. \n\nWhen people discuss blockchain scaling, they normally allude to the problem of getting a transaction confirmed quickly, cheaply and having enough block space to process plenty of transactions per second. This is indeed an issue, and is definitely one factor that has hindered mainstream and merchant adoption. No one enjoys services that are unpredictable, slow, and expensive.\n\nDecred is Money Evolved. By combining battle tested Proof-of-Work with an innovative take on Proof-of-Stake that places coin holders in charge of shaping the future, Decred is able to adapt to challenges and innovate at a rapid pace. You acquire influence in Decred by putting “skin in the game”. Decred’s security, privacy, scalability, and decentralized treasury empower stakeholders and provides them with the tools needed to enhance their financial sovereignty.\n\nFind out more about Decred: https://decred.org\n\nJoin the Decred community!\nhttps://decred.org/community",
+      "url": "https://www.youtube.com/watch?v=P-t0WeD60Og"
+    }
+  ],
   "contributors": [
     {
       "login": "miki-totefu",
